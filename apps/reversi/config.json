@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "appId": "reversi",
+  "updatedAt": "2026-12-06T00:00:00Z",
+  "minSupportedVersion": "0.1.0",
+  "latestVersion": "0.1.0",
+  "storeUrls": {},
+  "features": {
+    "aiOpponent": true
+  },
+  "ads": {
+    "enabled": false,
+    "bannerEnabled": false,
+    "interstitialEveryNGames": 0,
+    "interstitialMinIntervalSec": 180,
+    "rewardedEnabled": false
+  },
+  "notices": []
+}
