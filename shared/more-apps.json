@@ -8,9 +8,34 @@
       "appStoreId": "6840907747",
       "released": true,
       "kidsSafe": true,
-      "name": { "en": "Audio Cut & Play", "ko": "오디오 컷&플레이" },
-      "tagline": { "en": "Split recordings, play anywhere", "ko": "음원 자르고 바로 재생" },
+      "name": {
+        "en": "Audio Cut & Play",
+        "ko": "오디오 컷&플레이"
+      },
+      "tagline": {
+        "en": "Split recordings, play anywhere",
+        "ko": "음원 자르고 바로 재생"
+      },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png"
+    },
+    {
+      "appId": "wordcurve",
+      "bundleId": "com.kongvillain.wordcurve",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "WordCurve",
+        "ko": "워드커브",
+        "ja": "ワードカーブ",
+        "zh_CN": "单词曲线",
+        "zh_TW": "單字曲線"
+      },
+      "tagline": {
+        "en": "English words that stick, rank by rank",
+        "ko": "등급을 올리며 오래 기억하는 영어 단어"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png"
     }
   ]
 }
