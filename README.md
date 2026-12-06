@@ -11,7 +11,13 @@ apps/
   <appId>/config.json     # one folder per app (folder name = appId)
 schema/config.schema.json # the format every config must follow
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
+site/                     # public App Store pages (plain HTML/CSS, no scripts/trackers)
+  index.html privacy.html support.html apps/<appId>.html
 ```
+
+App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.html`, privacy
+`…/site/privacy.html` (one policy for all apps, en + ko), marketing `…/site/apps/<appId>.html`.
+Keep `privacy.html` in sync with what the apps actually send (today: Sentry crash reports only, IP/geo scrubbed).
 
 URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json`
 
