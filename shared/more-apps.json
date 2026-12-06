@@ -25,12 +25,12 @@
       "released": false,
       "kidsSafe": false,
       "name": {
-        "en": "Kong Voca",
-        "ko": "콩보카",
-        "ja": "コンボカ",
-        "zh_CN": "Kong Voca",
-        "zh_TW": "Kong Voca",
-        "ru": "Конг Вока"
+        "en": "Open Voca",
+        "ko": "오픈보카",
+        "ja": "オープンボカ",
+        "zh_CN": "Open Voca",
+        "zh_TW": "Open Voca",
+        "ru": "Опен Вока"
       },
       "tagline": {
         "en": "English words that stick, rank by rank",
