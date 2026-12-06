@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06T04:30:00Z",
+  "apps": [
+    {
+      "appId": "audiocutplay",
+      "bundleId": "com.jy.audioplayer",
+      "appStoreId": "6840907747",
+      "released": true,
+      "kidsSafe": true,
+      "name": { "en": "Audio Cut & Play", "ko": "오디오 컷&플레이" },
+      "tagline": { "en": "Split recordings, play anywhere", "ko": "음원 자르고 바로 재생" },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png"
+    }
+  ]
+}

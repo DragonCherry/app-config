@@ -36,3 +36,7 @@ Edit `apps/<appId>/config.json` → `node tools/validate.mjs` → bump `updatedA
 ## Add a new app
 
 `cp -R apps/_template apps/<appId>` → set `appId` → validate → push.
+
+## Shared: more apps
+
+`shared/more-apps.json` lists our released apps for the in-app "More apps" page (settings). Only `released: true` apps are shown; the current app hides itself; kids apps show only `kidsSafe` apps and only behind the parental gate. Icons in `shared/icons/` (256 px PNG). Update this file when an app launches — no app update needed.
