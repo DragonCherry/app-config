@@ -25,11 +25,12 @@
       "released": false,
       "kidsSafe": false,
       "name": {
-        "en": "WordCurve",
-        "ko": "워드커브",
-        "ja": "ワードカーブ",
-        "zh_CN": "单词曲线",
-        "zh_TW": "單字曲線"
+        "en": "Kong Voca",
+        "ko": "콩보카",
+        "ja": "コンボカ",
+        "zh_CN": "Kong Voca",
+        "zh_TW": "Kong Voca",
+        "ru": "Конг Вока"
       },
       "tagline": {
         "en": "English words that stick, rank by rank",
