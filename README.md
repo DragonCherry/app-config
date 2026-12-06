@@ -1,0 +1,38 @@
+# app-config
+
+Serverless remote config and notices for our apps, served by GitHub Pages (CDN).
+**Public repo — never put secrets here.**
+
+## Layout
+
+```
+apps/
+  _template/config.json   # copy this for a new app
+  <appId>/config.json     # one folder per app (folder name = appId)
+schema/config.schema.json # the format every config must follow
+tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
+```
+
+URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json`
+
+## What a config holds
+
+- `minSupportedVersion` — below it the app blocks and asks to update; `latestVersion` — soft hint.
+- `features` — on/off flags.
+- `ads` — ad switches and frequency (all apps are free + ads).
+- `notices` — announcements: unique `id`, `title`/`body` per language (`en` required, `ko` etc.), `startAt`/`endAt` (UTC ISO), `showOnce`, optional `platforms`, `minAppVersion`/`maxAppVersion`, `linkUrl`.
+
+## App-side contract
+
+1. On launch fetch the URL with a 3 s timeout (cache 10–60 min).
+2. Validate `schemaVersion == 1`; on any failure use the last good copy, else the defaults bundled in the app.
+3. Remember shown notice ids on the device; skip expired or not-yet-started ones.
+4. Changes go live 1–10 min after push (Pages build + CDN cache).
+
+## Change workflow
+
+Edit `apps/<appId>/config.json` → `node tools/validate.mjs` → bump `updatedAt` → commit and push to `main`.
+
+## Add a new app
+
+`cp -R apps/_template apps/<appId>` → set `appId` → validate → push.
