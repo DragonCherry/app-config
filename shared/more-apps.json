@@ -188,46 +188,6 @@
         "ko": "매일 새 퍼즐과 난이도 5단계"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/sudoku.png?v=2"
-    },
-    {
-      "appId": "wallrace",
-      "bundleId": "com.kongvillain.wallrace",
-      "appStoreId": "",
-      "released": false,
-      "kidsSafe": false,
-      "name": {
-        "en": "Wall Race",
-        "ko": "길막기 대결",
-        "ja": "かべ置きレース",
-        "zh_CN": "筑墙赛跑",
-        "zh_TW": "築牆賽跑",
-        "ru": "Гонка стен"
-      },
-      "tagline": {
-        "en": "Race across, block with walls",
-        "ko": "달리고 막는 두뇌 대결"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wallrace.png?v=1"
-    },
-    {
-      "appId": "dicetarget",
-      "bundleId": "com.kongvillain.dicetarget",
-      "appStoreId": "",
-      "released": false,
-      "kidsSafe": false,
-      "name": {
-        "en": "Dice Math",
-        "ko": "주사위 셈",
-        "ja": "サイコロ計算",
-        "zh_CN": "骰子算术",
-        "zh_TW": "骰子算術",
-        "ru": "Кубики и счёт"
-      },
-      "tagline": {
-        "en": "Roll, calculate, claim the tiles",
-        "ko": "굴리고 셈해서 칸 차지하기"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/dicetarget.png?v=1"
     }
   ]
 }
