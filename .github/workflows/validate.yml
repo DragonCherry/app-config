@@ -11,3 +11,4 @@ jobs:
         with:
           node-version: 22
       - run: node tools/validate.mjs
+      - run: node tools/build-site.mjs --check

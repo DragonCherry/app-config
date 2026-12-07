@@ -1,0 +1,39 @@
+{
+  "appId": "janggi",
+  "order": 20,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "6843582977",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "장기",
+    "en": "Janggi"
+  },
+  "tagline": {
+    "ko": "전통 규칙 그대로의 한국 장기.",
+    "en": "Korean chess with the full traditional rules."
+  },
+  "features": {
+    "ko": [
+      "궁성 대각선, 포, 마·상의 멱, 빅장까지 전통 규칙",
+      "초 또는 한 선택, 마상 차림 4가지",
+      "컴퓨터 난이도 5단계와 무르기",
+      "두던 게임 저장, 난이도별 승·패 기록",
+      "그림으로 보는 짧은 게임 방법",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "Traditional rules: palace lines, cannons, blocked horses and elephants, bikjang",
+      "Play Cho or Han, with the four classic setups",
+      "Five computer levels and undo",
+      "Saved games, wins and losses for each level",
+      "A short picture demo of how to play",
+      "16 languages, plays offline, no account needed"
+    ]
+  },
+  "screenshots": []
+}

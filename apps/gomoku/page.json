@@ -1,0 +1,39 @@
+{
+  "appId": "gomoku",
+  "order": 30,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "6843582821",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "오목",
+    "en": "Gomoku"
+  },
+  "tagline": {
+    "ko": "다섯 알을 먼저 잇는 오목.",
+    "en": "Five in a row: simple to learn, fun to master."
+  },
+  "features": {
+    "ko": [
+      "컴퓨터와 혼자, 또는 한 기기로 둘이서",
+      "자유 규칙: 다섯 개 이상 이으면 승리",
+      "컴퓨터 난이도 5단계",
+      "놓을 자리 미리 보기와 무르기",
+      "두던 게임 저장, iCloud 동기화, 난이도별 승·패",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "Play the computer, or two players on one device",
+      "Freestyle rule: five or more in a row wins",
+      "Five computer levels",
+      "Preview your stone before confirming, undo any time",
+      "Saved games, iCloud sync, wins and losses for each level",
+      "16 languages, plays offline, no account needed"
+    ]
+  },
+  "screenshots": []
+}

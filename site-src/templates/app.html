@@ -1,0 +1,21 @@
+<section class="app-head">
+  <img class="app-icon large" src="../assets/icons/{{appId}}.png" width="96" height="96" alt="">
+  <div>
+    <h1>{{name}}</h1>
+    <p class="tagline">{{tagline}}</p>
+    <p class="meta">{{icon.device}}<span>{{platforms}}</span><span class="status">{{status}}</span></p>
+  </div>
+</section>
+{{store}}
+<section class="block">
+  <h2>{{label.features}}</h2>
+  <ul class="features lang" data-lang="ko" lang="ko">{{featuresKo}}</ul>
+  <ul class="features lang" data-lang="en" lang="en">{{featuresEn}}</ul>
+{{note}}</section>
+{{screenshots}}
+<section class="block" id="contact">
+  <h2>{{label.contact}}</h2>
+  <p class="muted">{{contactNote}}</p>
+{{contact}}
+  <p class="links"><a href="{{appId}}/faq.html">{{label.faq}}</a><a href="{{appId}}/notices.html">{{label.notices}}</a><a href="{{privacyUrl}}">{{label.privacyFull}}</a></p>
+</section>

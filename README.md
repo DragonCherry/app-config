@@ -10,18 +10,43 @@ apps/
   _template/config.json   # copy this for a new app
   <appId>/config.json     # one folder per app (folder name = appId)
   <appId>/notices.json    # that app's announcements (Settings → 공지사항), see "Notices and FAQ"
+  <appId>/page.json       # that app's introduction on the company site, see "Company site"
 schema/config.schema.json # the format every config must follow
 schema/notices.schema.json
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
-site/                     # public App Store pages (plain HTML/CSS, no trackers; kk-page.js only renders notices/FAQ)
-  index.html privacy.html support.html apps/<appId>.html
-  apps/<appId>/notices.html apps/<appId>/faq.html   # opened in the apps from Settings
+tools/build-site.mjs      # node tools/build-site.mjs — builds the company site (CI: --check)
+site-src/                 # company.json + the common templates (header, footer, page, index, app, support)
+site/                     # public pages (static, no external scripts, no tracking, no cookies)
+  index.html support.html apps/<appId>.html          # generated, do not edit
+  privacy.html                                       # policy text by hand; header/footer/app table stamped
+  apps/<appId>/notices.html apps/<appId>/faq.html    # opened in the apps from Settings; header/footer stamped
+  site-chrome.css site.css site.js assets/           # common look; style.css + kk-page.* = notices/FAQ
 ```
+
+## Company site (콩빌런 컴퍼니)
+
+Static pages built from one set of templates: change the format once, rebuild, commit the output.
+
+- **Format of every page** (header, footer): `site-src/templates/header.html`, `footer.html`; stylesheet links
+  `head.html`. Page bodies: `index.html`, `app.html`, `support.html`. Company name, e-mail, intro: `site-src/company.json`.
+  Look: `site/site-chrome.css` (header/footer) and `site/site.css` (content).
+- **Edit an app page**: change `apps/<appId>/page.json`, then `node tools/build-site.mjs`, commit everything, push `main`.
+- **Add an app page**: copy `apps/_template/page.json` to `apps/<appId>/page.json`, set `appId`, texts (ko + en),
+  `order`, and put its 256 px icon at `site/assets/icons/<appId>.png`; add its row facts to `privacy.html`; build.
+- Fields: `listed` (false = page exists but is not on the index, footer or support page; used while on hold),
+  `status` (`coming-soon` | `released` | `hold`), `appStoreId` (the App Store link appears only when `released`),
+  `kids` (parent wording for contact, "collects nothing" in the privacy table), `platforms`, `features`, `note`,
+  `screenshots` (paths under `site/`, e.g. `assets/screenshots/<appId>/1.png`), `privacyUrl` (optional: only for an
+  app whose policy really differs; a path under `site/` or an https URL. Default: the common `privacy.html`).
+- **Contact is e-mail only** (konggremlin@gmail.com): no forms, issue trackers or chat links. The site's three links
+  use subjects `[문의][<appId>]`, `[BUG][<appId>]`, `[IDEA][<appId>]`.
+- Language: `?lang=ko|en`, else the browser language (`#ko` / `#en` links still work).
+- Existing URLs are in App Store records and app builds: never rename or move them.
 
 App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.html`, privacy
 `…/site/privacy.html` (one policy for all apps, en + ko), marketing `…/site/apps/<appId>.html`.
-Keep `privacy.html` in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
-devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md).
+`privacy.html` is one common policy for all apps. Keep it in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
+devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md). Kids apps collect nothing (its own section).
 
 URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json`
 
@@ -82,7 +107,8 @@ Shared look and logic: `site/kk-page.css`, `site/kk-page.js` (no tracking, no co
 ## Add a new app
 
 `cp -R apps/_template apps/<appId>` → set `appId` in `config.json` and `notices.json` (empty the `notices` list) →
-add `site/apps/<appId>/notices.html` + `faq.html` (copy another app's, change `data-app` and the texts) → validate → push.
+add `site/apps/<appId>/notices.html` + `faq.html` (copy another app's, change `data-app` and the texts) → fill
+`page.json` and the icon (see "Company site") → `node tools/build-site.mjs` → validate → push.
 
 ## Shared: more apps
 

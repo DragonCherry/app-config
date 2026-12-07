@@ -1,0 +1,43 @@
+{
+  "appId": "wordcurve",
+  "order": 70,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "오픈보카",
+    "en": "Open Voca"
+  },
+  "tagline": {
+    "ko": "등급을 올리며 오래 기억하는 영어 단어.",
+    "en": "English vocabulary as a game-like climb, for Korean learners."
+  },
+  "features": {
+    "ko": [
+      "20문제 테스트로 브론즈 IV부터 다이아몬드 I까지 내 등급 확인",
+      "단어마다 따로 움직이는 망각 곡선 복습",
+      "뜻 고르기, 빈칸 채우기, 직접 입력, 듣고 고르기",
+      "단어마다 여러 예문(한국어 번역 포함), 약 2,000단어",
+      "목표 시험 선택: 토익, 토플, 아이엘츠, 수능, 텝스",
+      "회원가입 없이 시작, 모든 단어와 학습 기능 평생 무료"
+    ],
+    "en": [
+      "A 20-question test places you from Bronze IV to Diamond I",
+      "Every word is reviewed on its own forgetting curve",
+      "Pick the meaning, fill the blank, type it, or listen and choose",
+      "Several example sentences per word, nearly 2,000 words",
+      "Optional exam focus: TOEIC, TOEFL, IELTS, Korean CSAT or TEPS",
+      "No sign-up; all words and learning features free for life"
+    ]
+  },
+  "note": {
+    "ko": "TOEIC, TOEFL, IELTS, TEPS는 각 소유자의 상표이며, 이 앱은 해당 기관과 관련이 없고 승인받지 않았습니다.",
+    "en": "TOEIC, TOEFL, IELTS and TEPS are trademarks of their respective owners; this app is not affiliated with or endorsed by them."
+  },
+  "screenshots": []
+}

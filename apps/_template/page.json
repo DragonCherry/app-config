@@ -1,0 +1,29 @@
+{
+  "appId": "_template",
+  "order": 100,
+  "listed": false,
+  "status": "coming-soon",
+  "appStoreId": "",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "앱 이름",
+    "en": "App name"
+  },
+  "tagline": {
+    "ko": "한 줄 소개.",
+    "en": "One line about the app."
+  },
+  "features": {
+    "ko": [
+      "특징"
+    ],
+    "en": [
+      "Feature"
+    ]
+  },
+  "screenshots": []
+}

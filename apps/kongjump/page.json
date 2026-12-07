@@ -1,0 +1,31 @@
+{
+  "appId": "kongjump",
+  "order": 80,
+  "listed": false,
+  "status": "hold",
+  "appStoreId": "",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "콩빌런 점프",
+    "en": "Kong Villain Jump"
+  },
+  "tagline": {
+    "ko": "콩빌런과 함께하는 점프 게임.",
+    "en": "A jumping game with Kong Villain."
+  },
+  "features": {
+    "ko": [
+      "콩빌런을 움직여 장애물을 넘는 점프 게임",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "Guide Kong Villain and jump over obstacles",
+      "16 languages, plays offline, no account needed"
+    ]
+  },
+  "screenshots": []
+}

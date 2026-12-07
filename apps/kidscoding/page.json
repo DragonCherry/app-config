@@ -1,0 +1,43 @@
+{
+  "appId": "kidscoding",
+  "order": 50,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "6843583282",
+  "kids": true,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "키즈코딩",
+    "en": "Kids Coding"
+  },
+  "tagline": {
+    "ko": "명령 블록으로 푸는 어린이 코딩 퍼즐.",
+    "en": "Coding puzzles for children, built with command blocks."
+  },
+  "features": {
+    "ko": [
+      "순서, 반복, 함수, 조건, 디버깅을 다루는 퍼즐 63단계",
+      "모든 버튼과 블록이 그림이라 글을 몰라도 가능",
+      "한 칸씩 실행과 단계별 힌트",
+      "설정과 버그 신고는 보호자 확인 뒤에",
+      "진행 기록은 기기와 가족의 iCloud에만 저장",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "63 puzzles: sequences, loops, functions, conditions and debugging",
+      "Every button and block is a picture, no reading needed",
+      "Step-by-step running and gradual hints",
+      "Settings and bug reports sit behind a parent check",
+      "Progress stays on the device and your family’s own iCloud",
+      "16 languages, plays offline, no account needed"
+    ]
+  },
+  "note": {
+    "ko": "보호자께: 어떤 데이터도 수집하지 않는 어린이용 앱입니다.",
+    "en": "For parents: a children’s app that collects no data."
+  },
+  "screenshots": []
+}

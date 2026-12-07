@@ -1,0 +1,39 @@
+{
+  "appId": "reversi",
+  "order": 40,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "6843582963",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "리버시",
+    "en": "Reversi"
+  },
+  "tagline": {
+    "ko": "누구나 쉽게 배우는 8×8 리버시.",
+    "en": "An 8×8 Reversi anyone can learn in a minute."
+  },
+  "features": {
+    "ko": [
+      "둘 수 있는 자리를 점으로 표시",
+      "점수판과 자동 패스",
+      "컴퓨터 난이도 5단계",
+      "되돌리기, 두던 게임 저장, 난이도별 승·패",
+      "글 없이 그림으로 보는 하는 법",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "Dots show every place you can play",
+      "Score cards and automatic passing",
+      "Five computer levels",
+      "Undo, saved games, wins and losses for each level",
+      "A picture demo of how to play",
+      "16 languages, plays offline, no account needed"
+    ]
+  },
+  "screenshots": []
+}

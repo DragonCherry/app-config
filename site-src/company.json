@@ -1,0 +1,10 @@
+{
+  "name": { "ko": "콩빌런 컴퍼니", "en": "Kong Villain Company" },
+  "email": "konggremlin@gmail.com",
+  "copyright": "© 2026 Kong Villain (CHAERI LEE)",
+  "headline": { "ko": "작고 단정한 앱을 만듭니다", "en": "Small, well-made apps" },
+  "intro": {
+    "ko": "iPhone과 iPad를 위한 보드게임과 배움 앱을 만듭니다.",
+    "en": "Board games and learning apps for iPhone and iPad."
+  }
+}
