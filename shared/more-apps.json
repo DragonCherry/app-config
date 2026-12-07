@@ -144,14 +144,14 @@
       "released": false,
       "kidsSafe": true,
       "name": {
-        "en": "Kids English",
-        "ko": "키즈잉글리시"
+        "en": "Kids Voca",
+        "ko": "키즈보카"
       },
       "tagline": {
         "en": "First English words by ear",
         "ko": "듣고 말하며 배우는 첫 영어"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=2"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=3"
     },
     {
       "appId": "timestables",
