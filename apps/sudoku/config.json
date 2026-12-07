@@ -13,7 +13,11 @@
     "interstitialMinIntervalSec": 180,
     "rewardedEnabled": false,
     "nonPersonalizedOnly": true,
-    "testPreview": false
+    "testPreview": false,
+    "units": {
+      "banner": "ca-app-pub-9197473519242787/3921012136"
+    },
+    "maxAdContentRating": "MA"
   },
   "notices": []
 }
