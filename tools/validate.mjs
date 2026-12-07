@@ -59,6 +59,12 @@ for (const id of fs.readdirSync(appsDir)) {
     const cfg = readJson(f, id);
     if (cfg) {
       check(cfg, configSchema, id, configSchema);
+      const pageFile = path.join(appsDir, id, 'page.json');
+      const kids = ['kidscoding', 'kongenglish'].includes(id) || (fs.existsSync(pageFile) && readJson(pageFile, `${id}/page.json`)?.kids === true);
+      if (kids && cfg.ads && Object.entries(cfg.ads).some(([k, v]) => k === 'units' || k === 'screens' || v === true && k !== 'nonPersonalizedOnly'))
+        errors.push(`${id}: a children's app must keep ads off`);
+      const test = Object.values(cfg.ads?.units || {}).find((u) => String(u).startsWith('ca-app-pub-3940256099942544/'));
+      if (test) errors.push(`${id}.ads.units: ${test} is a Google test id (test builds use test ids by themselves)`);
       if (id !== '_template' && cfg.appId !== id) errors.push(`${id}: appId "${cfg.appId}" must equal the folder name`);
       const seen = new Set();
       for (const n of cfg.notices || []) {

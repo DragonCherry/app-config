@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appId": "chess3d",
-  "updatedAt": "2026-12-06T03:30:00Z",
+  "updatedAt": "2026-12-07T09:00:00Z",
   "minSupportedVersion": "0.1.0",
   "latestVersion": "0.1.0",
   "storeUrls": {},
@@ -11,9 +11,11 @@
   "ads": {
     "enabled": false,
     "bannerEnabled": false,
-    "interstitialEveryNGames": 2,
+    "interstitialEveryNGames": 0,
     "interstitialMinIntervalSec": 180,
-    "rewardedEnabled": false
+    "rewardedEnabled": false,
+    "nonPersonalizedOnly": true,
+    "testPreview": true
   },
   "notices": []
 }

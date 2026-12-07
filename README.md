@@ -54,8 +54,29 @@ URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json
 
 - `minSupportedVersion` — below it the app blocks and asks to update; `latestVersion` — soft hint.
 - `features` — on/off flags.
-- `ads` — ad switches and frequency (all apps are free + ads).
+- `ads` — banner ads, off by default; see "Ads" below.
 - `notices` — announcements: unique `id`, `title`/`body` per language (`en` required, `ko` etc.), `startAt`/`endAt` (UTC ISO), `showOnce`, optional `platforms`, `minAppVersion`/`maxAppVersion`, `linkUrl`.
+
+## Ads (배너 광고)
+
+Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve. Children's apps never. Full rules: KongKit `docs/ADS.md`.
+
+| Key | Meaning |
+|---|---|
+| `enabled` + `bannerEnabled` | both `true` = banner shown in App Store builds |
+| `testPreview` | debug / ad hoc builds only: Google **test** banner even while `enabled` is false; App Store builds ignore it |
+| `units.banner` / `interstitial` | real ad unit ids (optional; the build's own ids are the fallback). Debug / ad hoc always use test ids |
+| `nonPersonalizedOnly` | `true` (personalized ads need a new build with App Tracking Transparency) |
+| `interstitialEveryNGames`, `interstitialMinIntervalSec` | full-screen ads between games; 0 = never |
+| `maxAdContentRating` | `G` (default), `PG`, `T`, `MA` |
+| `screens` | per-screen banner switch, e.g. `{"main": false}` |
+
+Test banner on / off for one app: set `"testPreview": true` (or `false`) in `apps/<appId>/config.json`, then
+`node tools/validate.mjs`, commit, push `main`. Pages and its CDN take 1–10 minutes; a debug / ad hoc build reads the
+config again at every launch, so close the app and open it again after that.
+
+Cannot be changed here (needs a new app version): the AdMob app id (`GADApplicationIdentifier`), the ad SDK itself,
+the `SKAdNetworkItems` list, App Tracking Transparency, and where the banner slot is.
 
 ## App-side contract
 
