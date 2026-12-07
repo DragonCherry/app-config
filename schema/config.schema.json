@@ -26,6 +26,7 @@
     },
     "ads": {
       "type": "object",
+      "description": "Banner ads (KongKit docs/ADS.md). Off unless enabled and bannerEnabled are true. Kids apps: enabled stays false and nothing else is allowed.",
       "additionalProperties": false,
       "required": ["enabled"],
       "properties": {
@@ -33,7 +34,25 @@
         "bannerEnabled": { "type": "boolean" },
         "interstitialEveryNGames": { "type": "integer", "minimum": 0 },
         "interstitialMinIntervalSec": { "type": "integer", "minimum": 0 },
-        "rewardedEnabled": { "type": "boolean" }
+        "rewardedEnabled": { "type": "boolean", "description": "Accepted but no app offers rewarded ads." },
+        "nonPersonalizedOnly": { "type": "boolean" },
+        "testPreview": { "type": "boolean", "description": "Debug / ad hoc builds only: show Google test banners even while enabled is false. App Store builds ignore it." },
+        "maxAdContentRating": { "type": "string", "enum": ["G", "PG", "T", "MA"] },
+        "units": {
+          "type": "object",
+          "description": "Real ad unit ids for App Store builds (fallback: the ids built into the app).",
+          "additionalProperties": false,
+          "properties": {
+            "banner": { "$ref": "#/$defs/adUnit" },
+            "interstitial": { "$ref": "#/$defs/adUnit" },
+            "rewarded": { "$ref": "#/$defs/adUnit" }
+          }
+        },
+        "screens": {
+          "type": "object",
+          "description": "Per-screen banner switch (screen name -> on/off; not listed = on).",
+          "additionalProperties": { "type": "boolean" }
+        }
       }
     },
     "notices": {
@@ -58,6 +77,7 @@
     }
   },
   "$defs": {
+    "adUnit": { "type": "string", "pattern": "^ca-app-pub-[0-9]{16}/[0-9]{10}$" },
     "semver": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
     "localized": {
       "type": "object",

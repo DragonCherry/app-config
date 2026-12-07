@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appId": "wordcurve",
-  "updatedAt": "2026-12-06T00:00:00Z",
+  "updatedAt": "2026-12-07T09:00:00Z",
   "minSupportedVersion": "0.1.0",
   "latestVersion": "0.1.0",
   "storeUrls": {},
@@ -11,7 +11,9 @@
     "bannerEnabled": false,
     "interstitialEveryNGames": 0,
     "interstitialMinIntervalSec": 180,
-    "rewardedEnabled": false
+    "rewardedEnabled": false,
+    "nonPersonalizedOnly": true,
+    "testPreview": true
   },
   "notices": []
 }
