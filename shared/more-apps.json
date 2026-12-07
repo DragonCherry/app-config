@@ -248,6 +248,26 @@
         "ko": "달리고 막는 두뇌 대결"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/wallrace.png?v=1"
+    },
+    {
+      "appId": "dicetarget",
+      "bundleId": "com.kongvillain.dicetarget",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Dice Math",
+        "ko": "주사위 셈",
+        "ja": "サイコロ計算",
+        "zh_CN": "骰子算术",
+        "zh_TW": "骰子算術",
+        "ru": "Кубики и счёт"
+      },
+      "tagline": {
+        "en": "Roll, calculate, claim the tiles",
+        "ko": "굴리고 셈해서 칸 차지하기"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/dicetarget.png?v=1"
     }
   ]
 }
