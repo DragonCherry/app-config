@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dragoncherry.github.io/app-config/schema/notices.schema.json",
+  "title": "Per-app announcements (Settings > Notices page, optional startup popup)",
+  "type": "object",
+  "required": ["schemaVersion", "appId", "notices"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "appId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "notices": {
+      "type": "array",
+      "description": "Any order; the page and the app sort newest first (pinned ones on top).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "date", "title", "body"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Unique within the app, never reused (the app remembers the last id it has seen)." },
+          "date": { "type": "string", "format": "date-or-date-time", "description": "Publish date, e.g. 2026-12-07 or 2026-12-07T09:00:00Z (UTC). Hidden until then." },
+          "title": { "$ref": "#/$defs/localized" },
+          "body": { "$ref": "#/$defs/localized", "description": "Plain text; blank lines start a new paragraph." },
+          "pinned": { "type": "boolean", "default": false, "description": "Shown above the others on the page." },
+          "popup": { "type": "boolean", "default": false, "description": "Also shown once as a popup when the app starts." },
+          "endAt": { "type": "string", "format": "date-or-date-time", "description": "Optional: hidden from this date on." },
+          "platforms": { "type": "array", "items": { "enum": ["ios", "android"] } },
+          "minAppVersion": { "$ref": "#/$defs/semver" },
+          "maxAppVersion": { "$ref": "#/$defs/semver" },
+          "linkUrl": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "semver": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "localized": {
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": { "type": "string", "minLength": 1 },
+      "propertyNames": { "pattern": "^[a-z]{2}(-[A-Z]{2})?$" }
+    }
+  }
+}
