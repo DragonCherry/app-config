@@ -87,7 +87,7 @@
     "ko": [
       "순서, 반복, 함수, 조건, 디버깅, 길 만들기를 다루는 퍼즐 75단계",
       "모든 버튼과 블록이 그림이라 글을 몰라도 가능",
-      "한 칸씩 실행과 단계별 힌트",
+      "단계별 힌트, 틀려도 만든 프로그램은 그대로",
       "설정과 버그·개선 제보는 보호자 확인 뒤에",
       "진행 기록은 기기와 가족의 iCloud에만 저장",
       "16개 언어, 오프라인 플레이, 계정 필요 없음"
@@ -95,7 +95,7 @@
     "en": [
       "75 puzzles: sequences, loops, functions, conditions, debugging and path building",
       "Every button and block is a picture, no reading needed",
-      "Step-by-step running and gradual hints",
+      "Gradual hints; a try that fails keeps the program",
       "Settings and bug reports sit behind a parent check",
       "Progress stays on the device and your family’s own iCloud",
       "16 languages, plays offline, no account needed"
@@ -103,7 +103,7 @@
     "ja": [
       "順序、くり返し、関数、条件、デバッグ、道づくりを学べる75問のパズル",
       "ボタンもブロックもすべて絵だから、文字が読めなくても遊べる",
-      "1ステップずつの実行と、段階的なヒント",
+      "段階的なヒント。うまくいかなくてもプログラムはそのまま",
       "設定と不具合・改善の報告は、保護者確認の先にあります",
       "進み具合は端末とご家族のiCloudにだけ保存",
       "16言語対応、オフラインでプレイ可能、アカウント不要"
@@ -111,7 +111,7 @@
     "zh_CN": [
       "75 道谜题，涵盖顺序、循环、函数、条件、调试和修路",
       "所有按钮和积木都是图画，不识字也能玩",
-      "支持单步运行和循序渐进的提示",
+      "循序渐进的提示，失败了程序也会保留",
       "设置和问题反馈都需要先通过家长验证",
       "学习进度只保存在设备和你家人自己的 iCloud 中",
       "支持 16 种语言，离线可玩，无需账号"
@@ -119,7 +119,7 @@
     "zh_TW": [
       "75 道謎題：循序執行、迴圈、函式、條件判斷、除錯與鋪路",
       "所有按鈕和積木都是圖案，不識字也能玩",
-      "逐步執行與循序漸進的提示",
+      "循序漸進的提示，失敗了程式也會保留",
       "設定與錯誤回報需先通過家長驗證",
       "進度只儲存在裝置與你家人自己的 iCloud",
       "支援 16 種語言，可離線遊玩，不需帳號"
@@ -127,7 +127,7 @@
     "es": [
       "75 rompecabezas: secuencias, bucles, funciones, condiciones, depuración y construir caminos",
       "Todos los botones y bloques son imágenes, sin necesidad de leer",
-      "Ejecución paso a paso y pistas graduales",
+      "Pistas graduales; si un intento falla, el programa se conserva",
       "Los ajustes y los informes de errores están tras una verificación para padres",
       "El progreso se queda en el dispositivo y en el iCloud de tu propia familia",
       "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
@@ -135,7 +135,7 @@
     "fr": [
       "75 énigmes : séquences, boucles, fonctions, conditions, débogage et construction de chemins",
       "Chaque bouton et chaque bloc est une image, nul besoin de savoir lire",
-      "Exécution pas à pas et indices progressifs",
+      "Indices progressifs ; en cas d’échec, le programme est conservé",
       "Les réglages et les signalements de bugs sont protégés par un contrôle parental",
       "La progression reste sur l’appareil et dans l’iCloud de votre famille",
       "16 langues, jeu hors ligne, sans compte"
@@ -143,7 +143,7 @@
     "de": [
       "75 Rätsel: Abfolgen, Schleifen, Funktionen, Bedingungen, Fehlersuche und Wege bauen",
       "Jede Schaltfläche und jeder Block ist ein Bild, Lesen ist nicht nötig",
-      "Schrittweises Ausführen und Tipps in Stufen",
+      "Tipps in Stufen; misslingt ein Versuch, bleibt das Programm erhalten",
       "Einstellungen und Fehlermeldungen liegen hinter einer Elternabfrage",
       "Der Fortschritt bleibt auf dem Gerät und in der eigenen iCloud deiner Familie",
       "16 Sprachen, spielbar ohne Internet, kein Account nötig"
@@ -151,7 +151,7 @@
     "pt_BR": [
       "75 quebra-cabeças: sequências, repetições, funções, condições, depuração e construção de caminhos",
       "Todos os botões e blocos são imagens, sem precisar saber ler",
-      "Execução passo a passo e dicas graduais",
+      "Dicas graduais; se a tentativa falhar, o programa continua lá",
       "Configurações e relatos de erros ficam atrás de uma verificação para pais",
       "O progresso fica no aparelho e no iCloud da sua própria família",
       "16 idiomas, funciona offline, sem precisar de conta"
@@ -159,7 +159,7 @@
     "ru": [
       "75 головоломок: последовательности, циклы, функции, условия, отладка и строительство дорог",
       "Все кнопки и блоки нарисованы, читать не нужно",
-      "Пошаговое выполнение и подсказки по нарастающей",
+      "Подсказки по нарастающей; при ошибке программа сохраняется",
       "Настройки и сообщения об ошибках защищены родительским контролем",
       "Прогресс хранится на устройстве и в личном iCloud вашей семьи",
       "16 языков, работает офлайн, аккаунт не нужен"
@@ -167,7 +167,7 @@
     "it": [
       "75 rompicapo: sequenze, cicli, funzioni, condizioni, debugging e costruzione di sentieri",
       "Ogni pulsante e ogni blocco è un'immagine, non serve saper leggere",
-      "Esecuzione passo passo e suggerimenti graduali",
+      "Suggerimenti graduali; se un tentativo fallisce, il programma resta",
       "Impostazioni e segnalazioni di bug sono protette da un controllo per genitori",
       "I progressi restano sul dispositivo e nell'iCloud della tua famiglia",
       "16 lingue, funziona offline, nessun account necessario"
@@ -175,7 +175,7 @@
     "tr": [
       "75 bulmaca: sıralar, döngüler, fonksiyonlar, koşullar, hata ayıklama ve yol yapma",
       "Her düğme ve blok bir resim, okumaya gerek yok",
-      "Adım adım çalıştırma ve kademeli ipuçları",
+      "Kademeli ipuçları; deneme başarısız olsa da program korunur",
       "Ayarlar ve hata bildirimleri ebeveyn doğrulamasının arkasında",
       "İlerleme cihazda ve ailenizin kendi iCloud'unda kalır",
       "16 dil, çevrimdışı oynanır, hesap gerekmez"
@@ -183,7 +183,7 @@
     "id": [
       "75 teka-teki: urutan, perulangan, fungsi, kondisi, debugging, dan membangun jalan",
       "Setiap tombol dan blok berupa gambar, tidak perlu membaca",
-      "Menjalankan langkah demi langkah dan petunjuk bertahap",
+      "Petunjuk bertahap; jika gagal, programnya tetap tersimpan",
       "Pengaturan dan laporan bug ada di balik verifikasi orang tua",
       "Kemajuan hanya tersimpan di perangkat dan iCloud keluarga Anda sendiri",
       "16 bahasa, bisa dimainkan offline, tanpa akun"
@@ -191,7 +191,7 @@
     "vi": [
       "75 câu đố: trình tự, vòng lặp, hàm, điều kiện, gỡ lỗi và xây đường",
       "Mọi nút và khối lệnh đều là hình ảnh, không cần biết chữ",
-      "Chạy từng bước và gợi ý dần dần",
+      "Gợi ý dần dần; thử sai thì chương trình vẫn được giữ nguyên",
       "Cài đặt và báo lỗi nằm sau bước xác nhận của phụ huynh",
       "Tiến trình chỉ lưu trên thiết bị và iCloud riêng của gia đình bạn",
       "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
@@ -199,7 +199,7 @@
     "th": [
       "ปริศนา 75 ข้อ ครอบคลุมลำดับ การวนซ้ำ ฟังก์ชัน เงื่อนไข การดีบั๊ก และการสร้างทาง",
       "ทุกปุ่มและทุกบล็อกเป็นรูปภาพ ไม่ต้องอ่านหนังสือก็เล่นได้",
-      "รันทีละขั้นและมีคำใบ้ทีละระดับ",
+      "คำใบ้ทีละระดับ ถ้าลองแล้วไม่สำเร็จ โปรแกรมก็ยังอยู่",
       "การตั้งค่าและการแจ้งปัญหาอยู่หลังการยืนยันผู้ปกครอง",
       "ความคืบหน้าเก็บไว้ในอุปกรณ์และ iCloud ของครอบครัวคุณเท่านั้น",
       "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
@@ -207,7 +207,7 @@
     "ar": [
       "75 لغزًا: التسلسل والحلقات التكرارية والدوال والشروط وتصحيح الأخطاء وبناء الطريق",
       "كل زر وكل كتلة صورة، فلا حاجة إلى القراءة",
-      "تشغيل خطوة بخطوة وتلميحات متدرجة",
+      "تلميحات متدرجة، وإذا لم تنجح المحاولة يبقى البرنامج كما هو",
       "الإعدادات وبلاغات الأخطاء خلف بوابة تحقق للوالدين",
       "يبقى التقدم على الجهاز وفي iCloud الخاص بعائلتك",
       "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
