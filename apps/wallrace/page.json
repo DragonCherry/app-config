@@ -1,0 +1,217 @@
+{
+  "appId": "wallrace",
+  "order": 48,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "길막기 대결 by 콩빌런",
+    "en": "Wall Race by KongVillain",
+    "ja": "Wall Race by KongVillain",
+    "zh_CN": "Wall Race by KongVillain",
+    "zh_TW": "Wall Race by KongVillain",
+    "es": "Wall Race by KongVillain",
+    "fr": "Wall Race by KongVillain",
+    "de": "Wall Race by KongVillain",
+    "pt_BR": "Wall Race by KongVillain",
+    "ru": "Wall Race by KongVillain",
+    "it": "Wall Race by KongVillain",
+    "tr": "Wall Race by KongVillain",
+    "id": "Wall Race by KongVillain",
+    "vi": "Wall Race by KongVillain",
+    "th": "Wall Race by KongVillain",
+    "ar": "Wall Race by KongVillain"
+  },
+  "tagline": {
+    "ko": "내 말은 앞으로, 상대 앞엔 벽을! 9×9 판에서 펼치는 길막기 두뇌 대결.",
+    "en": "Race to the far side and block your rival with walls on a 9×9 board.",
+    "ja": "自分のコマは前へ、相手の前にはかべを。9×9の盤で戦う頭脳レース。",
+    "zh_CN": "自己向前冲，给对手设关卡：9×9 棋盘上的头脑赛跑。",
+    "zh_TW": "自己向前衝，給對手設關卡：9×9 棋盤上的頭腦賽跑。",
+    "es": "Corre hasta el otro lado y bloquea a tu rival con muros en un tablero de 9×9.",
+    "fr": "Foncez vers l’autre bord et bloquez l’adversaire avec des murs sur un plateau 9×9.",
+    "de": "Lauf zur anderen Seite und blockiere den Gegner mit Mauern auf einem 9×9-Brett.",
+    "pt_BR": "Corra até o outro lado e bloqueie o rival com muros num tabuleiro 9×9.",
+    "ru": "Бегите на другую сторону и преграждайте путь сопернику стенами на поле 9×9.",
+    "it": "Corri fino all’altro lato e blocca l’avversario con i muri su una scacchiera 9×9.",
+    "tr": "9×9 tahtada karşı tarafa koş, rakibinin önüne duvar koy.",
+    "id": "Berlari ke sisi seberang dan halangi lawan dengan tembok di papan 9×9.",
+    "vi": "Chạy sang bờ bên kia và chặn đối thủ bằng tường trên bàn 9×9.",
+    "th": "วิ่งไปให้ถึงฝั่งตรงข้ามและวางกำแพงขวางคู่แข่งบนกระดาน 9×9",
+    "ar": "اركض إلى الجهة الأخرى واصنع جدرانًا أمام خصمك على لوح 9×9."
+  },
+  "hook": {
+    "headline": {
+      "ko": "달릴까, 막을까? 매 수가 고민되는 대결.",
+      "en": "Run or block? Every move is a choice.",
+      "ja": "進む？ふさぐ？毎手が悩ましい対戦。",
+      "zh_CN": "冲，还是挡？每一步都要想清楚。",
+      "zh_TW": "衝，還是擋？每一步都要想清楚。",
+      "es": "¿Correr o bloquear? Cada jugada es una decisión.",
+      "fr": "Foncer ou bloquer ? Chaque coup est un choix.",
+      "de": "Laufen oder blockieren? Jeder Zug ist eine Entscheidung.",
+      "pt_BR": "Correr ou bloquear? Cada jogada é uma escolha.",
+      "ru": "Бежать или строить стену? Каждый ход — выбор.",
+      "it": "Correre o bloccare? Ogni mossa è una scelta.",
+      "tr": "Koşmak mı, kapatmak mı? Her hamle bir seçim.",
+      "id": "Lari atau halangi? Setiap langkah adalah pilihan.",
+      "vi": "Chạy hay chặn? Mỗi nước đi là một lựa chọn.",
+      "th": "วิ่งหรือขวาง? ทุกตาคือการตัดสินใจ",
+      "ar": "تركض أم تسدّ الطريق؟ كل نقلة اختيار."
+    },
+    "intro": {
+      "ko": "말을 한 칸 옮기거나 벽 하나를 세워 먼저 반대편에 닿으면 이겨요. 컴퓨터 5단계와 둘이 하기를 평생 무료로 즐겨요.",
+      "en": "Move one step or place a wall; reach the other side first to win. Five computer levels and two-player mode, free for life.",
+      "ja": "1マス進むか、かべを1枚置くか。先に向こう側に着いたら勝ち。コンピューター5段階と2人対戦を、ずっと無料で。",
+      "zh_CN": "每回合走一步或放一道关卡，先到对面的一方获胜。五级电脑对手和双人对战，永久免费。",
+      "zh_TW": "每回合走一步或放一道關卡，先到對面的一方獲勝。五級電腦對手和雙人對戰，終身免費。",
+      "es": "Avanza una casilla o pon un muro; gana quien llegue primero al otro lado. Cinco niveles contra la máquina y modo para dos, gratis de por vida.",
+      "fr": "Avancez d’une case ou posez un mur ; le premier arrivé de l’autre côté gagne. Cinq niveaux contre l’ordinateur et mode à deux, gratuit à vie.",
+      "de": "Einen Schritt ziehen oder eine Mauer setzen – wer zuerst drüben ist, gewinnt. Fünf Computerstufen und Zwei-Spieler-Modus, lebenslang kostenlos.",
+      "pt_BR": "Ande uma casa ou coloque um muro; quem chegar primeiro ao outro lado vence. Cinco níveis contra o computador e modo para dois, grátis para sempre.",
+      "ru": "Шагните на клетку или поставьте стену; кто первым дойдёт до другого края, тот и победил. Пять уровней компьютера и игра вдвоём, бесплатно навсегда.",
+      "it": "Avanza di una casella o metti un muro; vince chi arriva per primo dall’altra parte. Cinque livelli contro il computer e modalità a due, gratis per sempre.",
+      "tr": "Bir adım ilerle ya da duvar koy; karşı tarafa ilk ulaşan kazanır. Beş bilgisayar seviyesi ve iki kişilik mod, ömür boyu ücretsiz.",
+      "id": "Maju satu langkah atau pasang tembok; yang pertama sampai di seberang menang. Lima level melawan komputer dan mode dua pemain, gratis selamanya.",
+      "vi": "Đi một ô hoặc đặt một bức tường; ai sang bờ bên kia trước sẽ thắng. Năm cấp đấu máy và chế độ hai người, miễn phí trọn đời.",
+      "th": "เดินหนึ่งช่องหรือวางกำแพงหนึ่งอัน ใครถึงฝั่งตรงข้ามก่อนชนะ คอมพิวเตอร์ห้าระดับและโหมดสองคน ฟรีตลอดไป",
+      "ar": "تقدّم خطوة أو ضع جدارًا؛ من يصل إلى الجهة الأخرى أولًا يفوز. خمسة مستويات ضد الحاسوب ووضع للاعبَين، مجانًا مدى الحياة."
+    }
+  },
+  "features": {
+    "ko": [
+      "9×9 판, 각자 벽 10개",
+      "벽으로 길을 완전히 막을 수는 없어요(항상 길이 남아요)",
+      "컴퓨터 5단계: 지름길 찾기부터 몇 수 앞을 읽는 강한 상대까지",
+      "한 기기로 둘이 하기",
+      "되돌리기, 벽 미리보기(초록=놓을 수 있음)",
+      "단계별 승·패 기록, iCloud 동기화, 16개 언어"
+    ],
+    "en": [
+      "9×9 board, 10 walls each",
+      "Walls can never fully block a path — a way always stays open",
+      "Five computer levels, from shortest-path runner to a player that reads moves ahead",
+      "Two players on one device",
+      "Undo, and a wall preview (green = it fits)",
+      "Wins and losses per level, iCloud sync, 16 languages"
+    ],
+    "ja": [
+      "9×9の盤、かべは各10枚",
+      "かべで道を完全にふさぐことはできません（必ず道が残ります）",
+      "コンピューター5段階：近道を走る相手から数手先を読む強敵まで",
+      "1台で2人対戦",
+      "元に戻す、かべのプレビュー（緑＝置ける）",
+      "レベル別の勝敗記録、iCloud同期、16言語"
+    ],
+    "zh_CN": [
+      "9×9 棋盘，每人 10 道关卡",
+      "关卡永远不能完全堵死道路",
+      "五级电脑：从走最短路线到能看几步的强敌",
+      "一台设备双人对战",
+      "撤销、关卡预览（绿色 = 可以放）",
+      "按难度记录胜负，iCloud 同步，16 种语言"
+    ],
+    "zh_TW": [
+      "9×9 棋盤，每人 10 道關卡",
+      "關卡永遠不能完全堵死道路",
+      "五級電腦：從走最短路線到能看幾步的強敵",
+      "一台裝置雙人對戰",
+      "復原、關卡預覽（綠色 = 可以放）",
+      "依難度記錄勝負，iCloud 同步，16 種語言"
+    ],
+    "es": [
+      "Tablero de 9×9, 10 muros cada uno",
+      "Los muros nunca cierran del todo el camino",
+      "Cinco niveles de máquina, del corredor por el camino corto a un rival que piensa jugadas por delante",
+      "Dos jugadores en un dispositivo",
+      "Deshacer y vista previa del muro (verde = cabe)",
+      "Victorias y derrotas por nivel, iCloud, 16 idiomas"
+    ],
+    "fr": [
+      "Plateau 9×9, 10 murs chacun",
+      "Les murs ne bloquent jamais complètement le passage",
+      "Cinq niveaux d’ordinateur, du coureur au plus court à un joueur qui anticipe",
+      "Deux joueurs sur un appareil",
+      "Annuler et aperçu du mur (vert = il tient)",
+      "Victoires et défaites par niveau, iCloud, 16 langues"
+    ],
+    "de": [
+      "9×9-Brett, je 10 Mauern",
+      "Mauern sperren den Weg nie ganz ab",
+      "Fünf Computerstufen, vom Kürzeste-Weg-Läufer bis zum vorausdenkenden Gegner",
+      "Zwei Spieler an einem Gerät",
+      "Rückgängig und Mauer-Vorschau (grün = passt)",
+      "Siege und Niederlagen pro Stufe, iCloud-Sync, 16 Sprachen"
+    ],
+    "pt_BR": [
+      "Tabuleiro 9×9, 10 muros para cada um",
+      "Os muros nunca fecham totalmente o caminho",
+      "Cinco níveis do computador, do corredor pelo caminho curto a um rival que pensa à frente",
+      "Dois jogadores no mesmo aparelho",
+      "Desfazer e prévia do muro (verde = cabe)",
+      "Vitórias e derrotas por nível, iCloud, 16 idiomas"
+    ],
+    "ru": [
+      "Поле 9×9, по 10 стен у каждого",
+      "Стены никогда не перекрывают путь полностью",
+      "Пять уровней компьютера: от бегуна по кратчайшему пути до соперника, просчитывающего ходы",
+      "Двое на одном устройстве",
+      "Отмена и предпросмотр стены (зелёная = подходит)",
+      "Победы и поражения по уровням, iCloud, 16 языков"
+    ],
+    "it": [
+      "Scacchiera 9×9, 10 muri a testa",
+      "I muri non chiudono mai del tutto la strada",
+      "Cinque livelli del computer, dal corridore sulla via breve a chi ragiona mosse avanti",
+      "Due giocatori su un dispositivo",
+      "Annulla e anteprima del muro (verde = ci sta)",
+      "Vittorie e sconfitte per livello, iCloud, 16 lingue"
+    ],
+    "tr": [
+      "9×9 tahta, herkese 10 duvar",
+      "Duvarlar yolu asla tamamen kapatamaz",
+      "Beş bilgisayar seviyesi: en kısa yoldan koşandan birkaç hamle önünü okuyan rakibe",
+      "Tek cihazda iki oyuncu",
+      "Geri al ve duvar önizlemesi (yeşil = sığar)",
+      "Seviyeye göre galibiyet ve mağlubiyet, iCloud, 16 dil"
+    ],
+    "id": [
+      "Papan 9×9, masing-masing 10 tembok",
+      "Tembok tidak pernah menutup jalan sepenuhnya",
+      "Lima level komputer, dari pelari jalur terpendek hingga lawan yang membaca langkah ke depan",
+      "Dua pemain di satu perangkat",
+      "Urungkan dan pratinjau tembok (hijau = muat)",
+      "Menang dan kalah per level, iCloud, 16 bahasa"
+    ],
+    "vi": [
+      "Bàn 9×9, mỗi người 10 bức tường",
+      "Tường không bao giờ chặn kín hoàn toàn đường đi",
+      "Năm cấp máy: từ kẻ chạy đường ngắn nhất đến đối thủ tính trước nhiều nước",
+      "Hai người trên một thiết bị",
+      "Hoàn tác và xem trước tường (xanh = đặt được)",
+      "Thắng thua theo cấp, iCloud, 16 ngôn ngữ"
+    ],
+    "th": [
+      "กระดาน 9×9 กำแพงคนละ 10 อัน",
+      "กำแพงปิดทางได้ไม่หมด ต้องมีทางเหลือเสมอ",
+      "คอมพิวเตอร์ห้าระดับ ตั้งแต่วิ่งทางลัดจนถึงคู่แข่งที่คิดล่วงหน้า",
+      "สองคนเล่นบนเครื่องเดียว",
+      "เลิกทำ และดูตัวอย่างกำแพง (เขียว = วางได้)",
+      "สถิติชนะแพ้แยกตามระดับ iCloud 16 ภาษา"
+    ],
+    "ar": [
+      "لوح 9×9، و10 جدران لكل لاعب",
+      "لا تغلق الجدران الطريق تمامًا أبدًا",
+      "خمسة مستويات للحاسوب: من عدّاء أقصر طريق إلى خصم يفكر بنقلات مسبقة",
+      "لاعبان على جهاز واحد",
+      "تراجع ومعاينة الجدار (الأخضر = يناسب)",
+      "الانتصارات والخسائر لكل مستوى، ومزامنة iCloud، و16 لغة"
+    ]
+  },
+  "screenshots": []
+}

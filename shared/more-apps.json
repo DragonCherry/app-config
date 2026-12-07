@@ -228,6 +228,26 @@
         "ko": "숫자 네 개로 24 만들기"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/make24.png?v=1"
+    },
+    {
+      "appId": "wallrace",
+      "bundleId": "com.kongvillain.wallrace",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Wall Race",
+        "ko": "길막기 대결",
+        "ja": "かべ置きレース",
+        "zh_CN": "筑墙赛跑",
+        "zh_TW": "築牆賽跑",
+        "ru": "Гонка стен"
+      },
+      "tagline": {
+        "en": "Race across, block with walls",
+        "ko": "달리고 막는 두뇌 대결"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wallrace.png?v=1"
     }
   ]
 }
