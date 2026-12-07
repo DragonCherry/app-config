@@ -20,7 +20,8 @@ site/                     # public App Store pages (plain HTML/CSS, no trackers;
 
 App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.html`, privacy
 `…/site/privacy.html` (one policy for all apps, en + ko), marketing `…/site/apps/<appId>.html`.
-Keep `privacy.html` in sync with what the apps actually send (today: Sentry crash reports only, IP/geo scrubbed).
+Keep `privacy.html` in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
+devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md).
 
 URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json`
 
