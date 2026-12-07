@@ -48,6 +48,8 @@ const ICON = {
   bug: svg('<rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 11v8M3.5 13H8m8 0h4.5M4.5 7.5 8.5 10m11-2.500L15.5 10M4.500 19l4-2.500m11 2.500-4-2.500M9.5 7.500 8 4.500m6.500 3L16 4.500"/>'),
   idea: svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.6.5 1 1.2 1 2.100h5c0-.9.4-1.6 1-2.100A6 6 0 0 0 12 3Z"/>'),
   device: svg('<rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/>'),
+  play: svg('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.500 4.500 2.500-4.500 2.500Z"/>'),
+  code: svg('<path d="m8.500 8-4 4 4 4m7-8 4 4-4 4M13.500 6l-3 12"/>'),
 };
 
 const STATUS = { released: LABELS['status.released'], 'coming-soon': LABELS['status.coming-soon'], hold: LABELS['status.hold'] };
@@ -168,10 +170,15 @@ jsBlock('site/kk-page.js', 'strings', `var LANGS = ${JSON.stringify(LANGS)};\n  
 // index
 const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${t(STATUS[a.status])}</span></span></a></li>`).join('\n');
 const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt><dd>${t(p.body)}</dd></div>`).join('\n');
+// what we do (media content, software): same clean list as the philosophy, with a line icon
+const work = company.work.map((w, i) => {
+  if (!ICON[w.icon]) throw new Error(`site-src/company.json work[${i}]: unknown icon ${w.icon}`);
+  return `    <div>${ICON[w.icon]}<div class="work-text"><dt>${t(w.title, `work[${i}].title`)}</dt><dd>${t(w.body, `work[${i}].body`)}</dd></div></div>`;
+}).join('\n');
 const channels = company.channels.map((c) => `    <li><a class="external" href="${c.url}" rel="noopener">${t(c.name)}</a></li>`).join('\n');
 page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
   `${company.intro.ko} ${listed.map((a) => a.name.ko).join(', ')}. ${company.intro.en} ${listed.map((a) => a.name.en).join(', ')}.`,
-  fill(tpl('index'), { ...L, companyName: t(company.name), headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
+  fill(tpl('index'), { ...L, companyName: t(company.name), headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), workTitle: t(company.workTitle, 'workTitle'), work, philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
 
 // support
 const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${L['label.faq']}</a><a href="apps/${a.appId}.html#contact">${L['label.contact']}</a></span></li>`).join('\n');
