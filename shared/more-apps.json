@@ -16,7 +16,7 @@
         "en": "Split recordings, play anywhere",
         "ko": "음원 자르고 바로 재생"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=2"
     },
     {
       "appId": "wordcurve",
@@ -36,7 +36,7 @@
         "en": "English words that stick, rank by rank",
         "ko": "등급을 올리며 오래 기억하는 영어 단어"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=2"
     },
     {
       "appId": "kongjump",
@@ -55,7 +55,7 @@
         "en": "Jump, throw beans, beat bosses",
         "ko": "콩 던지며 달리는 점프 모험"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongjump.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongjump.png?v=2"
     },
     {
       "appId": "chess3d",
@@ -71,7 +71,7 @@
         "en": "3D chess for the whole family",
         "ko": "온 가족이 함께 두는 3D 체스"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/chess3d.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/chess3d.png?v=2"
     },
     {
       "appId": "janggi",
@@ -87,7 +87,7 @@
         "en": "Korean chess, traditional rules",
         "ko": "전통 규칙 그대로의 한국 장기"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/janggi.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/janggi.png?v=2"
     },
     {
       "appId": "gomoku",
@@ -103,7 +103,7 @@
         "en": "Get five in a row first",
         "ko": "다섯 알을 먼저 잇는 오목"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/gomoku.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/gomoku.png?v=2"
     },
     {
       "appId": "reversi",
@@ -119,7 +119,7 @@
         "en": "Easy-to-learn 8×8 Reversi",
         "ko": "누구나 쉽게 배우는 8×8 리버시"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/reversi.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/reversi.png?v=2"
     },
     {
       "appId": "kidscoding",
@@ -135,7 +135,7 @@
         "en": "Coding puzzles with blocks",
         "ko": "명령 블록으로 푸는 코딩 퍼즐"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kidscoding.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kidscoding.png?v=2"
     },
     {
       "appId": "kongenglish",
@@ -151,7 +151,7 @@
         "en": "First English words by ear",
         "ko": "듣고 말하며 배우는 첫 영어"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=2"
     }
   ]
 }
