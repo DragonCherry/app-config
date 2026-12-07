@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:00:00Z",
+  "updatedAt": "2026-12-07T13:00:00Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -188,6 +188,26 @@
         "ko": "매일 새 퍼즐과 난이도 5단계"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/sudoku.png?v=2"
+    },
+    {
+      "appId": "nonogram",
+      "bundleId": "com.kongvillain.nonogram",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Nonogram",
+        "ko": "그림 퍼즐",
+        "ja": "お絵かきロジック",
+        "zh_CN": "数织",
+        "zh_TW": "數織",
+        "ru": "Японский кроссворд"
+      },
+      "tagline": {
+        "en": "Fill squares from clues, reveal pictures",
+        "ko": "숫자 단서로 칠해 그림 완성"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/nonogram.png?v=1"
     }
   ]
 }
