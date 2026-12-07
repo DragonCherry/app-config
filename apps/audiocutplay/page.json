@@ -1,0 +1,41 @@
+{
+  "appId": "audiocutplay",
+  "order": 5,
+  "listed": true,
+  "status": "released",
+  "appStoreId": "6840907747",
+  "kids": false,
+  "platforms": [
+    "iPhone"
+  ],
+  "name": {
+    "ko": "오디오 컷 by 콩빌런",
+    "en": "Audio Cut by KongVillain"
+  },
+  "tagline": {
+    "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생.",
+    "en": "Cut long recordings into parts and play them anywhere."
+  },
+  "features": {
+    "ko": [
+      "긴 녹음의 무음 구간을 찾아 자동으로 나누기",
+      "파형에서 분할 지점 추가·이동·삭제, 앞뒤 자르기, 실행 취소",
+      "파일 앱에서 음원 파일, 폴더, zip 가져오기",
+      "백그라운드·잠금 화면 재생, 반복과 A-B 구간 반복",
+      "재생목록 만들기, 음원 추가와 순서 바꾸기",
+      "iCloud 백업, 보관함 전체를 zip으로 내보내기",
+      "한국어·영어, 계정 필요 없음, 파일은 내 기기에만"
+    ],
+    "en": [
+      "Auto-split long recordings at the silences",
+      "Add, move or remove split points on the waveform, trim the ends, undo any step",
+      "Import audio files, folders or zip archives from the Files app",
+      "Background and lock-screen playback, repeat and A-B loop",
+      "Playlists: add tracks and put them in any order",
+      "Optional iCloud backup, export the whole library as one zip",
+      "English and Korean, no account needed, your files stay on your device"
+    ]
+  },
+  "privacyUrl": "https://dragoncherry.github.io/audiofileplayer-support/privacy.html",
+  "screenshots": []
+}

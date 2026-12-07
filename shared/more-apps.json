@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:01:18Z",
+  "updatedAt": "2026-12-07T08:19:28Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -9,12 +9,12 @@
       "released": true,
       "kidsSafe": true,
       "name": {
-        "en": "Audio Cut & Play",
-        "ko": "오디오 컷&플레이"
+        "en": "Audio Cut",
+        "ko": "오디오 컷"
       },
       "tagline": {
-        "en": "Split recordings, play anywhere",
-        "ko": "음원 자르고 바로 재생"
+        "en": "Cut long recordings into parts and play them",
+        "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=2"
     },

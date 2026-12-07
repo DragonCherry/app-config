@@ -59,7 +59,7 @@ URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json
 
 ## Ads (배너 광고)
 
-Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve. Children's apps never. Full rules: KongKit `docs/ADS.md`.
+Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve, audiocutplay (from its version after 0.2.0). Children's apps never. Full rules: KongKit `docs/ADS.md`.
 
 | Key | Meaning |
 |---|---|
