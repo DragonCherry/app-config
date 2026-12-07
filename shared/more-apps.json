@@ -208,6 +208,26 @@
         "ko": "숫자 단서로 칠해 그림 완성"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/nonogram.png?v=1"
+    },
+    {
+      "appId": "make24",
+      "bundleId": "com.kongvillain.make24",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Make 24",
+        "ko": "24 만들기",
+        "ja": "24をつくろう",
+        "zh_CN": "算24点",
+        "zh_TW": "算24點",
+        "ru": "Собери 24"
+      },
+      "tagline": {
+        "en": "Four numbers, + − × ÷, make 24",
+        "ko": "숫자 네 개로 24 만들기"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/make24.png?v=1"
     }
   ]
 }
