@@ -15,20 +15,5 @@
     "interstitialMinIntervalSec": 180,
     "rewardedEnabled": false
   },
-  "notices": [
-    {
-      "id": "welcome-2026-12",
-      "title": {
-        "en": "Welcome to Chess 3D",
-        "ko": "체스 3D에 오신 것을 환영합니다"
-      },
-      "body": {
-        "en": "This is an early test build. Thanks for playing!",
-        "ko": "초기 테스트 버전이에요. 플레이해 주셔서 고마워요!"
-      },
-      "startAt": "2026-12-06T00:00:00Z",
-      "endAt": "2027-01-31T00:00:00Z",
-      "showOnce": true
-    }
-  ]
+  "notices": []
 }
