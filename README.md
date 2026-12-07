@@ -39,7 +39,7 @@ Static pages built from one set of templates: change the format once, rebuild, c
   `screenshots` (paths under `site/`, e.g. `assets/screenshots/<appId>/1.png`), `privacyUrl` (optional: only for an
   app whose policy really differs; a path under `site/` or an https URL. Default: the common `privacy.html`).
 - **Contact is e-mail only** (konggremlin@gmail.com): no forms, issue trackers or chat links. The site's three links
-  use subjects `[문의][<appId>]`, `[BUG][<appId>]`, `[IDEA][<appId>]`.
+  use subjects `[문의][<appId>]` and `[FEEDBACK][<appId>]` (bugs and ideas in one; old `[BUG]` / `[IDEA]` still triaged).
 - Language: `?lang=ko|en`, else the browser language (`#ko` / `#en` links still work).
 - Existing URLs are in App Store records and app builds: never rename or move them.
 
