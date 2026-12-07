@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:36:30Z",
+  "updatedAt": "2026-12-07T08:01:18Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -56,6 +56,102 @@
         "ko": "콩 던지며 달리는 점프 모험"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongjump.png"
+    },
+    {
+      "appId": "chess3d",
+      "bundleId": "com.kongvillain.chess3d",
+      "appStoreId": "6843582681",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "3D Chess",
+        "ko": "3D체스"
+      },
+      "tagline": {
+        "en": "3D chess for the whole family",
+        "ko": "온 가족이 함께 두는 3D 체스"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/chess3d.png"
+    },
+    {
+      "appId": "janggi",
+      "bundleId": "com.kongvillain.janggi",
+      "appStoreId": "6843582977",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Janggi",
+        "ko": "장기"
+      },
+      "tagline": {
+        "en": "Korean chess, traditional rules",
+        "ko": "전통 규칙 그대로의 한국 장기"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/janggi.png"
+    },
+    {
+      "appId": "gomoku",
+      "bundleId": "com.kongvillain.gomoku",
+      "appStoreId": "6843582821",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Gomoku",
+        "ko": "오목"
+      },
+      "tagline": {
+        "en": "Get five in a row first",
+        "ko": "다섯 알을 먼저 잇는 오목"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/gomoku.png"
+    },
+    {
+      "appId": "reversi",
+      "bundleId": "com.kongvillain.reversi",
+      "appStoreId": "6843582963",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Reversi",
+        "ko": "리버시"
+      },
+      "tagline": {
+        "en": "Easy-to-learn 8×8 Reversi",
+        "ko": "누구나 쉽게 배우는 8×8 리버시"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/reversi.png"
+    },
+    {
+      "appId": "kidscoding",
+      "bundleId": "com.kongvillain.kidscoding",
+      "appStoreId": "6843583282",
+      "released": false,
+      "kidsSafe": true,
+      "name": {
+        "en": "Kids Coding",
+        "ko": "키즈코딩"
+      },
+      "tagline": {
+        "en": "Coding puzzles with blocks",
+        "ko": "명령 블록으로 푸는 코딩 퍼즐"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kidscoding.png"
+    },
+    {
+      "appId": "kongenglish",
+      "bundleId": "com.kongvillain.kongenglish",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": true,
+      "name": {
+        "en": "Kids English",
+        "ko": "키즈잉글리시"
+      },
+      "tagline": {
+        "en": "First English words by ear",
+        "ko": "듣고 말하며 배우는 첫 영어"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png"
     }
   ]
 }
