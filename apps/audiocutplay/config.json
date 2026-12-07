@@ -12,7 +12,7 @@
     "enabled": false,
     "bannerEnabled": false,
     "nonPersonalizedOnly": true,
-    "testPreview": true,
+    "testPreview": false,
     "units": {
       "banner": "ca-app-pub-9197473519242787/2859919740"
     },
