@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:52:57Z",
+  "updatedAt": "2026-12-07T12:00:00Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -152,6 +152,22 @@
         "ko": "듣고 말하며 배우는 첫 영어"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=2"
+    },
+    {
+      "appId": "timestables",
+      "bundleId": "com.kongvillain.timestables",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": true,
+      "name": {
+        "en": "Times Tables",
+        "ko": "구구단"
+      },
+      "tagline": {
+        "en": "Times tables as a game",
+        "ko": "게임하며 익히는 구구단"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/timestables.png?v=1"
     },
     {
       "appId": "sudoku",
