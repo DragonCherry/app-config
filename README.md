@@ -23,7 +23,7 @@ site/                     # public pages (static, no external scripts, no tracki
   site-chrome.css site.css site.js assets/           # common look; style.css + kk-page.* = notices/FAQ
 ```
 
-## Company site (콩빌런 컴퍼니)
+## Company site (콩빌런패밀리)
 
 Static pages built from one set of templates: change the format once, rebuild, commit the output.
 
