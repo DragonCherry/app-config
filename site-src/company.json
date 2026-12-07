@@ -58,5 +58,46 @@
         "en": "We never use ads that get in your way. Only the small banner needed to keep things running."
       }
     }
+  ],
+  "channelsTitle": {
+    "ko": "콩빌런패밀리 채널",
+    "en": "Follow KongVillain Family"
+  },
+  "channels": [
+    {
+      "name": {
+        "ko": "유튜브",
+        "en": "YouTube"
+      },
+      "url": "https://www.youtube.com/channel/UC5YpfiXsCoeuLBpCH1pnZEg"
+    },
+    {
+      "name": {
+        "ko": "인스타그램",
+        "en": "Instagram"
+      },
+      "url": "https://www.instagram.com/konggremlin/"
+    },
+    {
+      "name": {
+        "ko": "네이버 블로그",
+        "en": "Naver Blog (Korean)"
+      },
+      "url": "https://blog.naver.com/firedreamer"
+    },
+    {
+      "name": {
+        "ko": "네이버 클립",
+        "en": "Naver Clip (Korean)"
+      },
+      "url": "https://clip.naver.com/@kongvillain"
+    },
+    {
+      "name": {
+        "ko": "워드프레스 (영문)",
+        "en": "WordPress"
+      },
+      "url": "https://kongvillain.wordpress.com"
+    }
   ]
 }

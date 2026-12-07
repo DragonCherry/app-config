@@ -32,6 +32,7 @@
       var keep = false;
       if (href.charAt(0) === '#') return;
       if (/^mailto:/i.test(href)) keep = !kids;
+      else if (!kids && a.classList.contains('external')) keep = true;   // channel links open outside (non-kids)
       else {
         var url = new URL(href, location.href);
         var same = url.origin === location.origin || url.origin === 'https://dragoncherry.github.io';
