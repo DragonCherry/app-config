@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:19:28Z",
+  "updatedAt": "2026-12-07T09:52:57Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -152,6 +152,26 @@
         "ko": "듣고 말하며 배우는 첫 영어"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=2"
+    },
+    {
+      "appId": "sudoku",
+      "bundleId": "com.kongvillain.sudoku",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Sudoku",
+        "ko": "스도쿠",
+        "ja": "数独",
+        "zh_CN": "数独",
+        "zh_TW": "數獨",
+        "ru": "Судоку"
+      },
+      "tagline": {
+        "en": "A daily puzzle and five levels, one answer each",
+        "ko": "매일 새 퍼즐과 난이도 5단계"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/sudoku.png?v=2"
     }
   ]
 }

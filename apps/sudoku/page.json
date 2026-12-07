@@ -1,0 +1,179 @@
+{
+  "appId": "sudoku",
+  "order": 45,
+  "listed": true,
+  "status": "coming-soon",
+  "appStoreId": "",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "스도쿠 by 콩빌런",
+    "en": "Sudoku by KongVillain",
+    "ja": "Sudoku by KongVillain",
+    "zh_CN": "Sudoku by KongVillain",
+    "zh_TW": "Sudoku by KongVillain",
+    "es": "Sudoku by KongVillain",
+    "fr": "Sudoku by KongVillain",
+    "de": "Sudoku by KongVillain",
+    "pt_BR": "Sudoku by KongVillain",
+    "ru": "Sudoku by KongVillain",
+    "it": "Sudoku by KongVillain",
+    "tr": "Sudoku by KongVillain",
+    "id": "Sudoku by KongVillain",
+    "vi": "Sudoku by KongVillain",
+    "th": "Sudoku by KongVillain",
+    "ar": "Sudoku by KongVillain"
+  },
+  "tagline": {
+    "ko": "매일 새 퍼즐과 난이도 5단계, 답이 하나뿐인 9×9 스도쿠.",
+    "en": "A 9×9 Sudoku with one answer per puzzle, five levels and a daily puzzle.",
+    "ja": "答えがひとつだけの9×9数独。5段階の難易度と今日のパズル。",
+    "zh_CN": "每道题只有一个答案的 9×9 数独,五个难度,每日一题。",
+    "zh_TW": "每道題只有一個答案的 9×9 數獨,五個難度,每日一題。",
+    "es": "Sudoku 9×9 con una sola solución, cinco niveles y un reto diario.",
+    "fr": "Un Sudoku 9×9 à solution unique, cinq niveaux et une grille du jour.",
+    "de": "Ein 9×9-Sudoku mit genau einer Lösung, fünf Stufen und einem Tagesrätsel.",
+    "pt_BR": "Sudoku 9×9 com uma única resposta, cinco níveis e um desafio diário.",
+    "ru": "Судоку 9×9 с единственным решением, пятью уровнями и головоломкой дня.",
+    "it": "Un Sudoku 9×9 con una sola soluzione, cinque livelli e un puzzle del giorno.",
+    "tr": "Tek çözümlü 9×9 Sudoku: beş seviye ve günün bulmacası.",
+    "id": "Sudoku 9×9 dengan satu jawaban, lima level, dan teka-teki harian.",
+    "vi": "Sudoku 9×9 chỉ một đáp án, năm cấp độ và câu đố hôm nay.",
+    "th": "ซูโดกุ 9×9 ที่มีคำตอบเดียว 5 ระดับ และปริศนาประจำวัน",
+    "ar": "سودوكو 9×9 بحل واحد لكل لغز، وخمسة مستويات، ولغز اليوم."
+  },
+  "features": {
+    "ko": [
+      "답이 딱 하나인 퍼즐, 풀이 기술로 정한 난이도 5단계",
+      "매일 모두에게 같은 오늘의 퍼즐",
+      "화면을 가득 채우는 큰 판과 큼직한 숫자 버튼",
+      "메모, 되돌리기, 지우기, 퍼즐마다 힌트 3번",
+      "난이도별 완료 수와 최고 기록, iCloud 동기화",
+      "16개 언어, 오프라인 플레이, 계정 필요 없음"
+    ],
+    "en": [
+      "Puzzles with exactly one answer, five levels set by solving technique",
+      "A daily puzzle, the same for everyone",
+      "A big board that fills the screen and large number keys",
+      "Notes, undo, erase and 3 hints per puzzle",
+      "Puzzles solved and best time per level, iCloud sync",
+      "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "答えがひとつだけのパズル、解き方のテクニックで決めた5段階",
+      "全員が同じ今日のパズル",
+      "画面いっぱいの大きな盤面と大きな数字ボタン",
+      "メモ、元に戻す、消す、パズルごとにヒント3回",
+      "レベルごとのクリア数とベストタイム、iCloud同期",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "每道题只有一个答案,按解题技巧分五个难度",
+      "人人相同的每日一题",
+      "铺满屏幕的大棋盘和大数字按钮",
+      "标记、撤销、删除,每题 3 次提示",
+      "按难度统计完成数和最快用时,iCloud 同步",
+      "支持 16 种语言,离线可玩,无需账号"
+    ],
+    "zh_TW": [
+      "每道題只有一個答案,依解題技巧分五個難度",
+      "人人相同的每日一題",
+      "鋪滿螢幕的大盤面和大數字按鈕",
+      "標記、復原、清除,每題 3 次提示",
+      "依難度統計完成數和最快用時,iCloud 同步",
+      "支援 16 種語言,離線可玩,無需帳號"
+    ],
+    "es": [
+      "Sudokus con una sola solución, cinco niveles según la técnica necesaria",
+      "Un reto diario, el mismo para todos",
+      "Un tablero grande que llena la pantalla y teclas numéricas grandes",
+      "Notas, deshacer, borrar y 3 pistas por sudoku",
+      "Sudokus resueltos y mejor tiempo por nivel, sincronización con iCloud",
+      "16 idiomas, se juega sin conexión, sin cuenta"
+    ],
+    "fr": [
+      "Des grilles à solution unique, cinq niveaux selon la technique requise",
+      "Une grille du jour, la même pour tous",
+      "Une grande grille qui remplit l’écran et de grandes touches",
+      "Notes, annuler, effacer et 3 indices par grille",
+      "Grilles résolues et meilleur temps par niveau, synchronisation iCloud",
+      "16 langues, jouable hors ligne, sans compte"
+    ],
+    "de": [
+      "Rätsel mit genau einer Lösung, fünf Stufen nach Lösungstechnik",
+      "Ein Tagesrätsel, für alle gleich",
+      "Ein großes Spielfeld über die ganze Breite und große Zahlentasten",
+      "Notizen, Rückgängig, Löschen und 3 Tipps pro Rätsel",
+      "Gelöste Rätsel und Bestzeit pro Stufe, iCloud-Sync",
+      "16 Sprachen, offline spielbar, kein Konto nötig"
+    ],
+    "pt_BR": [
+      "Desafios com uma única resposta, cinco níveis pela técnica necessária",
+      "Um desafio diário, igual para todos",
+      "Um tabuleiro grande que ocupa a tela e teclas numéricas grandes",
+      "Notas, desfazer, apagar e 3 dicas por desafio",
+      "Desafios resolvidos e melhor tempo por nível, sincronização com iCloud",
+      "16 idiomas, joga offline, sem conta"
+    ],
+    "ru": [
+      "Головоломки с единственным решением, пять уровней по приёмам решения",
+      "Головоломка дня, одна для всех",
+      "Большое поле на весь экран и крупные кнопки цифр",
+      "Заметки, отмена, стирание и 3 подсказки на головоломку",
+      "Решённые головоломки и лучшее время по уровням, синхронизация iCloud",
+      "16 языков, игра без интернета, без аккаунта"
+    ],
+    "it": [
+      "Schemi con una sola soluzione, cinque livelli in base alla tecnica",
+      "Un puzzle del giorno, uguale per tutti",
+      "Una griglia grande che riempie lo schermo e tasti numerici grandi",
+      "Note, annulla, cancella e 3 suggerimenti per schema",
+      "Schemi risolti e miglior tempo per livello, sincronizzazione iCloud",
+      "16 lingue, si gioca offline, nessun account"
+    ],
+    "tr": [
+      "Tek çözümlü bulmacalar, çözüm tekniğine göre beş seviye",
+      "Herkes için aynı günün bulmacası",
+      "Ekranı dolduran büyük tahta ve büyük rakam tuşları",
+      "Notlar, geri alma, silme ve bulmaca başına 3 ipucu",
+      "Seviyeye göre çözülen bulmaca ve en iyi süre, iCloud eşitleme",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Teka-teki dengan satu jawaban, lima level menurut teknik penyelesaian",
+      "Teka-teki harian yang sama untuk semua",
+      "Papan besar memenuhi layar dan tombol angka besar",
+      "Catatan, urungkan, hapus, dan 3 petunjuk per teka-teki",
+      "Jumlah selesai dan waktu terbaik per level, sinkron iCloud",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Câu đố chỉ một đáp án, năm cấp độ theo kỹ thuật giải",
+      "Câu đố hôm nay, giống nhau cho mọi người",
+      "Bàn lớn đầy màn hình và nút số to",
+      "Ghi chú, hoàn tác, xóa và 3 gợi ý mỗi câu đố",
+      "Số câu đã giải và thời gian tốt nhất theo cấp, đồng bộ iCloud",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "ปริศนาที่มีคำตอบเดียว 5 ระดับตามเทคนิคที่ใช้แก้",
+      "ปริศนาประจำวันที่เหมือนกันสำหรับทุกคน",
+      "กระดานใหญ่เต็มจอและปุ่มตัวเลขขนาดใหญ่",
+      "โน้ต ย้อนกลับ ลบ และคำใบ้ 3 ครั้งต่อปริศนา",
+      "จำนวนที่แก้ได้และเวลาดีที่สุดแยกตามระดับ ซิงก์ iCloud",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "ألغاز بحل واحد فقط، وخمسة مستويات حسب أسلوب الحل",
+      "لغز اليوم، نفسه للجميع",
+      "لوحة كبيرة تملأ الشاشة وأزرار أرقام كبيرة",
+      "ملاحظات وتراجع ومسح و3 تلميحات لكل لغز",
+      "عدد الألغاز المحلولة وأفضل وقت لكل مستوى، ومزامنة iCloud",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
+    ]
+  },
+  "screenshots": []
+}
