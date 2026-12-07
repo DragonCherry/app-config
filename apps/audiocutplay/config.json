@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "audiocutplay",
+  "updatedAt": "2026-12-07T07:30:00Z",
+  "minSupportedVersion": "0.1.0",
+  "latestVersion": "0.2.0",
+  "storeUrls": {
+    "ios": "https://apps.apple.com/app/id6840907747"
+  },
+  "features": {},
+  "ads": {
+    "enabled": false,
+    "bannerEnabled": false,
+    "nonPersonalizedOnly": true,
+    "testPreview": true
+  },
+  "notices": []
+}
