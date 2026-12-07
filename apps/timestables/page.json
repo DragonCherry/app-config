@@ -52,7 +52,7 @@
       "큰 숫자 패드로 직접 입력하거나, 어린 아이는 4개 중 고르기",
       "콤보, 별 1~3개, 연습할수록 커지는 등급 엠블럼, 콩빌런의 신나는 반응. 시간 막대는 틀린 것으로 치지 않아요",
       "틀린 문제는 몇 문제 뒤에 다시, 그 뒤로는 간격을 두고 복습. 단마다 숙달 지도와 왕관",
-      "구구단 외우기: 단 전체를 보여 주고 소리 내어 읽어 줘요",
+      "구구단 외우기: 단 전체를 한눈에 보여 줘요",
       "설정과 단별 학습 현황은 보호자 확인 뒤에",
       "진행 기록은 기기와 가족의 iCloud에만 저장",
       "광고 없음, 가입 없음, 오프라인 플레이"
@@ -63,7 +63,7 @@
       "Answer on a big number pad, or pick from 4 for younger kids",
       "Combos, 1 to 3 stars, rank emblems that grow with practice and cheerful KongVillain reactions; the gentle timer never fails anyone",
       "A missed fact comes back a few questions later, then in spaced review, with a mastery map and crowns per table",
-      "Learn the table: the whole table on screen, read aloud",
+      "Learn the table: the whole table on one screen",
       "Settings and progress per table behind a parent check",
       "Progress stays on the device and your family’s own iCloud",
       "No ads, no sign-up, plays offline"
@@ -74,7 +74,7 @@
       "大きな数字パッドで入力するか、小さな子は4つから選ぶ",
       "コンボ、星1〜3つ、練習するほど育つランクのエンブレム、コンビランの楽しいリアクション。時間のバーで不正解になることはありません",
       "まちがえた問題は数問あとにもう一度、そのあとは間隔をあけて復習。段ごとの習得マップと王冠",
-      "九九をおぼえる：段全体を表示して読み上げ",
+      "九九をおぼえる：段全体をひと目で表示",
       "設定と段ごとの学習の進み具合は保護者確認の先にあります",
       "進み具合は端末とご家族のiCloudにだけ保存",
       "広告なし、登録不要、オフラインでプレイ可能"
@@ -85,7 +85,7 @@
       "用大号数字键盘作答，年幼的孩子也可以四选一",
       "连击、1 到 3 颗星、越练越高级的等级徽章，还有 KongVillain 的欢快反应；温和的计时条从不判错",
       "答错的题几题之后会再出现，之后按间隔复习；每个数都有掌握图和皇冠",
-      "学乘法表：整张表显示在屏幕上，并朗读出来",
+      "学乘法表：整张表一屏看全",
       "设置和各乘法表的学习进度都需要先通过家长验证",
       "学习进度只保存在设备和你家人自己的 iCloud 中",
       "无广告，无需注册，离线可玩"
@@ -96,7 +96,7 @@
       "用大大的數字鍵盤作答，年紀小的孩子也可以四選一",
       "連擊、1 到 3 顆星、越練越升級的等級徽章，還有 KongVillain 的歡樂反應；溫和的計時條從不判錯",
       "答錯的題目幾題之後會再出現，之後依間隔複習；每個數都有熟練地圖和皇冠",
-      "學乘法表：整張表顯示在畫面上，並朗讀出來",
+      "學乘法表：整張表一次看完",
       "設定和各乘法表的學習進度需先通過家長驗證",
       "進度只儲存在裝置與你家人自己的 iCloud",
       "沒有廣告，不需註冊，可離線遊玩"
@@ -107,7 +107,7 @@
       "Responde con un teclado numérico grande o, para los más pequeños, elige entre 4",
       "Combos, de 1 a 3 estrellas, emblemas de rango que crecen con la práctica y las alegres reacciones de KongVillain; el temporizador es amable y nunca hace fallar",
       "Un fallo vuelve unas preguntas después y luego en repasos espaciados, con un mapa de dominio y coronas por tabla",
-      "Aprender la tabla: la tabla entera en pantalla, leída en voz alta",
+      "Aprender la tabla: la tabla entera en una pantalla",
       "Los ajustes y el progreso por tabla están tras una verificación para padres",
       "El progreso se queda en el dispositivo y en el iCloud de tu propia familia",
       "Sin anuncios, sin registro, funciona sin conexión"
@@ -118,7 +118,7 @@
       "Répondre sur un grand pavé numérique ou, pour les plus petits, choisir parmi 4",
       "Combos, 1 à 3 étoiles, emblèmes de rang qui grandissent avec l’entraînement et réactions joyeuses de KongVillain ; le minuteur, tout doux, ne fait jamais échouer",
       "Une erreur revient quelques questions plus tard, puis en révisions espacées, avec une carte de maîtrise et des couronnes par table",
-      "Apprendre la table : toute la table à l’écran, lue à voix haute",
+      "Apprendre la table : toute la table sur un seul écran",
       "Réglages et progression par table protégés par un contrôle parental",
       "La progression reste sur l’appareil et dans l’iCloud de votre famille",
       "Sans publicité, sans inscription, jeu hors ligne"
@@ -129,7 +129,7 @@
       "Antworten über einen großen Ziffernblock oder, für Jüngere, aus 4 wählen",
       "Kombos, 1 bis 3 Sterne, Rang-Abzeichen, die mit dem Üben wachsen, und fröhliche Reaktionen von KongVillain; der sanfte Zeitbalken lässt niemanden scheitern",
       "Eine falsche Aufgabe kommt ein paar Fragen später wieder, danach in verteilter Wiederholung, mit Lernkarte und Kronen pro Reihe",
-      "Reihe lernen: die ganze Reihe auf dem Bildschirm, laut vorgelesen",
+      "Reihe lernen: die ganze Reihe auf einem Bildschirm",
       "Einstellungen und Fortschritt pro Reihe liegen hinter einer Elternabfrage",
       "Der Fortschritt bleibt auf dem Gerät und in der eigenen iCloud deiner Familie",
       "Keine Werbung, keine Anmeldung, spielbar ohne Internet"
@@ -140,7 +140,7 @@
       "Responda num teclado numérico grande ou, para os menores, escolha entre 4",
       "Combos, de 1 a 3 estrelas, emblemas de nível que crescem com a prática e as reações animadas do KongVillain; o cronômetro é gentil e nunca faz errar",
       "Um erro volta algumas perguntas depois e, em seguida, em revisões espaçadas, com um mapa de domínio e coroas por tabuada",
-      "Aprender a tabuada: a tabuada inteira na tela, lida em voz alta",
+      "Aprender a tabuada: a tabuada inteira numa tela",
       "Configurações e progresso por tabuada ficam atrás de uma verificação para pais",
       "O progresso fica no aparelho e no iCloud da sua própria família",
       "Sem anúncios, sem cadastro, funciona offline"
@@ -151,7 +151,7 @@
       "Ответ на большой цифровой клавиатуре или, для малышей, выбор из 4",
       "Комбо, от 1 до 3 звёзд, ранговые эмблемы, которые растут с практикой, и весёлые реакции KongVillain; мягкая полоска времени никогда не засчитывает ошибку",
       "Ошибка возвращается через несколько примеров, а потом — в интервальном повторении; карта освоения и короны для каждого числа",
-      "«Учить таблицу»: вся таблица на экране, с чтением вслух",
+      "«Учить таблицу»: вся таблица на одном экране",
       "Настройки и прогресс по каждому числу защищены родительским контролем",
       "Прогресс хранится на устройстве и в личном iCloud вашей семьи",
       "Без рекламы, без регистрации, работает офлайн"
@@ -162,7 +162,7 @@
       "Rispondi con un grande tastierino numerico oppure, per i più piccoli, scegli tra 4",
       "Combo, da 1 a 3 stelle, emblemi di grado che crescono con la pratica e le reazioni allegre di KongVillain; il timer è gentile e non fa mai sbagliare",
       "Un errore torna qualche domanda dopo e poi nei ripassi distanziati, con una mappa dei progressi e corone per ogni tabellina",
-      "Impara la tabellina: tutta la tabellina sullo schermo, letta ad alta voce",
+      "Impara la tabellina: tutta la tabellina in una schermata",
       "Impostazioni e progressi per tabellina sono protetti da un controllo per genitori",
       "I progressi restano sul dispositivo e nell'iCloud della tua famiglia",
       "Niente pubblicità, nessuna registrazione, funziona offline"
@@ -173,7 +173,7 @@
       "Büyük rakam tuşlarıyla cevap ver ya da küçükler için 4 seçenekten seç",
       "Kombolar, 1–3 yıldız, pratikle büyüyen rütbe amblemleri ve KongVillain'in neşeli tepkileri; nazik süre çubuğu asla yanlış saymaz",
       "Yanlış cevaplanan işlem birkaç soru sonra yeniden gelir, sonra aralıklı tekrarla; her sayı için ustalık haritası ve taç",
-      "Tabloyu öğren: tablonun tamamı ekranda, sesli okunur",
+      "Tabloyu öğren: tablonun tamamı tek ekranda",
       "Ayarlar ve sayı başına ilerleme ebeveyn doğrulamasının arkasında",
       "İlerleme cihazda ve ailenizin kendi iCloud'unda kalır",
       "Reklam yok, kayıt gerekmez, çevrimdışı oynanır"
@@ -184,7 +184,7 @@
       "Jawab dengan papan angka besar, atau untuk anak yang lebih kecil, pilih dari 4",
       "Kombo, 1 sampai 3 bintang, lambang peringkat yang tumbuh seiring latihan, dan reaksi ceria KongVillain; pengatur waktunya lembut dan tidak pernah membuat gagal",
       "Soal yang salah muncul lagi beberapa soal kemudian, lalu diulang berjarak, dengan peta penguasaan dan mahkota per perkalian",
-      "Hafalkan perkalian: seluruh tabel tampil di layar dan dibacakan",
+      "Hafalkan perkalian: seluruh tabel dalam satu layar",
       "Pengaturan dan kemajuan per perkalian ada di balik verifikasi orang tua",
       "Kemajuan hanya tersimpan di perangkat dan iCloud keluarga Anda sendiri",
       "Tanpa iklan, tanpa pendaftaran, bisa dimainkan offline"
@@ -195,7 +195,7 @@
       "Trả lời bằng bàn phím số to, hoặc với bé nhỏ hơn thì chọn 1 trong 4",
       "Combo, 1 đến 3 ngôi sao, huy hiệu cấp bậc lớn dần theo luyện tập và phản ứng vui nhộn của KongVillain; thanh thời gian nhẹ nhàng, không bao giờ tính là sai",
       "Câu sai sẽ quay lại sau vài câu, rồi được ôn lại theo khoảng cách; mỗi bảng có bản đồ thành thạo và vương miện",
-      "Học thuộc bảng: hiện cả bảng trên màn hình và đọc to",
+      "Học thuộc bảng: cả bảng trên một màn hình",
       "Cài đặt và tiến độ từng bảng nằm sau bước xác nhận của phụ huynh",
       "Tiến trình chỉ lưu trên thiết bị và iCloud riêng của gia đình bạn",
       "Không quảng cáo, không cần đăng ký, chơi không cần mạng"
@@ -206,7 +206,7 @@
       "ตอบด้วยแป้นตัวเลขขนาดใหญ่ หรือเด็กเล็กเลือกจาก 4 ข้อ",
       "คอมโบ ดาว 1 ถึง 3 ดวง ตราระดับที่โตขึ้นตามการฝึก และท่าทางร่าเริงของ KongVillain แถบเวลาใจดี ไม่เคยนับว่าผิด",
       "ข้อที่ตอบผิดจะกลับมาอีกครั้งหลังจากนั้นไม่กี่ข้อ แล้วทบทวนเป็นระยะ พร้อมแผนที่ความชำนาญและมงกุฎของแต่ละแม่",
-      "ท่องสูตรคูณ: แสดงทั้งแม่บนหน้าจอและอ่านออกเสียงให้ฟัง",
+      "ท่องสูตรคูณ: ดูทั้งแม่ได้ในหน้าจอเดียว",
       "การตั้งค่าและความคืบหน้าของแต่ละแม่ อยู่หลังการยืนยันผู้ปกครอง",
       "ความคืบหน้าเก็บไว้ในอุปกรณ์และ iCloud ของครอบครัวคุณเท่านั้น",
       "ไม่มีโฆษณา ไม่ต้องสมัครสมาชิก เล่นออฟไลน์ได้"
@@ -217,7 +217,7 @@
       "أجب بلوحة أرقام كبيرة، أو اختر من 4 للأطفال الأصغر",
       "سلاسل إجابات متتالية، ومن نجمة إلى 3 نجوم، وشارات رتب تكبر مع التمرين، وتفاعلات KongVillain المرحة؛ وشريط الوقت لطيف ولا يُحتسب خطأً أبدًا",
       "تعود العملية الخاطئة بعد بضعة أسئلة، ثم في مراجعة متباعدة، مع خريطة إتقان وتيجان لكل جدول",
-      "احفظ الجدول: الجدول كاملًا على الشاشة مع القراءة بصوت عالٍ",
+      "احفظ الجدول: الجدول كاملًا في شاشة واحدة",
       "الإعدادات والتقدم في كل جدول خلف بوابة تحقق للوالدين",
       "يبقى التقدم على الجهاز وفي iCloud الخاص بعائلتك",
       "بلا إعلانات، دون تسجيل، يعمل دون اتصال بالإنترنت"
