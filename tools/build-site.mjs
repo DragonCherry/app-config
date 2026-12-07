@@ -35,9 +35,9 @@ const LABELS = {
   faq: { ko: '자주 묻는 질문', en: 'FAQ' },
   notices: { ko: '공지사항', en: 'Notices' },
   byApp: { ko: '앱별 안내', en: 'By app' },
-  mailOnly: { ko: '문의, 버그 신고, 개선 제안은 모두 이메일로만 받습니다.', en: 'Questions, bug reports and ideas are received by e-mail only.' },
-  mailHint: { ko: '버튼을 누르면 메일 앱이 열립니다. 앱 이름, 기기, 어떤 일이 있었는지 적어 주세요. 앱의 설정에 있는 버그 신고 · 개선 요청도 같은 주소로 메일을 보냅니다.',
-    en: 'Each button opens your mail app. Please include the app name, your device and what happened. “Report a bug” and “Suggest a feature” in the app settings send mail to the same address.' },
+  mailOnly: { ko: '문의와 버그·개선 제보는 모두 이메일로만 받습니다.', en: 'Questions, bug reports and ideas are received by e-mail only.' },
+  mailHint: { ko: '버튼을 누르면 메일 앱이 열립니다. 앱 이름, 기기, 어떤 일이 있었는지(또는 무엇이 있으면 좋을지) 적어 주세요. 앱의 설정에 있는 “버그·개선 제보”도 같은 주소로 메일을 보냅니다.',
+    en: 'Each button opens your mail app. Please include the app name, your device and what happened (or what you would like). “Report a bug or idea” in the app settings sends mail to the same address.' },
   parents: { ko: '어린이용 앱에 관한 문의는 보호자께서 보내 주세요.', en: 'For our children’s apps, we ask that a parent or guardian write to us.' },
 };
 const L = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [`label.${k}`, t(v)]));
@@ -74,11 +74,12 @@ apps.sort((a, b) => a.order - b.order);
 const listed = apps.filter((a) => a.listed);
 const byId = Object.fromEntries(apps.map((a) => [a.appId, a]));
 
-// e-mail only: three mailto links per language; "[BUG][<appId>]" / "[IDEA][<appId>]" is what the mail routine reads
+// e-mail only: two mailto links per language (owner 2026-12-07: bug report and idea are one entry);
+// "[FEEDBACK][<appId>]" and "[문의]" are what the mail routine reads (App/BUG-REPORTS.md; old [BUG]/[IDEA] still accepted)
 const KINDS = [
   { icon: 'mail', tag: '[문의]', label: { ko: '문의', en: 'Inquiry' } },
-  { icon: 'bug', tag: '[BUG]', label: { ko: '버그 신고', en: 'Bug report' }, body: { ko: '기기:\niOS 버전:\n어떤 일이 있었나요:\n', en: 'Device:\niOS version:\nWhat happened:\n' } },
-  { icon: 'idea', tag: '[IDEA]', label: { ko: '개선 제안', en: 'Idea' } },
+  { icon: 'bug', tag: '[FEEDBACK]', label: { ko: '버그·개선 제보', en: 'Report a bug or idea' },
+    body: { ko: '무엇이 문제였나요? 또는 무엇이 있으면 좋을까요?\n\n\n기기:\niOS 버전:\n', en: 'What went wrong or what would you like?\n\n\nDevice:\niOS version:\n' } },
 ];
 function contact(app) {
   return ['ko', 'en'].map((lang) => {
@@ -138,7 +139,7 @@ page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
 // support
 const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${t(LABELS.faq)}</a><a href="apps/${a.appId}.html#contact">${t(LABELS.contact)}</a></span></li>`).join('\n');
 page('site/support.html', '', null, `지원 · Support | ${company.name.en}`,
-  '문의, 버그 신고, 개선 제안은 이메일로 받습니다. Questions, bug reports and ideas by e-mail.',
+  '문의와 버그·개선 제보는 이메일로 받습니다. Questions, bug reports and ideas by e-mail.',
   fill(tpl('support'), { ...L, email: company.email, 'icon.mail': ICON.mail, contact: contact(null), appRows: rows }));
 
 // app pages
