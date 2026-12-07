@@ -171,7 +171,7 @@ const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt
 const channels = company.channels.map((c) => `    <li><a class="external" href="${c.url}" rel="noopener">${t(c.name)}</a></li>`).join('\n');
 page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
   `${company.intro.ko} ${listed.map((a) => a.name.ko).join(', ')}. ${company.intro.en} ${listed.map((a) => a.name.en).join(', ')}.`,
-  fill(tpl('index'), { ...L, headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
+  fill(tpl('index'), { ...L, companyName: t(company.name), headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
 
 // support
 const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${L['label.faq']}</a><a href="apps/${a.appId}.html#contact">${L['label.contact']}</a></span></li>`).join('\n');
