@@ -85,7 +85,7 @@
   },
   "features": {
     "ko": [
-      "순서, 반복, 함수, 조건, 디버깅을 다루는 퍼즐 63단계",
+      "순서, 반복, 함수, 조건, 디버깅, 길 만들기를 다루는 퍼즐 75단계",
       "모든 버튼과 블록이 그림이라 글을 몰라도 가능",
       "한 칸씩 실행과 단계별 힌트",
       "설정과 버그·개선 제보는 보호자 확인 뒤에",
@@ -93,7 +93,7 @@
       "16개 언어, 오프라인 플레이, 계정 필요 없음"
     ],
     "en": [
-      "63 puzzles: sequences, loops, functions, conditions and debugging",
+      "75 puzzles: sequences, loops, functions, conditions, debugging and path building",
       "Every button and block is a picture, no reading needed",
       "Step-by-step running and gradual hints",
       "Settings and bug reports sit behind a parent check",
@@ -101,7 +101,7 @@
       "16 languages, plays offline, no account needed"
     ],
     "ja": [
-      "順序、くり返し、関数、条件、デバッグを学べる63問のパズル",
+      "順序、くり返し、関数、条件、デバッグ、道づくりを学べる75問のパズル",
       "ボタンもブロックもすべて絵だから、文字が読めなくても遊べる",
       "1ステップずつの実行と、段階的なヒント",
       "設定と不具合・改善の報告は、保護者確認の先にあります",
@@ -109,7 +109,7 @@
       "16言語対応、オフラインでプレイ可能、アカウント不要"
     ],
     "zh_CN": [
-      "63 道谜题，涵盖顺序、循环、函数、条件和调试",
+      "75 道谜题，涵盖顺序、循环、函数、条件、调试和修路",
       "所有按钮和积木都是图画，不识字也能玩",
       "支持单步运行和循序渐进的提示",
       "设置和问题反馈都需要先通过家长验证",
@@ -117,7 +117,7 @@
       "支持 16 种语言，离线可玩，无需账号"
     ],
     "zh_TW": [
-      "63 道謎題：循序執行、迴圈、函式、條件判斷與除錯",
+      "75 道謎題：循序執行、迴圈、函式、條件判斷、除錯與鋪路",
       "所有按鈕和積木都是圖案，不識字也能玩",
       "逐步執行與循序漸進的提示",
       "設定與錯誤回報需先通過家長驗證",
@@ -125,7 +125,7 @@
       "支援 16 種語言，可離線遊玩，不需帳號"
     ],
     "es": [
-      "63 rompecabezas: secuencias, bucles, funciones, condiciones y depuración",
+      "75 rompecabezas: secuencias, bucles, funciones, condiciones, depuración y construir caminos",
       "Todos los botones y bloques son imágenes, sin necesidad de leer",
       "Ejecución paso a paso y pistas graduales",
       "Los ajustes y los informes de errores están tras una verificación para padres",
@@ -133,7 +133,7 @@
       "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
     ],
     "fr": [
-      "63 énigmes : séquences, boucles, fonctions, conditions et débogage",
+      "75 énigmes : séquences, boucles, fonctions, conditions, débogage et construction de chemins",
       "Chaque bouton et chaque bloc est une image, nul besoin de savoir lire",
       "Exécution pas à pas et indices progressifs",
       "Les réglages et les signalements de bugs sont protégés par un contrôle parental",
@@ -141,7 +141,7 @@
       "16 langues, jeu hors ligne, sans compte"
     ],
     "de": [
-      "63 Rätsel: Abfolgen, Schleifen, Funktionen, Bedingungen und Fehlersuche",
+      "75 Rätsel: Abfolgen, Schleifen, Funktionen, Bedingungen, Fehlersuche und Wege bauen",
       "Jede Schaltfläche und jeder Block ist ein Bild, Lesen ist nicht nötig",
       "Schrittweises Ausführen und Tipps in Stufen",
       "Einstellungen und Fehlermeldungen liegen hinter einer Elternabfrage",
@@ -149,7 +149,7 @@
       "16 Sprachen, spielbar ohne Internet, kein Account nötig"
     ],
     "pt_BR": [
-      "63 quebra-cabeças: sequências, repetições, funções, condições e depuração",
+      "75 quebra-cabeças: sequências, repetições, funções, condições, depuração e construção de caminhos",
       "Todos os botões e blocos são imagens, sem precisar saber ler",
       "Execução passo a passo e dicas graduais",
       "Configurações e relatos de erros ficam atrás de uma verificação para pais",
@@ -157,7 +157,7 @@
       "16 idiomas, funciona offline, sem precisar de conta"
     ],
     "ru": [
-      "63 головоломки: последовательности, циклы, функции, условия и отладка",
+      "75 головоломок: последовательности, циклы, функции, условия, отладка и строительство дорог",
       "Все кнопки и блоки нарисованы, читать не нужно",
       "Пошаговое выполнение и подсказки по нарастающей",
       "Настройки и сообщения об ошибках защищены родительским контролем",
@@ -165,7 +165,7 @@
       "16 языков, работает офлайн, аккаунт не нужен"
     ],
     "it": [
-      "63 rompicapo: sequenze, cicli, funzioni, condizioni e debugging",
+      "75 rompicapo: sequenze, cicli, funzioni, condizioni, debugging e costruzione di sentieri",
       "Ogni pulsante e ogni blocco è un'immagine, non serve saper leggere",
       "Esecuzione passo passo e suggerimenti graduali",
       "Impostazioni e segnalazioni di bug sono protette da un controllo per genitori",
@@ -173,7 +173,7 @@
       "16 lingue, funziona offline, nessun account necessario"
     ],
     "tr": [
-      "63 bulmaca: sıralar, döngüler, fonksiyonlar, koşullar ve hata ayıklama",
+      "75 bulmaca: sıralar, döngüler, fonksiyonlar, koşullar, hata ayıklama ve yol yapma",
       "Her düğme ve blok bir resim, okumaya gerek yok",
       "Adım adım çalıştırma ve kademeli ipuçları",
       "Ayarlar ve hata bildirimleri ebeveyn doğrulamasının arkasında",
@@ -181,7 +181,7 @@
       "16 dil, çevrimdışı oynanır, hesap gerekmez"
     ],
     "id": [
-      "63 teka-teki: urutan, perulangan, fungsi, kondisi, dan debugging",
+      "75 teka-teki: urutan, perulangan, fungsi, kondisi, debugging, dan membangun jalan",
       "Setiap tombol dan blok berupa gambar, tidak perlu membaca",
       "Menjalankan langkah demi langkah dan petunjuk bertahap",
       "Pengaturan dan laporan bug ada di balik verifikasi orang tua",
@@ -189,7 +189,7 @@
       "16 bahasa, bisa dimainkan offline, tanpa akun"
     ],
     "vi": [
-      "63 câu đố: trình tự, vòng lặp, hàm, điều kiện và gỡ lỗi",
+      "75 câu đố: trình tự, vòng lặp, hàm, điều kiện, gỡ lỗi và xây đường",
       "Mọi nút và khối lệnh đều là hình ảnh, không cần biết chữ",
       "Chạy từng bước và gợi ý dần dần",
       "Cài đặt và báo lỗi nằm sau bước xác nhận của phụ huynh",
@@ -197,7 +197,7 @@
       "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
     ],
     "th": [
-      "ปริศนา 63 ข้อ ครอบคลุมลำดับ การวนซ้ำ ฟังก์ชัน เงื่อนไข และการดีบั๊ก",
+      "ปริศนา 75 ข้อ ครอบคลุมลำดับ การวนซ้ำ ฟังก์ชัน เงื่อนไข การดีบั๊ก และการสร้างทาง",
       "ทุกปุ่มและทุกบล็อกเป็นรูปภาพ ไม่ต้องอ่านหนังสือก็เล่นได้",
       "รันทีละขั้นและมีคำใบ้ทีละระดับ",
       "การตั้งค่าและการแจ้งปัญหาอยู่หลังการยืนยันผู้ปกครอง",
@@ -205,7 +205,7 @@
       "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
     ],
     "ar": [
-      "63 لغزًا: التسلسل والحلقات التكرارية والدوال والشروط وتصحيح الأخطاء",
+      "75 لغزًا: التسلسل والحلقات التكرارية والدوال والشروط وتصحيح الأخطاء وبناء الطريق",
       "كل زر وكل كتلة صورة، فلا حاجة إلى القراءة",
       "تشغيل خطوة بخطوة وتلميحات متدرجة",
       "الإعدادات وبلاغات الأخطاء خلف بوابة تحقق للوالدين",
