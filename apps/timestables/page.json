@@ -45,6 +45,44 @@
     "th": "ท่องสูตรคูณผ่านเกมไปกับ KongVillain",
     "ar": "جدول الضرب على شكل لعبة مع KongVillain."
   },
+  "hook": {
+    "headline": {
+      "ko": "아이가 구구단을 지루해하나요?",
+      "en": "Does your child find times tables boring?",
+      "ja": "お子さまが九九を退屈がっていませんか？",
+      "zh_CN": "孩子觉得乘法表枯燥？",
+      "zh_TW": "孩子覺得乘法表很無聊嗎？",
+      "es": "¿A tu hijo le aburren las tablas de multiplicar?",
+      "fr": "Votre enfant s’ennuie avec les tables de multiplication ?",
+      "de": "Langweilt sich dein Kind beim Einmaleins?",
+      "pt_BR": "Seu filho acha a tabuada chata?",
+      "ru": "Ребёнку скучно учить таблицу умножения?",
+      "it": "Tuo figlio si annoia con le tabelline?",
+      "tr": "Çocuğunuz çarpım tablosundan sıkılıyor mu?",
+      "id": "Anak Anda bosan dengan perkalian?",
+      "vi": "Con bạn có thấy bảng cửu chương nhàm chán không?",
+      "th": "ลูกเบื่อสูตรคูณหรือเปล่า?",
+      "ar": "هل يشعر طفلك بالملل من جدول الضرب؟"
+    },
+    "intro": {
+      "ko": "콩빌런과 게임하듯 풀고 틀린 문제는 다시 나와서, 아이가 저절로 익히는 평생 무료 구구단이에요.",
+      "en": "Your child plays them like a game with KongVillain, and missed ones come back, so the tables stick on their own, free for life.",
+      "ja": "コンビランとゲーム感覚で挑戦でき、まちがえた問題はまた出てくるから、自然と身につく、ずっと無料の九九アプリです。",
+      "zh_CN": "和 KongVillain 一起像玩游戏一样练习，答错的题还会再出现，孩子不知不觉就记住了，永久免费的乘法表 App。",
+      "zh_TW": "和 KongVillain 像玩遊戲一樣練習，答錯的題目還會再出現，孩子自然就記住了，終身免費的乘法表 App。",
+      "es": "Tu hijo las practica como un juego con KongVillain y los fallos vuelven a aparecer, así que las aprende sin darse cuenta; tablas de multiplicar gratis de por vida.",
+      "fr": "Votre enfant joue avec KongVillain, et les erreurs reviennent plus tard : les tables s’apprennent toutes seules, dans une app gratuite à vie.",
+      "de": "Dein Kind übt es spielerisch mit KongVillain, und falsch gelöste Aufgaben kommen wieder, sodass das Einmaleins von allein sitzt, lebenslang kostenlos.",
+      "pt_BR": "Seu filho joga com o KongVillain como se fosse um game, e as perguntas erradas voltam, então a tabuada entra sozinha, grátis para sempre.",
+      "ru": "Ваш ребёнок играет с KongVillain, как в игру, а примеры с ошибками возвращаются, поэтому таблица запоминается сама, бесплатно навсегда.",
+      "it": "Con KongVillain tuo figlio impara giocando e le risposte sbagliate ritornano, così le tabelline restano in mente da sole, gratis per sempre.",
+      "tr": "Çocuğunuz KongVillain ile oyun oynar gibi çözer, yanlış yaptıkları geri geldiği için tabloları kendiliğinden öğrenir; ömür boyu ücretsiz bir çarpım tablosu uygulaması.",
+      "id": "Anak Anda bermain bersama KongVillain seperti main gim, dan soal yang salah akan muncul lagi, jadi perkalian melekat dengan sendirinya, gratis selamanya.",
+      "vi": "Bé chơi cùng KongVillain như một trò chơi, câu sai sẽ quay lại, nên bảng cửu chương tự nhiên thuộc lòng, miễn phí trọn đời.",
+      "th": "ลูกเล่นสูตรคูณเหมือนเล่นเกมกับ KongVillain ข้อที่ตอบผิดจะกลับมาให้ฝึกอีก ลูกจึงจำได้เอง ฟรีตลอดชีวิต",
+      "ar": "يتعلّم طفلك جدول الضرب كأنه لعبة مع KongVillain، وتعود الأسئلة الخاطئة ليتقنه بنفسه، مجانًا مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "두 가지 모드: 9단(2~9단)과 실력 있는 아이를 위한 19단(2~19단)",

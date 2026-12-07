@@ -66,6 +66,12 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
     try { need(a[k], `${id}/page.json ${k}`); } catch (e) { errors.push(e.message); continue; }
     if (k === 'features' && LANGS.some((l) => a.features[l].length !== a.features.en.length)) errors.push(`${id}/page.json: features need the same number of items in every language`);
   }
+  // hook = the lead of the app page (owner 2026-12-07): one catchy line + one plain sentence; every listed app has one
+  if (a.hook || a.listed) {
+    for (const k of ['headline', 'intro']) {
+      try { need(a.hook?.[k], `${id}/page.json hook.${k}`); } catch (e) { errors.push(e.message); }
+    }
+  }
   if (!fs.existsSync(path.join(root, `site/assets/icons/${id}.png`))) errors.push(`missing site/assets/icons/${id}.png`);
   for (const s of a.screenshots || []) if (!fs.existsSync(path.join(root, 'site', s))) errors.push(`${id}: missing screenshot site/${s}`);
   apps.push(a);
@@ -191,8 +197,10 @@ for (const a of apps) {
   const store = a.status === 'released' ? `<p class="store"><a class="button" href="https://apps.apple.com/app/id${a.appStoreId}">App Store</a></p>\n` : '';
   const li = (list) => list.map((x) => `<li>${esc(x)}</li>`).join('');
   const shots = (a.screenshots || []).length ? `\n<section class="block">\n  <h2>${L['label.screens']}</h2>\n  <div class="shots">${a.screenshots.map((s) => `<img src="../${esc(s)}" alt="" loading="lazy">`).join('')}</div>\n</section>\n` : '';
-  page(`site/apps/${a.appId}.html`, '../', a.appId, `${a.name.ko} · ${a.name.en} | ${company.name.en}`, `${a.tagline.ko} ${a.tagline.en}`,
-    fill(tpl('app'), { ...L, appId: a.appId, 'icon.device': ICON.device, name: t(a.name), tagline: t(a.tagline), platforms: esc(a.platforms.join(' · ')),
+  const hook = a.hook ? `<section class="hook">\n  <p class="hook-line">${t(a.hook.headline)}</p>\n  <p class="hook-intro">${t(a.hook.intro)}</p>\n</section>\n` : '';
+  const description = a.hook ? `${a.hook.headline.ko} ${a.hook.intro.ko} ${a.hook.headline.en} ${a.hook.intro.en}` : `${a.tagline.ko} ${a.tagline.en}`;
+  page(`site/apps/${a.appId}.html`, '../', a.appId, `${a.name.ko} · ${a.name.en} | ${company.name.en}`, description,
+    fill(tpl('app'), { ...L, appId: a.appId, hook, 'icon.device': ICON.device, name: t(a.name), tagline: t(a.tagline), platforms: esc(a.platforms.join(' · ')),
       status: t(STATUS[a.status]), store, features: LANGS.map((l) => `  <ul class="features lang" ${attrs(l)}>${li(a.features[l])}</ul>`).join('\n'),
       note: a.note ? `  <p class="muted">${t(a.note)}</p>\n` : '', screenshots: shots,
       contactNote: a.kids ? L['label.contactKids'] : L['label.mailOnly'],

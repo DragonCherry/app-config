@@ -35,7 +35,9 @@ Static pages built from one set of templates: change the format once, rebuild, c
   `order`, and put its 256 px icon at `site/assets/icons/<appId>.png`; add its row facts to `privacy.html`; build.
 - Fields: `listed` (false = page exists but is not on the index, footer or support page; used while on hold),
   `status` (`coming-soon` | `released` | `hold`), `appStoreId` (the App Store link appears only when `released`),
-  `kids` (parent wording for contact, "collects nothing" in the privacy table), `platforms`, `features`, `note`,
+  `kids` (parent wording for contact, "collects nothing" in the privacy table), `platforms`,
+  `hook` (`headline` + `intro`: the page's lead under the title, one catchy line or question + one plain sentence;
+  required for listed apps; true to the app, "free for life", never "ad-free"; kids apps speak to parents), `features`, `note`,
   `screenshots` (paths under `site/`, e.g. `assets/screenshots/<appId>/1.png`), `privacyUrl` (optional: only for an
   app whose policy really differs; a path under `site/` or an https URL. Default: the common `privacy.html`).
 - **Contact is e-mail only** (konggremlin@gmail.com): no forms, issue trackers or chat links. The site's three links

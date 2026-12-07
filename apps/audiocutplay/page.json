@@ -44,6 +44,44 @@
     "th": "ตัดไฟล์เสียงยาวเป็นส่วนๆ แล้วเล่นได้ทุกที่",
     "ar": "قصّ التسجيلات الطويلة إلى أجزاء وشغّلها في أي مكان."
   },
+  "hook": {
+    "headline": {
+      "ko": "긴 녹음, 아직도 손으로 자르고 있나요?",
+      "en": "Still cutting long recordings by hand?",
+      "ja": "長い録音、まだ手で切っていますか？",
+      "zh_CN": "长录音，还在手动一段段切吗？",
+      "zh_TW": "長錄音，還在用手一段一段切嗎？",
+      "es": "¿Sigues cortando grabaciones largas a mano?",
+      "fr": "De longs enregistrements, vous les découpez encore à la main ?",
+      "de": "Lange Aufnahmen schneidest du noch von Hand?",
+      "pt_BR": "Ainda cortando gravações longas na mão?",
+      "ru": "Всё ещё режете длинные записи вручную?",
+      "it": "Tagli ancora a mano le registrazioni lunghe?",
+      "tr": "Uzun kayıtları hâlâ elle mi kesiyorsunuz?",
+      "id": "Masih memotong rekaman panjang secara manual?",
+      "vi": "Vẫn đang cắt bản ghi âm dài bằng tay sao?",
+      "th": "ไฟล์เสียงยาวๆ ยังนั่งตัดเองอยู่เหรอ?",
+      "ar": "ما زلت تقصّ التسجيلات الطويلة يدويًا؟"
+    },
+    "intro": {
+      "ko": "무음 구간을 찾아 자동으로 나누고 조각마다 바로 재생하는 평생 무료 앱이에요.",
+      "en": "Audio Cut finds the silent parts, splits the recording for you and plays each piece right away, free for life.",
+      "ja": "無音部分を見つけて自動で分割し、1つずつすぐ再生できる、ずっと無料のアプリです。",
+      "zh_CN": "自动找出静音处拆分录音，每一段都能马上播放，是一款永久免费的 App。",
+      "zh_TW": "自動找出靜音處分割錄音，每一段都能立即播放，終身免費的 App。",
+      "es": "Una app gratis de por vida que encuentra los silencios, divide la grabación automáticamente y reproduce cada parte al instante.",
+      "fr": "Audio Cut repère les silences, découpe l’enregistrement pour vous et lit chaque partie aussitôt, gratuitement à vie.",
+      "de": "Audio Cut findet die Pausen, teilt die Aufnahme für dich und spielt jedes Stück sofort ab, lebenslang kostenlos.",
+      "pt_BR": "O Audio Cut encontra os silêncios, divide a gravação automaticamente e toca cada parte na hora, grátis para sempre.",
+      "ru": "Audio Cut находит паузы, сам делит запись на части и сразу проигрывает каждую, бесплатно навсегда.",
+      "it": "Audio Cut trova i silenzi, divide la registrazione al posto tuo e riproduce subito ogni parte, gratis per sempre.",
+      "tr": "Audio Cut sessiz bölümleri bulur, kaydı sizin yerinize böler ve her parçayı hemen çalar; ömür boyu ücretsiz.",
+      "id": "Audio Cut menemukan bagian yang hening, memecah rekaman untuk Anda, dan langsung memutar tiap bagiannya, gratis selamanya.",
+      "vi": "Audio Cut tìm các quãng lặng, tự động tách bản ghi âm và phát ngay từng đoạn, miễn phí trọn đời.",
+      "th": "Audio Cut หาช่วงเงียบ แบ่งไฟล์ให้อัตโนมัติ และเล่นแต่ละส่วนได้ทันที ฟรีตลอดชีวิต",
+      "ar": "يجد Audio Cut فترات الصمت ويقسّم التسجيل تلقائيًا ويشغّل كل جزء فورًا، مجانًا مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "긴 녹음의 무음 구간을 찾아 자동으로 나누기",

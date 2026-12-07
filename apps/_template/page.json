@@ -17,6 +17,16 @@
     "ko": "한 줄 소개.",
     "en": "One line about the app."
   },
+  "hook": {
+    "headline": {
+      "ko": "눈길을 끄는 한 줄(질문)?",
+      "en": "One catchy line or question?"
+    },
+    "intro": {
+      "ko": "앱을 담백하게 설명하는 한 문장.",
+      "en": "One plain sentence about the app."
+    }
+  },
   "features": {
     "ko": [
       "특징"

@@ -45,6 +45,44 @@
     "th": "Reversi 8×8 ที่ใครๆ ก็เรียนรู้ได้ในหนึ่งนาที",
     "ar": "Reversi 8×8 يتعلمه أي شخص في دقيقة."
   },
+  "hook": {
+    "headline": {
+      "ko": "한 수에 판이 뒤집히는 짜릿함!",
+      "en": "One move can turn the whole game around!",
+      "ja": "たった一手で形勢逆転、このスリルがたまらない！",
+      "zh_CN": "一步妙棋，局势翻盘，太过瘾了！",
+      "zh_TW": "一步落子，全盤翻轉！",
+      "es": "¡Una sola jugada y la partida da la vuelta!",
+      "fr": "Un seul coup peut tout retourner !",
+      "de": "Ein einziger Zug kann alles umdrehen!",
+      "pt_BR": "Uma jogada e o jogo vira de cabeça para baixo!",
+      "ru": "Один ход — и партия перевернулась!",
+      "it": "Una sola mossa e la partita si ribalta!",
+      "tr": "Tek hamlede oyun tersine dönüyor!",
+      "id": "Satu langkah, dan permainan berbalik arah!",
+      "vi": "Chỉ một nước đi, cả ván cờ lật ngược!",
+      "th": "หมากตัวเดียว พลิกเกมได้ทั้งกระดาน!",
+      "ar": "نقلة واحدة تقلب الرقعة كلها!"
+    },
+    "intro": {
+      "ko": "둘 수 있는 자리를 점으로 보여 줘서 처음이어도 바로 두는 리버시, 평생 무료예요.",
+      "en": "Dots show where you can play, so even first-timers can jump right in, free for life.",
+      "ja": "置ける場所がドットで見えるから、初めてでもすぐ遊べるリバーシ。ずっと無料です。",
+      "zh_CN": "可落子的位置用圆点标出来，新手也能马上上手的黑白棋，永久免费。",
+      "zh_TW": "可落子的位置會用圓點標示，第一次玩也能馬上上手的黑白棋，終身免費。",
+      "es": "Unos puntos te muestran dónde puedes jugar, así que incluso en tu primera partida es pan comido; Reversi gratis de por vida.",
+      "fr": "Des points montrent où jouer, donc même les débutants se lancent tout de suite : un Reversi gratuit à vie.",
+      "de": "Punkte zeigen, wo du setzen kannst, deshalb kann auch jeder Anfänger sofort loslegen: Reversi, lebenslang kostenlos.",
+      "pt_BR": "Pontos mostram onde você pode jogar, então até quem nunca jogou Reversi entra direto na partida, grátis para sempre.",
+      "ru": "Точки показывают, куда можно сходить, поэтому даже новички сразу включаются в игру в реверси, бесплатно навсегда.",
+      "it": "I puntini mostrano dove puoi giocare, così anche i principianti iniziano subito: Reversi gratis per sempre.",
+      "tr": "Noktalar nereye oynayabileceğinizi gösterir, böylece ilk kez oynayanlar bile hemen başlar; ömür boyu ücretsiz Reversi.",
+      "id": "Titik menunjukkan di mana Anda bisa melangkah, jadi pemula pun langsung bisa main Reversi, gratis selamanya.",
+      "vi": "Các chấm cho biết nơi bạn có thể đi, nên người mới cũng chơi Reversi được ngay, miễn phí trọn đời.",
+      "th": "แสดงช่องที่วางได้เป็นจุด มือใหม่ก็เริ่มเล่น Reversi ได้ทันที ฟรีตลอดชีวิต",
+      "ar": "نقاط تُظهر أين يمكنك اللعب، فيبدأ حتى المبتدئ Reversi فورًا، مجانًا مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "둘 수 있는 자리를 점으로 표시",

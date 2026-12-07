@@ -45,6 +45,44 @@
     "th": "หมากรุกสากลบนกระดาน 3 มิติ สำหรับทั้งครอบครัว",
     "ar": "شطرنج على رقعة ثلاثية الأبعاد، للعائلة كلها."
   },
+  "hook": {
+    "headline": {
+      "ko": "체스, 어렵다고만 생각했나요?",
+      "en": "Think chess is too hard?",
+      "ja": "チェスは難しい、と思っていませんか？",
+      "zh_CN": "还觉得国际象棋太难？",
+      "zh_TW": "你以為西洋棋很難嗎？",
+      "es": "¿Crees que el ajedrez es difícil?",
+      "fr": "Les échecs, trop compliqués ? Vraiment ?",
+      "de": "Schach ist zu schwer? Echt jetzt?",
+      "pt_BR": "Acha que xadrez é difícil demais?",
+      "ru": "Думаете, шахматы — это слишком сложно?",
+      "it": "Pensi che gli scacchi siano troppo difficili?",
+      "tr": "Satranç çok zor mu sanıyorsunuz?",
+      "id": "Selama ini mengira catur itu sulit?",
+      "vi": "Bạn nghĩ cờ vua quá khó?",
+      "th": "หมากรุกสากลยากเกินไปจริงหรือ?",
+      "ar": "هل تظن أن الشطرنج صعب؟"
+    },
+    "intro": {
+      "ko": "갈 수 있는 칸이 보이고 힌트와 무르기도 있어서, 처음 두는 사람도 온 가족이 평생 무료로 즐겨요.",
+      "en": "Possible moves are shown, and hints and take-backs are there when you need them, so the whole family can play, even first-timers, free for life.",
+      "ja": "動かせるマスが見えて、ヒントも「待った」もあるから、初めての人も家族みんなでずっと無料で楽しめます。",
+      "zh_CN": "能走的格子一目了然，还有提示和悔棋，新手也能全家一起玩，永久免费。",
+      "zh_TW": "可走的位置一目了然，還有提示和悔棋，第一次下棋的人也能全家一起玩，終身免費。",
+      "es": "Se ven las casillas posibles y hay pistas y deshacer cuando los necesites, así que toda la familia, incluso quien juega por primera vez, disfruta gratis de por vida.",
+      "fr": "Les coups possibles sont indiqués, avec indices et annulation du coup en cas de besoin : toute la famille peut jouer, même les débutants, gratuit à vie.",
+      "de": "Mögliche Züge werden angezeigt, Tipps und Zurücknehmen gibt es bei Bedarf dazu: So kann die ganze Familie spielen, auch Anfänger, lebenslang kostenlos.",
+      "pt_BR": "As jogadas possíveis aparecem no tabuleiro, e há dicas e a opção de desfazer, então a família toda joga de graça para sempre, até quem nunca jogou.",
+      "ru": "Доступные ходы подсвечиваются, а подсказки и отмена хода всегда под рукой, поэтому играть можно всей семьёй, даже новичкам, и всё это бесплатно навсегда.",
+      "it": "Le mosse possibili sono evidenziate e, quando servono, ci sono suggerimenti e la possibilità di annullare la mossa, così tutta la famiglia può giocare gratis per sempre, anche chi inizia ora.",
+      "tr": "Yapılabilecek hamleler gösterilir, gerektiğinde ipucu ve geri alma da vardır; böylece ilk kez oynayanlar dahil tüm aile ömür boyu ücretsiz oynayabilir.",
+      "id": "Langkah yang bisa diambil ditampilkan, plus ada petunjuk dan batalkan langkah saat dibutuhkan, jadi seluruh keluarga, bahkan pemula, bisa bermain gratis selamanya.",
+      "vi": "Ứng dụng hiển thị các nước đi hợp lệ, lại có gợi ý và hoàn tác khi cần, nên cả gia đình, kể cả người mới chơi, đều có thể chơi miễn phí trọn đời.",
+      "th": "เห็นช่องที่เดินได้ มีคำใบ้และย้อนตาให้ ทั้งครอบครัวจึงเล่นได้ฟรีตลอดชีวิต แม้เป็นมือใหม่",
+      "ar": "ترى النقلات الممكنة، ومعك التلميحات والتراجع، فتلعب العائلة كلها حتى المبتدئون، مجانًا مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "실시간으로 그리는 3D 체스판",

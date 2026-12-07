@@ -45,6 +45,44 @@
     "th": "เรียงห้าให้ได้ก่อน เรียนรู้ง่าย สนุกกับการเอาชนะ",
     "ar": "خمسة في صف: سهلة التعلّم وممتعة الإتقان."
   },
+  "hook": {
+    "headline": {
+      "ko": "딱 다섯 알, 먼저 이을 수 있나요?",
+      "en": "Five in a row. Can you get there first?",
+      "ja": "5つ並べるのは、どっちが先？",
+      "zh_CN": "五子连珠，看谁先连成？",
+      "zh_TW": "只要連成五子，你能搶先嗎？",
+      "es": "Cinco en línea. ¿Llegarás primero?",
+      "fr": "Cinq pierres alignées. Saurez-vous y arriver le premier ?",
+      "de": "Fünf in einer Reihe. Schaffst du es zuerst?",
+      "pt_BR": "Cinco pedras em linha. Você consegue primeiro?",
+      "ru": "Ровно пять в ряд. Успеете выстроить первым?",
+      "it": "Cinque pietre in fila: riesci a farlo per primo?",
+      "tr": "Arka arkaya beş taş: önce siz dizebilir misiniz?",
+      "id": "Lima bidak berderet. Bisakah Anda jadi yang pertama?",
+      "vi": "Năm quân thẳng hàng. Bạn có nối được trước không?",
+      "th": "แค่ห้าตัว เรียงให้ได้ก่อนไหม?",
+      "ar": "خمسة أحجار في صف، فهل تسبق خصمك إليها؟"
+    },
+    "intro": {
+      "ko": "컴퓨터와 혼자, 또는 한 기기로 둘이서 평생 무료로 두는 오목이에요.",
+      "en": "Play Gomoku on your own against the computer or with a friend on one device, free for life.",
+      "ja": "コンピュータと1人で、または1台の端末で2人で、ずっと無料で遊べる五目並べです。",
+      "zh_CN": "可以一个人对战电脑，也可以两人共用一台设备，永久免费的五子棋。",
+      "zh_TW": "可以一個人挑戰電腦，也可以兩人共用一台裝置對弈的五子棋，終身免費。",
+      "es": "Un Gomoku para jugar solo contra la máquina o de dos jugadores en un mismo dispositivo, gratis de por vida.",
+      "fr": "Un Gomoku à jouer seul contre l’ordinateur ou à deux sur le même appareil, gratuit à vie.",
+      "de": "Gomoku allein gegen den Computer oder zu zweit auf einem Gerät, lebenslang kostenlos.",
+      "pt_BR": "Um Gomoku para jogar sozinho contra o computador ou em dois no mesmo aparelho, grátis para sempre.",
+      "ru": "Гомоку для игры в одиночку против компьютера или вдвоём на одном устройстве, бесплатно навсегда.",
+      "it": "Gioca a Gomoku da solo contro il computer o in due su un solo dispositivo, gratis per sempre.",
+      "tr": "Bilgisayara karşı tek başınıza ya da tek cihazda iki kişi oynayabileceğiniz, ömür boyu ücretsiz bir Gomoku.",
+      "id": "Main Gomoku sendirian melawan komputer, atau berdua dengan teman di satu perangkat, gratis selamanya.",
+      "vi": "Chơi Gomoku một mình với máy, hoặc cùng bạn bè trên một thiết bị, miễn phí trọn đời.",
+      "th": "เล่น Gomoku คนเดียวกับคอมพิวเตอร์ หรือสองคนบนเครื่องเดียว ฟรีตลอดชีวิต",
+      "ar": "العب Gomoku وحدك ضد الكمبيوتر، أو مع صديق على جهاز واحد، مجانًا مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "컴퓨터와 혼자, 또는 한 기기로 둘이서",

@@ -45,6 +45,44 @@
     "th": "ปริศนาเขียนโค้ดสำหรับเด็ก แก้ได้ด้วยบล็อกคำสั่ง",
     "ar": "ألغاز برمجة للأطفال، تُحَل بكتل الأوامر."
   },
+  "hook": {
+    "headline": {
+      "ko": "글을 모르는 아이도 코딩을 할 수 있을까요?",
+      "en": "Can a child who can't read yet learn to code?",
+      "ja": "文字が読めないお子さまでも、プログラミングできる？",
+      "zh_CN": "还不识字的孩子，也能学编程吗？",
+      "zh_TW": "還不識字的孩子，也能學程式設計嗎？",
+      "es": "¿Puede programar un niño que aún no sabe leer?",
+      "fr": "Un enfant qui ne sait pas encore lire peut-il apprendre à coder ?",
+      "de": "Kann ein Kind, das noch nicht lesen kann, programmieren lernen?",
+      "pt_BR": "Uma criança que ainda não lê consegue programar?",
+      "ru": "Может ли ребёнок, который ещё не умеет читать, программировать?",
+      "it": "Un bambino che non sa ancora leggere può imparare a programmare?",
+      "tr": "Henüz okuma bilmeyen bir çocuk kodlama öğrenebilir mi?",
+      "id": "Bisakah anak yang belum bisa membaca belajar coding?",
+      "vi": "Bé chưa biết chữ có học lập trình được không?",
+      "th": "เด็กที่ยังอ่านหนังสือไม่ออก เขียนโค้ดได้ไหมนะ?",
+      "ar": "هل يستطيع طفل لا يعرف القراءة بعد أن يتعلم البرمجة؟"
+    },
+    "intro": {
+      "ko": "모든 블록이 그림이라, 아이가 퍼즐을 풀며 순서와 반복, 조건을 자연스럽게 익히는 평생 무료 코딩 앱이에요.",
+      "en": "Every block is a picture, so your child picks up sequences, loops and conditions naturally while solving puzzles, free for life.",
+      "ja": "すべてのブロックが絵だから、パズルを解きながら順序・くり返し・条件が自然と身につく、ずっと無料のプログラミングアプリです。",
+      "zh_CN": "所有积木都是图画，孩子在解谜中自然掌握顺序、循环和条件，是一款永久免费的编程 App。",
+      "zh_TW": "所有積木都是圖案，孩子在解謎中自然學會順序、迴圈與條件判斷，終身免費的程式設計 App。",
+      "es": "Todos los bloques son imágenes, así que tu hijo aprende secuencias, bucles y condiciones de forma natural resolviendo rompecabezas; una app de programación gratis de por vida.",
+      "fr": "Chaque bloc est une image : en résolvant des énigmes, votre enfant découvre tout naturellement les séquences, les boucles et les conditions, dans une app gratuite à vie.",
+      "de": "Jeder Block ist ein Bild, sodass dein Kind beim Lösen der Rätsel ganz natürlich Abfolgen, Schleifen und Bedingungen kennenlernt, lebenslang kostenlos.",
+      "pt_BR": "Todos os blocos são imagens, então seu filho resolve quebra-cabeças e aprende sequências, repetições e condições naturalmente, em um app de programação grátis para sempre.",
+      "ru": "Все блоки нарисованы, поэтому ваш ребёнок, решая головоломки, сам осваивает последовательности, циклы и условия, в приложении по программированию, бесплатном навсегда.",
+      "it": "Ogni blocco è un'immagine, così tuo figlio impara in modo naturale sequenze, cicli e condizioni risolvendo rompicapo, in un'app di coding gratis per sempre.",
+      "tr": "Her blok bir resim olduğundan çocuğunuz bulmacaları çözerken sıra, döngü ve koşulları doğal yoldan öğrenir; ömür boyu ücretsiz bir kodlama uygulaması.",
+      "id": "Setiap blok berupa gambar, jadi anak Anda belajar urutan, perulangan, dan kondisi secara alami sambil memecahkan teka-teki, gratis selamanya.",
+      "vi": "Mọi khối lệnh đều là hình ảnh, nên con bạn tự nhiên làm quen với trình tự, vòng lặp và điều kiện khi giải câu đố, miễn phí trọn đời.",
+      "th": "ทุกบล็อกเป็นรูปภาพ ลูกจึงเรียนรู้ลำดับ การวนซ้ำ และเงื่อนไขได้เองตามธรรมชาติขณะแก้ปริศนา เป็นแอปเขียนโค้ดที่ฟรีตลอดชีวิต",
+      "ar": "كل كتلة صورة، فيتعلّم طفلك التسلسل والتكرار والشروط بشكل طبيعي وهو يحل الألغاز، في تطبيق برمجة مجاني مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "순서, 반복, 함수, 조건, 디버깅을 다루는 퍼즐 63단계",

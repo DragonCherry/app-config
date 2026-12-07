@@ -45,6 +45,44 @@
     "th": "คำศัพท์ภาษาอังกฤษคำแรกๆ ฟัง พูด และเล่นไปด้วยกัน",
     "ar": "أولى الكلمات الإنجليزية: استمع وانطق والعب."
   },
+  "hook": {
+    "headline": {
+      "ko": "아이의 첫 영어, 놀이로 시작해 볼까요?",
+      "en": "Why not start your child's first English with play?",
+      "ja": "お子さまのはじめての英語、遊びから始めませんか？",
+      "zh_CN": "孩子的第一堂英语，从玩开始好不好？",
+      "zh_TW": "孩子的第一堂英文，從遊戲開始好嗎？",
+      "es": "¿Y si los primeros pasos de tu hijo en inglés empiezan jugando?",
+      "fr": "Et si les premiers pas de votre enfant en anglais passaient par le jeu ?",
+      "de": "Wie wäre es, wenn dein Kind seine ersten englischen Wörter spielerisch lernt?",
+      "pt_BR": "Que tal começar o primeiro inglês do seu filho brincando?",
+      "ru": "Начнём первый английский вашего ребёнка с игры?",
+      "it": "Che ne dici di iniziare con il gioco il primo inglese di tuo figlio?",
+      "tr": "Çocuğunuzun ilk İngilizcesine oyunla başlamaya ne dersiniz?",
+      "id": "Bagaimana kalau bahasa Inggris pertama si kecil dimulai lewat bermain?",
+      "vi": "Cùng bé bắt đầu tiếng Anh đầu đời bằng trò chơi nhé?",
+      "th": "มาเริ่มภาษาอังกฤษคำแรกของลูกด้วยการเล่นกันไหม?",
+      "ar": "ما رأيك أن يبدأ طفلك الإنجليزية باللعب؟"
+    },
+    "intro": {
+      "ko": "첫 영어 단어 250개를 듣고 말하는 놀이로 익히고, 아이 목소리는 기기 안에서만 알아듣는 평생 무료 앱이에요.",
+      "en": "Your child learns 250 first English words through listening and speaking games, with their voice recognized only on the device, free for life.",
+      "ja": "はじめての英単語250語を、聞いて話す遊びで学べます。お子さまの声は端末の中だけで認識される、ずっと無料のアプリです。",
+      "zh_CN": "孩子通过边听边说的游戏学会 250 个英语入门单词，语音只在设备上识别，是一款永久免费的 App。",
+      "zh_TW": "透過聽和說的遊戲學會 250 個英文入門單字，孩子的聲音只在裝置上辨識，終身免費的 App。",
+      "es": "Tu hijo aprende 250 primeras palabras en inglés con juegos de escuchar y hablar, y su voz se reconoce solo en el dispositivo; una app gratis de por vida.",
+      "fr": "Votre enfant apprend 250 premiers mots d’anglais en écoutant et en parlant, sa voix n’étant reconnue que sur l’appareil, dans une app gratuite à vie.",
+      "de": "Dein Kind lernt 250 erste englische Wörter mit Hör- und Sprechspielen, seine Stimme wird nur auf dem Gerät erkannt, lebenslang kostenlos.",
+      "pt_BR": "Seu filho aprende 250 primeiras palavras em inglês com jogos de ouvir e falar, e a voz dele é reconhecida apenas no aparelho, em um app grátis para sempre.",
+      "ru": "Ваш ребёнок выучит 250 первых английских слов в играх, где нужно слушать и говорить, а его голос распознаётся только на устройстве, в приложении, бесплатном навсегда.",
+      "it": "Tuo figlio impara le prime 250 parole in inglese con giochi in cui ascolta e parla, con la voce riconosciuta solo sul dispositivo, gratis per sempre.",
+      "tr": "Çocuğunuz 250 ilk İngilizce kelimeyi dinleme ve konuşma oyunlarıyla öğrenir, sesi yalnızca cihazın içinde tanınır; ömür boyu ücretsiz bir uygulama.",
+      "id": "Anak Anda mempelajari 250 kata bahasa Inggris pertama lewat permainan mendengar dan berbicara, dengan suaranya dikenali hanya di perangkat, gratis selamanya.",
+      "vi": "Con bạn học 250 từ tiếng Anh đầu tiên qua các trò chơi nghe và nói, giọng của bé chỉ được nhận biết trên thiết bị, miễn phí trọn đời.",
+      "th": "ลูกจะได้ฝึกคำศัพท์ภาษาอังกฤษคำแรก 250 คำผ่านเกมฟังและพูด โดยแอปจะรู้จำเสียงของลูกในอุปกรณ์เท่านั้น เป็นแอปที่ฟรีตลอดชีวิต",
+      "ar": "يتعلّم طفلك 250 كلمة إنجليزية أولى عبر ألعاب الاستماع والنطق، ويجري التعرّف على صوته داخل الجهاز فقط، والتطبيق مجاني مدى الحياة."
+    }
+  },
   "features": {
     "ko": [
       "첫 영어 단어 250개와 알파벳, 주제 21개",
