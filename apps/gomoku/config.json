@@ -18,7 +18,8 @@
     "testPreview": true,
     "units": {
       "banner": "ca-app-pub-9197473519242787/1929981451"
-    }
+    },
+    "maxAdContentRating": "MA"
   },
   "notices": []
 }
