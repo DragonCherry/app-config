@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "appId": "template",
+  "notices": [
+    {
+      "id": "example-2026-12-07",
+      "date": "2026-12-07",
+      "title": { "ko": "공지 제목", "en": "Notice title" },
+      "body": { "ko": "공지 내용입니다.\n\n빈 줄로 문단을 나눠요.", "en": "The notice text.\n\nA blank line starts a new paragraph." },
+      "pinned": false,
+      "popup": false
+    }
+  ]
+}
