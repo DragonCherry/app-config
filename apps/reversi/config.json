@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appId": "reversi",
-  "updatedAt": "2026-12-07T09:00:00Z",
+  "updatedAt": "2026-12-07T09:01:00Z",
   "minSupportedVersion": "0.1.0",
   "latestVersion": "0.1.0",
   "storeUrls": {},
@@ -15,7 +15,10 @@
     "interstitialMinIntervalSec": 180,
     "rewardedEnabled": false,
     "nonPersonalizedOnly": true,
-    "testPreview": true
+    "testPreview": true,
+    "units": {
+      "banner": "ca-app-pub-9197473519242787/6990736442"
+    }
   },
   "notices": []
 }
