@@ -1,10 +1,62 @@
 {
-  "name": { "ko": "콩빌런패밀리", "en": "KongVillain Family" },
+  "name": {
+    "ko": "콩빌런패밀리",
+    "en": "KongVillain Family"
+  },
   "email": "konggremlin@gmail.com",
   "copyright": "© 2026 KongVillain Family (CHAERI LEE)",
-  "headline": { "ko": "작고 단정한 앱을 만듭니다", "en": "Small, well-made apps" },
+  "headline": {
+    "ko": "아이들도 안심하고 쓰는 앱",
+    "en": "Apps you can trust with your children"
+  },
   "intro": {
-    "ko": "iPhone과 iPad를 위한 보드게임과 배움 앱을 만듭니다.",
-    "en": "Board games and learning apps for iPhone and iPad."
-  }
+    "ko": "깔끔하고 편리하며, 배움이 있는 앱을 만듭니다.",
+    "en": "We make clean, easy-to-use apps that help you learn."
+  },
+  "philosophyTitle": {
+    "ko": "운영 철학",
+    "en": "What we stand for"
+  },
+  "philosophy": [
+    {
+      "title": {
+        "ko": "안심",
+        "en": "Safe"
+      },
+      "body": {
+        "ko": "아이에게 맡겨도 걱정 없도록 만듭니다.",
+        "en": "Made so you can hand it to a child without worry."
+      }
+    },
+    {
+      "title": {
+        "ko": "깔끔함",
+        "en": "Simple"
+      },
+      "body": {
+        "ko": "꼭 필요한 것만 담아, 누구나 편하게 씁니다.",
+        "en": "Only what is needed, so anyone can use it comfortably."
+      }
+    },
+    {
+      "title": {
+        "ko": "평생 무료",
+        "en": "Free for life"
+      },
+      "body": {
+        "ko": "앱은 평생 무료로 드립니다.",
+        "en": "Our apps stay free."
+      }
+    },
+    {
+      "title": {
+        "ko": "방해하지 않는 광고",
+        "en": "No intrusive ads"
+      },
+      "body": {
+        "ko": "사용을 가로막는 광고는 절대 넣지 않습니다. 운영에 필요한 최소한의 배너 광고만 둡니다.",
+        "en": "We never use ads that get in your way. Only the small banner needed to keep things running."
+      }
+    }
+  ]
 }

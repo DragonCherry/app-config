@@ -61,3 +61,10 @@ th { background: var(--card); }
 .table-scroll { overflow-x: auto; }
 footer.site { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 footer.site a { margin-right: 12px; }
+
+/* company philosophy */
+.philosophy { margin: 12px 0 0; display: grid; gap: 0; }
+.philosophy > div { padding: 14px 0; border-top: 1px solid var(--line); }
+.philosophy > div:first-child { border-top: 0; }
+.philosophy dt { font-weight: 600; margin-bottom: 4px; }
+.philosophy dd { margin: 0; color: var(--muted); }

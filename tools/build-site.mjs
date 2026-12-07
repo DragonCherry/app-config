@@ -132,9 +132,10 @@ function page(file, rootRel, appId, title, description, main) {
 
 // index
 const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${t(STATUS[a.status])}</span></span></a></li>`).join('\n');
+const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt><dd>${t(p.body)}</dd></div>`).join('\n');
 page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
   `${company.intro.ko} ${listed.map((a) => a.name.ko).join(', ')}. ${company.intro.en} ${listed.map((a) => a.name.en).join(', ')}.`,
-  fill(tpl('index'), { ...L, headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null) }));
+  fill(tpl('index'), { ...L, headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), philosophyTitle: t(company.philosophyTitle), philosophy }));
 
 // support
 const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${t(LABELS.faq)}</a><a href="apps/${a.appId}.html#contact">${t(LABELS.contact)}</a></span></li>`).join('\n');
