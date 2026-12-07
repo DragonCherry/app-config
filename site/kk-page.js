@@ -1,15 +1,149 @@
 // Notices + FAQ pages (no tracking, no cookies, no storage). Query:
-//   lang=ko|en|…   page language (else the browser language; anything but Korean falls back to English)
+//   lang=ko|en|ja|zh_CN|zh_TW|pt_BR|…   page language, the app's locale (else the browser languages; anything we
+//                  do not have falls back to English). Same rule as site.js.
 //   app=1          opened by the app's in-app screen: native look, no web header/footer, links are plain text
 //   theme=light|dark, bg=, card=, text=, accent= (hex, no #)   the app's palette
 //   kids=1         kids app: no outside links at all (not even mail)
 (function () {
+  /* kv:strings */
+  var LANGS = ["ko","en","ja","zh_CN","zh_TW","es","fr","de","pt_BR","ru","it","tr","id","vi","th","ar"];
+  var T = {
+    "ko": {
+      "empty": "새 공지가 없어요",
+      "offline": "인터넷에 연결되지 않았어요",
+      "retry": "다시 시도",
+      "pinned": "고정",
+      "loading": "불러오는 중…"
+    },
+    "en": {
+      "empty": "No announcements yet",
+      "offline": "No internet connection",
+      "retry": "Try again",
+      "pinned": "Pinned",
+      "loading": "Loading…"
+    },
+    "ja": {
+      "empty": "新しいお知らせはありません",
+      "offline": "インターネットに接続されていません",
+      "retry": "再読み込み",
+      "pinned": "固定",
+      "loading": "読み込み中…"
+    },
+    "zh_CN": {
+      "empty": "暂时还没有公告",
+      "offline": "未连接到互联网",
+      "retry": "重试",
+      "pinned": "置顶",
+      "loading": "加载中…"
+    },
+    "zh_TW": {
+      "empty": "目前沒有新公告",
+      "offline": "沒有連上網際網路",
+      "retry": "再試一次",
+      "pinned": "置頂",
+      "loading": "載入中…"
+    },
+    "es": {
+      "empty": "Aún no hay avisos",
+      "offline": "Sin conexión a internet",
+      "retry": "Reintentar",
+      "pinned": "Fijado",
+      "loading": "Cargando…"
+    },
+    "fr": {
+      "empty": "Aucune annonce pour le moment",
+      "offline": "Pas de connexion Internet",
+      "retry": "Réessayer",
+      "pinned": "Épinglée",
+      "loading": "Chargement…"
+    },
+    "de": {
+      "empty": "Noch keine Mitteilungen",
+      "offline": "Keine Internetverbindung",
+      "retry": "Erneut versuchen",
+      "pinned": "Angeheftet",
+      "loading": "Wird geladen …"
+    },
+    "pt_BR": {
+      "empty": "Ainda não há avisos",
+      "offline": "Sem conexão com a internet",
+      "retry": "Tentar de novo",
+      "pinned": "Fixado",
+      "loading": "Carregando…"
+    },
+    "ru": {
+      "empty": "Новых объявлений пока нет",
+      "offline": "Нет подключения к интернету",
+      "retry": "Повторить",
+      "pinned": "Закреплено",
+      "loading": "Загрузка…"
+    },
+    "it": {
+      "empty": "Ancora nessun avviso",
+      "offline": "Nessuna connessione a Internet",
+      "retry": "Riprova",
+      "pinned": "In evidenza",
+      "loading": "Caricamento…"
+    },
+    "tr": {
+      "empty": "Henüz duyuru yok",
+      "offline": "İnternet bağlantısı yok",
+      "retry": "Tekrar dene",
+      "pinned": "Sabitlendi",
+      "loading": "Yükleniyor…"
+    },
+    "id": {
+      "empty": "Belum ada pengumuman",
+      "offline": "Tidak ada koneksi internet",
+      "retry": "Coba lagi",
+      "pinned": "Disematkan",
+      "loading": "Memuat…"
+    },
+    "vi": {
+      "empty": "Chưa có thông báo nào",
+      "offline": "Không có kết nối internet",
+      "retry": "Thử lại",
+      "pinned": "Đã ghim",
+      "loading": "Đang tải…"
+    },
+    "th": {
+      "empty": "ยังไม่มีประกาศใหม่",
+      "offline": "ไม่ได้เชื่อมต่ออินเทอร์เน็ต",
+      "retry": "ลองอีกครั้ง",
+      "pinned": "ปักหมุด",
+      "loading": "กำลังโหลด…"
+    },
+    "ar": {
+      "empty": "لا توجد إعلانات بعد",
+      "offline": "لا يوجد اتصال بالإنترنت",
+      "retry": "حاول مرة أخرى",
+      "pinned": "مثبّت",
+      "loading": "جارٍ التحميل…"
+    }
+  };
+  /* /kv:strings */
+  function pickLang(raw) {
+    var s = String(raw || '').replace(/-/g, '_').toLowerCase();
+    if (!s) return null;
+    if (/^zh/.test(s)) return /_(tw|hk|mo|hant)/.test(s) ? 'zh_TW' : 'zh_CN';
+    var base = s.split('_')[0];
+    if (base === 'pt') return 'pt_BR';
+    if (base === 'in') return 'id';
+    return LANGS.indexOf(base) >= 0 ? base : null;
+  }
+  function browser() {
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (var i = 0; i < list.length; i++) if (pickLang(list[i])) return pickLang(list[i]);
+    return 'en';
+  }
   var q = new URLSearchParams(location.search);
   var root = document.documentElement;
-  var lang = (q.get('lang') || navigator.language || 'en').toLowerCase().slice(0, 2) === 'ko' ? 'ko' : 'en';
+  var lang = q.get('lang') ? pickLang(q.get('lang')) || 'en' : browser();
+  var bcp = lang.replace('_', '-');
   root.classList.add('js');
   root.setAttribute('data-lang', lang);
-  root.lang = lang;
+  root.lang = bcp;
+  root.dir = lang === 'ar' ? 'rtl' : 'ltr';
   var app = q.get('app') === '1';
   if (app) {
     root.classList.add('app', q.get('theme') === 'light' ? 'light' : 'dark');
@@ -66,20 +200,20 @@
     }
   }
 
-  var T = {
-    ko: { empty: '새 공지가 없어요', offline: '인터넷에 연결되지 않았어요', retry: '다시 시도', pinned: '고정', loading: '불러오는 중…' },
-    en: { empty: 'No announcements yet', offline: 'No internet connection', retry: 'Try again', pinned: 'Pinned', loading: 'Loading…' }
-  };
-
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
-  function pick(texts) { return texts ? (texts[lang] || texts.en || '') : ''; }
+  // notice texts: { en, ko, ... } — this language (zh_CN / zh-CN / zh), else English
+  function pick(texts) {
+    if (!texts) return '';
+    return texts[lang] || texts[bcp] || texts[lang.split('_')[0]] || texts.en || '';
+  }
   function when(s) { return Date.parse(/T/.test(s) ? s : s + 'T00:00:00Z'); }
   function fmtDate(s) {
     var d = new Date(when(s));
     if (lang === 'ko') return d.getUTCFullYear() + '. ' + (d.getUTCMonth() + 1) + '. ' + d.getUTCDate() + '.';
-    return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    try { return d.toLocaleDateString(lang === 'en' ? 'en-US' : bcp, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }); }
+    catch (e) { return d.toISOString().slice(0, 10); }
   }
 
   function loadNotices(box) {
@@ -116,6 +250,14 @@
 
   function start() {
     document.querySelectorAll('section.lang').forEach(wire);
+    // header language menu (web only): mark the current language, close on a click outside or Escape
+    document.querySelectorAll('.kv-lang').forEach(function (menu) {
+      menu.querySelectorAll('a[href^="?lang="]').forEach(function (a) {
+        if (a.getAttribute('href') === '?lang=' + lang) a.setAttribute('aria-current', 'true');
+      });
+      document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.removeAttribute('open'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.removeAttribute('open'); });
+    });
     var box = document.getElementById('notices');
     if (box) loadNotices(box);
     root.classList.remove('kk-loading');

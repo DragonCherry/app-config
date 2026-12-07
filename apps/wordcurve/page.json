@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "오픈보카 by 콩빌런",
-    "en": "Open Voca by KongVillain"
+    "en": "Open Voca by KongVillain",
+    "ja": "Open Voca by KongVillain",
+    "zh_CN": "Open Voca by KongVillain",
+    "zh_TW": "Open Voca by KongVillain",
+    "es": "Open Voca by KongVillain",
+    "fr": "Open Voca by KongVillain",
+    "de": "Open Voca by KongVillain",
+    "pt_BR": "Open Voca by KongVillain",
+    "ru": "Open Voca by KongVillain",
+    "it": "Open Voca by KongVillain",
+    "tr": "Open Voca by KongVillain",
+    "id": "Open Voca by KongVillain",
+    "vi": "Open Voca by KongVillain",
+    "th": "Open Voca by KongVillain",
+    "ar": "Open Voca by KongVillain"
   },
   "tagline": {
     "ko": "등급을 올리며 오래 기억하는 영어 단어.",
-    "en": "English vocabulary as a game-like climb, for Korean learners."
+    "en": "English vocabulary as a game-like climb, for Korean learners.",
+    "ja": "ゲーム感覚でランクを上げていく、韓国語話者向けの英単語学習。",
+    "zh_CN": "把背英语单词变成闯关升级，专为韩语学习者设计。",
+    "zh_TW": "把英文單字變成像遊戲一樣的晉級之路，專為韓語學習者設計。",
+    "es": "Vocabulario de inglés como una escalada de juego, para estudiantes coreanos.",
+    "fr": "Le vocabulaire anglais comme une ascension façon jeu, pour les apprenants coréens.",
+    "de": "Englischvokabeln als spielerischer Aufstieg, für koreanische Lernende.",
+    "pt_BR": "Vocabulário de inglês como uma escalada de jogo, para estudantes coreanos.",
+    "ru": "Английская лексика как игровое восхождение, для изучающих английский из Кореи.",
+    "it": "Il vocabolario inglese come una scalata a tappe, per chi parla coreano.",
+    "tr": "Koreli İngilizce öğrenenler için oyun gibi bir tırmanışla kelime bilgisi.",
+    "id": "Kosakata bahasa Inggris seperti mendaki permainan, untuk pelajar Korea.",
+    "vi": "Từ vựng tiếng Anh như một hành trình leo hạng, dành cho người học Hàn Quốc.",
+    "th": "คำศัพท์ภาษาอังกฤษแบบไต่อันดับเหมือนเกม สำหรับผู้เรียนชาวเกาหลี",
+    "ar": "مفردات الإنجليزية على هيئة تسلّق أشبه بالألعاب، للدارسين الكوريين."
   },
   "features": {
     "ko": [
@@ -35,11 +63,151 @@
       "Several example sentences per word, more than 5,600 words",
       "Optional exam focus: TOEIC, TOEFL, IELTS, Korean CSAT or TEPS",
       "No sign-up; all words and learning features free for life"
+    ],
+    "ja": [
+      "20問のテストで、ブロンズIVからダイヤモンドIまでのランクを判定",
+      "単語ごとの忘却曲線に合わせて復習",
+      "意味を選ぶ、空欄を埋める、入力する、聞いて選ぶ",
+      "語彙・文法・表現を入力して覚えるモード",
+      "1単語につき複数の例文、5,600語以上を収録",
+      "目標試験を選択可能：TOEIC、TOEFL、IELTS、韓国の大学修学能力試験（CSAT）、TEPS",
+      "登録不要、すべての単語と学習機能がずっと無料"
+    ],
+    "zh_CN": [
+      "20 道题的测试，从青铜 IV 到钻石 I，确定你的段位",
+      "每个单词都按各自的遗忘曲线复习",
+      "选词义、填空、拼写输入，或听音选择",
+      "词汇、语法和表达的输入练习模式",
+      "每个单词配有多个例句，收录 5,600 多个单词",
+      "可选备考目标：TOEIC、TOEFL、IELTS、韩国高考（CSAT）或 TEPS",
+      "无需注册；所有单词和学习功能永久免费"
+    ],
+    "zh_TW": [
+      "20 題測驗，判定你的等級，從青銅 IV 到鑽石 I",
+      "每個單字依自己的遺忘曲線安排複習",
+      "選字義、填空、直接輸入，或聽音選擇",
+      "詞彙、文法與表達的輸入練習模式",
+      "每個單字附多個例句，收錄超過 5,600 個單字",
+      "可選擇備考重點：TOEIC、TOEFL、IELTS、韓國大學修學能力測驗或 TEPS",
+      "不需註冊；所有單字與學習功能永久免費"
+    ],
+    "es": [
+      "Una prueba de 20 preguntas te sitúa entre Bronce IV y Diamante I",
+      "Cada palabra se repasa según su propia curva del olvido",
+      "Elige el significado, completa el espacio, escríbela o escucha y elige",
+      "Modos de escritura para vocabulario, gramática y expresiones",
+      "Varias frases de ejemplo por palabra, más de 5600 palabras",
+      "Enfoque opcional en un examen: TOEIC, TOEFL, IELTS, CSAT coreano o TEPS",
+      "Sin registro; todas las palabras y funciones de aprendizaje gratis para siempre"
+    ],
+    "fr": [
+      "Un test de 20 questions vous place de Bronze IV à Diamant I",
+      "Chaque mot est révisé selon sa propre courbe de l’oubli",
+      "Choisissez le sens, complétez le blanc, saisissez le mot, ou écoutez et choisissez",
+      "Modes de saisie pour le vocabulaire, la grammaire et les expressions",
+      "Plusieurs phrases d’exemple par mot, plus de 5 600 mots",
+      "Préparation facultative à un examen : TOEIC, TOEFL, IELTS, Bac coréen (CSAT) ou TEPS",
+      "Sans inscription ; tous les mots et toutes les fonctions d’apprentissage gratuits pour toujours"
+    ],
+    "de": [
+      "Ein Test mit 20 Fragen ordnet dich von Bronze IV bis Diamant I ein",
+      "Jedes Wort wird auf seiner eigenen Vergessenskurve wiederholt",
+      "Bedeutung wählen, Lücke füllen, eintippen oder hören und auswählen",
+      "Eingabemodi für Vokabeln, Grammatik und Redewendungen",
+      "Mehrere Beispielsätze pro Wort, mehr als 5.600 Wörter",
+      "Optionaler Prüfungsschwerpunkt: TOEIC, TOEFL, IELTS, koreanischer Hochschulzugangstest (CSAT) oder TEPS",
+      "Keine Anmeldung; alle Wörter und Lernfunktionen für immer kostenlos"
+    ],
+    "pt_BR": [
+      "Um teste de 20 perguntas coloca você entre Bronze IV e Diamante I",
+      "Cada palavra é revisada na sua própria curva do esquecimento",
+      "Escolha o significado, complete a lacuna, digite ou ouça e escolha",
+      "Modos de digitação para vocabulário, gramática e expressões",
+      "Várias frases de exemplo por palavra, mais de 5.600 palavras",
+      "Foco opcional em exames: TOEIC, TOEFL, IELTS, CSAT coreano ou TEPS",
+      "Sem cadastro; todas as palavras e recursos de estudo grátis para sempre"
+    ],
+    "ru": [
+      "Тест из 20 вопросов определяет ваш уровень, от Бронзы IV до Алмаза I",
+      "Каждое слово повторяется по собственной кривой забывания",
+      "Выберите значение, вставьте пропущенное слово, впишите его или послушайте и выберите",
+      "Режимы с вводом слов для лексики, грамматики и выражений",
+      "Несколько примеров предложений к каждому слову, более 5 600 слов",
+      "Подготовка к экзамену по желанию: TOEIC, TOEFL, IELTS, корейский CSAT или TEPS",
+      "Без регистрации; все слова и функции обучения бесплатны навсегда"
+    ],
+    "it": [
+      "Un test di 20 domande ti colloca da Bronzo IV a Diamante I",
+      "Ogni parola viene ripassata secondo la sua curva dell'oblio",
+      "Scegli il significato, completa lo spazio vuoto, scrivi la parola oppure ascolta e scegli",
+      "Modalità di scrittura per vocabolario, grammatica ed espressioni",
+      "Diverse frasi d'esempio per ogni parola, più di 5.600 parole",
+      "Preparazione facoltativa a un esame: TOEIC, TOEFL, IELTS, maturità coreana o TEPS",
+      "Nessuna registrazione; tutte le parole e le funzioni di studio gratis per sempre"
+    ],
+    "tr": [
+      "20 soruluk bir test sizi Bronz IV'ten Elmas I'e kadar yerleştirir",
+      "Her kelime kendi unutma eğrisine göre tekrar edilir",
+      "Anlamı seçin, boşluğu doldurun, yazın ya da dinleyip seçin",
+      "Kelime bilgisi, dil bilgisi ve ifadeler için yazma modları",
+      "Kelime başına birkaç örnek cümle, 5.600'den fazla kelime",
+      "İsteğe bağlı sınav odağı: TOEIC, TOEFL, IELTS, Kore CSAT veya TEPS",
+      "Kayıt yok; tüm kelimeler ve öğrenme özellikleri ömür boyu ücretsiz"
+    ],
+    "id": [
+      "Tes 20 soal menempatkan Anda dari Bronze IV hingga Diamond I",
+      "Setiap kata diulang menurut kurva lupanya masing-masing",
+      "Pilih arti, isi bagian kosong, ketik sendiri, atau dengarkan lalu pilih",
+      "Mode mengetik untuk kosakata, tata bahasa, dan ungkapan",
+      "Beberapa contoh kalimat untuk tiap kata, lebih dari 5.600 kata",
+      "Fokus ujian opsional: TOEIC, TOEFL, IELTS, Ujian masuk PT Korea, atau TEPS",
+      "Tanpa pendaftaran; semua kata dan fitur belajar gratis selamanya"
+    ],
+    "vi": [
+      "Bài kiểm tra 20 câu xếp bạn vào hạng từ Bronze IV đến Diamond I",
+      "Mỗi từ được ôn tập theo đường cong lãng quên riêng của nó",
+      "Chọn nghĩa, điền vào chỗ trống, gõ lại từ, hoặc nghe rồi chọn",
+      "Chế độ gõ cho từ vựng, ngữ pháp và cách diễn đạt",
+      "Nhiều câu ví dụ cho mỗi từ, hơn 5.600 từ",
+      "Tập trung vào kỳ thi tùy chọn: TOEIC, TOEFL, IELTS, CSAT của Hàn Quốc hoặc TEPS",
+      "Không cần đăng ký; mọi từ vựng và tính năng học tập miễn phí trọn đời"
+    ],
+    "th": [
+      "แบบทดสอบ 20 ข้อจัดระดับให้คุณตั้งแต่ Bronze IV ถึง Diamond I",
+      "ทุกคำศัพท์ถูกทบทวนตามเส้นโค้งการลืมของตัวเอง",
+      "เลือกความหมาย เติมช่องว่าง พิมพ์เอง หรือฟังแล้วเลือก",
+      "โหมดพิมพ์คำตอบสำหรับคำศัพท์ ไวยากรณ์ และสำนวน",
+      "มีประโยคตัวอย่างหลายประโยคต่อคำ รวมกว่า 5,600 คำ",
+      "เลือกเน้นการสอบได้ตามต้องการ: TOEIC, TOEFL, IELTS, CSAT ของเกาหลี หรือ TEPS",
+      "ไม่ต้องสมัครสมาชิก คำศัพท์และฟีเจอร์การเรียนทั้งหมดฟรีตลอดชีวิต"
+    ],
+    "ar": [
+      "اختبار من 20 سؤالًا يحدد مستواك من برونزي IV إلى ماسي I",
+      "تُراجَع كل كلمة وفق منحنى النسيان الخاص بها",
+      "اختر المعنى، أو املأ الفراغ، أو اكتب الكلمة، أو استمع ثم اختر",
+      "أوضاع كتابة للمفردات والقواعد والتعبيرات",
+      "عدة جمل مثالية لكل كلمة، وأكثر من 5600 كلمة",
+      "تركيز اختياري على اختبار: TOEIC أو TOEFL أو IELTS أو CSAT الكوري أو TEPS",
+      "دون تسجيل؛ كل الكلمات وميزات التعلّم مجانية مدى الحياة"
     ]
   },
   "note": {
     "ko": "TOEIC, TOEFL, IELTS, TEPS는 각 소유자의 상표이며, 이 앱은 해당 기관과 관련이 없고 승인받지 않았습니다.",
-    "en": "TOEIC, TOEFL, IELTS and TEPS are trademarks of their respective owners; this app is not affiliated with or endorsed by them."
+    "en": "TOEIC, TOEFL, IELTS and TEPS are trademarks of their respective owners; this app is not affiliated with or endorsed by them.",
+    "ja": "TOEIC、TOEFL、IELTS、TEPSはそれぞれの権利者の商標です。本アプリはこれらの団体とは関係がなく、承認も受けていません。",
+    "zh_CN": "TOEIC、TOEFL、IELTS 和 TEPS 是各自所有者的商标；本应用与这些机构无关联，也未获得其认可。",
+    "zh_TW": "TOEIC、TOEFL、IELTS 和 TEPS 為各自所有人的商標；本 App 與這些機構無關，也未獲其背書。",
+    "es": "TOEIC, TOEFL, IELTS y TEPS son marcas comerciales de sus respectivos propietarios; esta app no está afiliada a ellos ni cuenta con su aprobación.",
+    "fr": "TOEIC, TOEFL, IELTS et TEPS sont des marques de leurs propriétaires respectifs ; cette app n’est ni affiliée à eux ni approuvée par eux.",
+    "de": "TOEIC, TOEFL, IELTS und TEPS sind Marken ihrer jeweiligen Inhaber; diese App steht in keiner Verbindung zu ihnen und wird von ihnen nicht unterstützt.",
+    "pt_BR": "TOEIC, TOEFL, IELTS e TEPS são marcas registradas de seus respectivos proprietários; este app não é afiliado a eles nem aprovado por eles.",
+    "ru": "TOEIC, TOEFL, IELTS и TEPS являются товарными знаками их владельцев; это приложение не связано с ними и не одобрено ими.",
+    "it": "TOEIC, TOEFL, IELTS e TEPS sono marchi dei rispettivi proprietari; questa app non è affiliata né approvata da essi.",
+    "tr": "TOEIC, TOEFL, IELTS ve TEPS ilgili sahiplerinin ticari markalarıdır; bu uygulama onlarla bağlantılı değildir ve onlar tarafından onaylanmamıştır.",
+    "id": "TOEIC, TOEFL, IELTS, dan TEPS adalah merek dagang dari pemiliknya masing-masing; aplikasi ini tidak berafiliasi dengan atau didukung oleh mereka.",
+    "vi": "TOEIC, TOEFL, IELTS và TEPS là nhãn hiệu của các chủ sở hữu tương ứng; ứng dụng này không liên kết với hay được các đơn vị đó chứng thực.",
+    "th": "TOEIC, TOEFL, IELTS และ TEPS เป็นเครื่องหมายการค้าของเจ้าของแต่ละราย แอปนี้ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากเจ้าของเหล่านั้น",
+    "ar": "TOEIC وTOEFL وIELTS وTEPS علامات تجارية لأصحابها، وهذا التطبيق غير تابع لهم ولا معتمد منهم."
   },
   "screenshots": []
 }

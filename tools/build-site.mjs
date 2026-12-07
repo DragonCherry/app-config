@@ -18,28 +18,28 @@ const errors = [];
 const stale = [];
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const t = (v) => `<span data-lang="ko" lang="ko">${esc(v.ko)}</span><span data-lang="en" lang="en">${esc(v.en)}</span>`;
+// Languages of the apps (KongKit AppSettings.LANGUAGES, same order): code (JSON key, data-lang, ?lang=), name in itself
+const LANGS = ['ko', 'en', 'ja', 'zh_CN', 'zh_TW', 'es', 'fr', 'de', 'pt_BR', 'ru', 'it', 'tr', 'id', 'vi', 'th', 'ar'];
+const LANG_NAMES = { ko: '한국어', en: 'English', ja: '日本語', zh_CN: '简体中文', zh_TW: '繁體中文', es: 'Español', fr: 'Français',
+  de: 'Deutsch', pt_BR: 'Português (Brasil)', ru: 'Русский', it: 'Italiano', tr: 'Türkçe', id: 'Bahasa Indonesia',
+  vi: 'Tiếng Việt', th: 'ไทย', ar: 'العربية' };
+const bcp = (l) => l.replace('_', '-');
+const attrs = (l) => `data-lang="${l}" lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''}`;
+// every text is { ko, en, ja, ... } with all LANGS; a missing one fails the build (where says which)
+function need(v, where) {
+  const miss = LANGS.filter((l) => typeof v?.[l] !== 'string' && !Array.isArray(v?.[l]));
+  if (miss.length) throw new Error(`${where}: missing ${miss.join(', ')}`);
+  return v;
+}
+const t = (v, where = 'text') => LANGS.map((l) => `<span ${attrs(l)}>${esc(need(v, where)[l])}</span>`).join('');
 const fill = (s, vars) => s.replace(/\{\{([\w.]+)\}\}/g, (m, k) => {
   if (!(k in vars)) throw new Error(`unknown placeholder ${m}`);
   return vars[k];
 });
 
-const LABELS = {
-  apps: { ko: '앱', en: 'Apps' },
-  support: { ko: '지원', en: 'Support' },
-  privacy: { ko: '개인정보', en: 'Privacy' },
-  privacyFull: { ko: '개인정보처리방침', en: 'Privacy Policy' },
-  contact: { ko: '문의', en: 'Contact' },
-  features: { ko: '주요 기능', en: 'Features' },
-  screens: { ko: '화면', en: 'Screenshots' },
-  faq: { ko: '자주 묻는 질문', en: 'FAQ' },
-  notices: { ko: '공지사항', en: 'Notices' },
-  byApp: { ko: '앱별 안내', en: 'By app' },
-  mailOnly: { ko: '문의와 버그·개선 제보는 모두 이메일로만 받습니다.', en: 'Questions, bug reports and ideas are received by e-mail only.' },
-  mailHint: { ko: '버튼을 누르면 메일 앱이 열립니다. 앱 이름, 기기, 어떤 일이 있었는지(또는 무엇이 있으면 좋을지) 적어 주세요. 앱의 설정에 있는 “버그·개선 제보”도 같은 주소로 메일을 보냅니다.',
-    en: 'Each button opens your mail app. Please include the app name, your device and what happened (or what you would like). “Report a bug or idea” in the app settings sends mail to the same address.' },
-  parents: { ko: '어린이용 앱에 관한 문의는 보호자께서 보내 주세요.', en: 'For our children’s apps, we ask that a parent or guardian write to us.' },
-};
+// UI labels: site-src/strings.json (also the notices strings that kk-page.js shows)
+const LABELS = JSON.parse(read('site-src/strings.json'));
+for (const [k, v] of Object.entries(LABELS)) need(v, `site-src/strings.json ${k}`);
 const L = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [`label.${k}`, t(v)]));
 
 const svg = (d) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
@@ -50,11 +50,7 @@ const ICON = {
   device: svg('<rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/>'),
 };
 
-const STATUS = {
-  released: { ko: '출시', en: 'Available' },
-  'coming-soon': { ko: '출시 예정', en: 'Coming soon' },
-  hold: { ko: '준비 중', en: 'In preparation' },
-};
+const STATUS = { released: LABELS['status.released'], 'coming-soon': LABELS['status.coming-soon'], hold: LABELS['status.hold'] };
 
 const apps = [];
 for (const id of fs.readdirSync(path.join(root, 'apps'))) {
@@ -64,7 +60,10 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
   if (a.appId !== id) errors.push(`${id}/page.json: appId must equal the folder name`);
   if (!STATUS[a.status]) errors.push(`${id}/page.json: status must be one of ${Object.keys(STATUS).join(', ')}`);
   if (a.status === 'released' && !/^\d+$/.test(a.appStoreId || '')) errors.push(`${id}/page.json: released apps need appStoreId`);
-  for (const k of ['name', 'tagline', 'features']) if (!a[k]?.ko || !a[k]?.en) errors.push(`${id}/page.json: ${k} needs ko and en`);
+  for (const k of ['name', 'tagline', 'features', ...(a.note ? ['note'] : [])]) {
+    try { need(a[k], `${id}/page.json ${k}`); } catch (e) { errors.push(e.message); continue; }
+    if (k === 'features' && LANGS.some((l) => a.features[l].length !== a.features.en.length)) errors.push(`${id}/page.json: features need the same number of items in every language`);
+  }
   if (!fs.existsSync(path.join(root, `site/assets/icons/${id}.png`))) errors.push(`missing site/assets/icons/${id}.png`);
   for (const s of a.screenshots || []) if (!fs.existsSync(path.join(root, 'site', s))) errors.push(`${id}: missing screenshot site/${s}`);
   apps.push(a);
@@ -77,27 +76,31 @@ const byId = Object.fromEntries(apps.map((a) => [a.appId, a]));
 // e-mail only: two mailto links per language (owner 2026-12-07: bug report and idea are one entry);
 // "[FEEDBACK][<appId>]" and "[문의]" are what the mail routine reads (App/BUG-REPORTS.md; old [BUG]/[IDEA] still accepted)
 const KINDS = [
-  { icon: 'mail', tag: '[문의]', label: { ko: '문의', en: 'Inquiry' } },
-  { icon: 'bug', tag: '[FEEDBACK]', label: { ko: '버그·개선 제보', en: 'Report a bug or idea' },
-    body: { ko: '무엇이 문제였나요? 또는 무엇이 있으면 좋을까요?\n\n\n기기:\niOS 버전:\n', en: 'What went wrong or what would you like?\n\n\nDevice:\niOS version:\n' } },
+  { icon: 'mail', tag: '[문의]', label: LABELS['kind.inquiry'] },
+  { icon: 'bug', tag: '[FEEDBACK]', label: LABELS['kind.feedback'], body: LABELS['kind.feedbackBody'] },
 ];
 function contact(app) {
-  return ['ko', 'en'].map((lang) => {
+  return LANGS.map((lang) => {
     const links = KINDS.map((k) => {
-      const subject = app ? `${k.tag}[${app.appId}] ${app.name[lang]}: ` : `${k.tag} ${lang === 'ko' ? '앱 이름' : 'App name'}: `;
+      const subject = app ? `${k.tag}[${app.appId}] ${app.name[lang]}: ` : `${k.tag} ${LABELS['kind.appName'][lang]}: `;
       const body = k.body ? `&body=${encodeURIComponent(k.body[lang].replace(/\n/g, '\r\n'))}` : '';
       return `<a href="mailto:${company.email}?subject=${encodeURIComponent(subject)}${body}">${ICON[k.icon]}<span>${esc(k.label[lang])}</span></a>`;
     });
-    return `  <div class="actions lang" data-lang="${lang}" lang="${lang}">${links.join('')}</div>`;
+    return `  <div class="actions lang" ${attrs(lang)}>${links.join('')}</div>`;
   }).join('\n');
 }
 
 const privacyOf = (a, fromSite) => (a.privacyUrl ? (/^https:/.test(a.privacyUrl) ? a.privacyUrl : fromSite + a.privacyUrl) : `${fromSite}privacy.html`);
 
+// header language menu: a <details> (works without scripts); site.js / kk-page.js mark the current one and close it
+const GLOBE = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.700 3.800 5.700 3.800 9s-1.300 6.300-3.800 9c-2.500-2.700-3.800-5.700-3.800-9S9.500 5.700 12 3Z"/></svg>';
+const langMenu = `<details class="kv-lang"><summary>${GLOBE}<span class="kv-lang-cur">${t(LANG_NAMES)}</span></summary>`
+  + `<ul>${LANGS.map((l) => `<li><a href="?lang=${l}" hreflang="${bcp(l)}" lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''}>${esc(LANG_NAMES[l])}</a></li>`).join('')}</ul></details>`;
+
 function chrome(rootRel, appId) {
   const a = byId[appId];
-  const subnav = a ? `\n  <nav class="kv-sub"><a href="${rootRel}apps/${appId}.html">${t(a.name)}</a><a href="${rootRel}apps/${appId}/notices.html">${t(LABELS.notices)}</a><a href="${rootRel}apps/${appId}/faq.html">${t(LABELS.faq)}</a></nav>` : '';
-  const vars = { ...L, root: rootRel, company: t(company.name), email: company.email, copyright: esc(company.copyright), subnav,
+  const subnav = a ? `\n  <nav class="kv-sub"><a href="${rootRel}apps/${appId}.html">${t(a.name)}</a><a href="${rootRel}apps/${appId}/notices.html">${L['label.notices']}</a><a href="${rootRel}apps/${appId}/faq.html">${L['label.faq']}</a></nav>` : '';
+  const vars = { ...L, root: rootRel, company: t(company.name), email: company.email, copyright: esc(company.copyright), subnav, langMenu,
     appLinks: listed.map((x) => `<li><a href="${rootRel}apps/${x.appId}.html">${t(x.name)}</a></li>`).join('') };
   return { header: fill(tpl('header'), vars), footer: fill(tpl('footer'), vars) };
 }
@@ -130,6 +133,38 @@ function page(file, rootRel, appId, title, description, main) {
   emit(file, stamp(html, rootRel, appId, file));
 }
 
+// hand-written pages (privacy, FAQ, notices titles): one <section class="lang"> per language, each with the same markup
+// (tags in the same order, same links) as the English one, so no language misses a sentence, list item or link
+const tags = (h) => [...h.matchAll(/<\/?[a-z][a-z0-9]*/gi)].map((m) => m[0].toLowerCase()).join(' ');
+const hrefs = (h) => [...h.matchAll(/href="([^"]*)"/g)].map((m) => m[1]).join(' ');
+function checkSections(html, file) {
+  const secs = {};
+  for (const m of html.matchAll(/(<section class="lang"[^>]*>)([\s\S]*?)<\/section>/g)) {
+    const l = /data-lang="(\w+)"/.exec(m[1])?.[1];
+    if (secs[l]) errors.push(`${file}: two sections for ${l}`);
+    secs[l] = { open: m[1], body: m[2] };
+  }
+  for (const l of LANGS) {
+    const sec = secs[l];
+    if (!sec) { errors.push(`${file}: no <section class="lang" data-lang="${l}">`); continue; }
+    if (!sec.open.includes(`lang="${bcp(l)}"`) || (l === 'ar') !== sec.open.includes('dir="rtl"')) errors.push(`${file}: section ${l} needs ${attrs(l)}`);
+    if (l === 'en' || !secs.en) continue;
+    if (tags(sec.body) !== tags(secs.en.body)) errors.push(`${file}: section ${l} has different markup than en (missing or extra element)`);
+    if (hrefs(sec.body) !== hrefs(secs.en.body)) errors.push(`${file}: section ${l} has different links than en`);
+  }
+}
+
+// site.js / kk-page.js: the language list and the notices strings come from here
+function jsBlock(file, name, content) {
+  const re = new RegExp(`(/\\* kv:${name} \\*/)[\\s\\S]*?(/\\* /kv:${name} \\*/)`);
+  const js = read(file);
+  if (!re.test(js)) throw new Error(`${file}: missing /* kv:${name} */ markers`);
+  emit(file, js.replace(re, (m, open, close) => `${open}\n  ${content}\n  ${close}`));
+}
+const notices = Object.fromEntries(LANGS.map((l) => [l, Object.fromEntries(['empty', 'offline', 'retry', 'pinned', 'loading'].map((k) => [k, LABELS[`notices.${k}`][l]]))]));
+jsBlock('site/site.js', 'langs', `var LANGS = ${JSON.stringify(LANGS)};`);
+jsBlock('site/kk-page.js', 'strings', `var LANGS = ${JSON.stringify(LANGS)};\n  var T = ${JSON.stringify(notices, null, 2).replace(/\n/g, '\n  ')};`);
+
 // index
 const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${t(STATUS[a.status])}</span></span></a></li>`).join('\n');
 const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt><dd>${t(p.body)}</dd></div>`).join('\n');
@@ -139,7 +174,7 @@ page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
   fill(tpl('index'), { ...L, headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
 
 // support
-const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${t(LABELS.faq)}</a><a href="apps/${a.appId}.html#contact">${t(LABELS.contact)}</a></span></li>`).join('\n');
+const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${L['label.faq']}</a><a href="apps/${a.appId}.html#contact">${L['label.contact']}</a></span></li>`).join('\n');
 page('site/support.html', '', null, `지원 · Support | ${company.name.en}`,
   '문의와 버그·개선 제보는 이메일로 받습니다. Questions, bug reports and ideas by e-mail.',
   fill(tpl('support'), { ...L, email: company.email, 'icon.mail': ICON.mail, contact: contact(null), appRows: rows }));
@@ -148,25 +183,24 @@ page('site/support.html', '', null, `지원 · Support | ${company.name.en}`,
 for (const a of apps) {
   const store = a.status === 'released' ? `<p class="store"><a class="button" href="https://apps.apple.com/app/id${a.appStoreId}">App Store</a></p>\n` : '';
   const li = (list) => list.map((x) => `<li>${esc(x)}</li>`).join('');
-  const shots = (a.screenshots || []).length ? `\n<section class="block">\n  <h2>${t(LABELS.screens)}</h2>\n  <div class="shots">${a.screenshots.map((s) => `<img src="../${esc(s)}" alt="" loading="lazy">`).join('')}</div>\n</section>\n` : '';
+  const shots = (a.screenshots || []).length ? `\n<section class="block">\n  <h2>${L['label.screens']}</h2>\n  <div class="shots">${a.screenshots.map((s) => `<img src="../${esc(s)}" alt="" loading="lazy">`).join('')}</div>\n</section>\n` : '';
   page(`site/apps/${a.appId}.html`, '../', a.appId, `${a.name.ko} · ${a.name.en} | ${company.name.en}`, `${a.tagline.ko} ${a.tagline.en}`,
     fill(tpl('app'), { ...L, appId: a.appId, 'icon.device': ICON.device, name: t(a.name), tagline: t(a.tagline), platforms: esc(a.platforms.join(' · ')),
-      status: t(STATUS[a.status]), store, featuresKo: li(a.features.ko), featuresEn: li(a.features.en),
+      status: t(STATUS[a.status]), store, features: LANGS.map((l) => `  <ul class="features lang" ${attrs(l)}>${li(a.features[l])}</ul>`).join('\n'),
       note: a.note ? `  <p class="muted">${t(a.note)}</p>\n` : '', screenshots: shots,
-      contactNote: t(a.kids ? { ko: `보호자께: ${LABELS.mailOnly.ko} 보호자께서 보내 주세요.`, en: `For parents: ${LABELS.mailOnly.en} Please have a grown-up write.` } : LABELS.mailOnly),
+      contactNote: a.kids ? L['label.contactKids'] : L['label.mailOnly'],
       contact: contact(a), privacyUrl: privacyOf(a, '../') }));
 }
 
 // privacy: hand-written policy text; common head/header/footer and the per-app table come from here
 {
   const file = 'site/privacy.html';
-  const group = (a) => (a.privacyUrl ? { ko: '이 앱만의 방침', en: 'Has its own policy' }
-    : a.kids ? { ko: '어린이 앱 · 수집 없음', en: 'Children’s app · collects nothing' }
-      : { ko: '진단 정보 · 기기 식별자', en: 'Diagnostics · device identifier' });
-  const table = `<h2 class="policy-h">${t({ ko: '앱별 적용 항목', en: 'Which part applies to each app' })}</h2>\n<ul class="rows policy-apps">\n${apps.map((a) => `  <li id="${a.appId}"><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><span class="name">${t(a.name)}</span><span class="row-links"><a href="${a.privacyUrl ? privacyOf(a, '') : a.kids ? '#kids' : '#diagnostics'}"${a.privacyUrl ? '' : ' data-section'}>${t(group(a))}</a></span></li>`).join('\n')}\n</ul>`;
+  const group = (a) => LABELS[a.privacyUrl ? 'privacy.groupOwn' : a.kids ? 'privacy.groupKids' : 'privacy.groupDiag'];
+  const table = `<h2 class="policy-h">${L['label.privacy.tableTitle']}</h2>\n<ul class="rows policy-apps">\n${apps.map((a) => `  <li id="${a.appId}"><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><span class="name">${t(a.name)}</span><span class="row-links"><a href="${a.privacyUrl ? privacyOf(a, '') : a.kids ? '#kids' : '#diagnostics'}"${a.privacyUrl ? '' : ' data-section'}>${t(group(a))}</a></span></li>`).join('\n')}\n</ul>`;
   let html = read(file);
   html = block(html, 'head', fill(tpl('head'), { root: '' }), file);
   html = block(html, 'apps', table, file);
+  checkSections(html, file);
   emit(file, stamp(html, '', null, file));
 }
 
@@ -181,9 +215,11 @@ for (const dir of fs.readdirSync(path.join(root, 'site/apps'), { withFileTypes: 
       html = html.replace('<link rel="stylesheet" href="../../kk-page.css">', '<link rel="stylesheet" href="../../kk-page.css">\n<link rel="stylesheet" href="../../site-chrome.css">');
       if (!html.includes('site-chrome.css')) throw new Error(`${file}: cannot add site-chrome.css`);
     }
+    checkSections(html, file);
     emit(file, stamp(html, '../../', dir.name, file));
   }
 }
 
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 if (check && stale.length) { console.error(`out of date (run node tools/build-site.mjs):\n${stale.join('\n')}`); process.exit(1); }
 console.log(check ? 'site up to date' : `built: ${stale.length} file(s) changed`);

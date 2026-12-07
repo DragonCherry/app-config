@@ -1,15 +1,34 @@
 // Language of the company pages (no tracking, no cookies, no storage). Same rule as kk-page.js:
-// ?lang=ko|en, else (for old #ko / #en links) the anchor, else the browser language; anything but Korean is English.
+// ?lang=<code> (the apps pass their locale, e.g. ja, zh_CN, zh_TW, pt_BR; zh-Hant / pt-PT style also understood), else
+// (for old #ko / #en links) the anchor, else the browser languages; anything we do not have is English.
 // ?app=1 (the apps' "About us" screen, KongKit): native look in the app's palette (&theme=&bg=&card=&text=&accent=,
 // hex without #), no web header/footer, links only between these company pages (parameters kept), mail links except
 // with &kids=1 (no mail, no contact block); everything else is not a link. Same list as KKWebScreen.SITE_PATHS.
 (function () {
+  /* kv:langs */
+  var LANGS = ["ko","en","ja","zh_CN","zh_TW","es","fr","de","pt_BR","ru","it","tr","id","vi","th","ar"];
+  /* /kv:langs */
+  function pick(raw) {
+    var s = String(raw || '').replace(/-/g, '_').toLowerCase();
+    if (!s) return null;
+    if (/^zh/.test(s)) return /_(tw|hk|mo|hant)/.test(s) ? 'zh_TW' : 'zh_CN';
+    var base = s.split('_')[0];
+    if (base === 'pt') return 'pt_BR';
+    if (base === 'in') return 'id';
+    return LANGS.indexOf(base) >= 0 ? base : null;
+  }
+  function browser() {
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (var i = 0; i < list.length; i++) if (pick(list[i])) return pick(list[i]);
+    return 'en';
+  }
   var q = new URLSearchParams(location.search);
   var hash = /^#(ko|en)$/.exec(location.hash);
-  var lang = (q.get('lang') || (hash && hash[1]) || navigator.language || 'en').toLowerCase().slice(0, 2) === 'ko' ? 'ko' : 'en';
+  var lang = q.get('lang') ? pick(q.get('lang')) || 'en' : (hash && hash[1]) || browser();
   var root = document.documentElement;
   root.setAttribute('data-lang', lang);
-  root.lang = lang;
+  root.lang = lang.replace('_', '-');
+  root.dir = lang === 'ar' ? 'rtl' : 'ltr';
   var app = q.get('app') === '1';
   var kids = app && q.get('kids') === '1';
   if (app) {
@@ -67,9 +86,17 @@
         a.setAttribute('href', parts[0] + '?lang=' + lang + (parts[1] ? '#' + parts[1] : ''));
       });
     }
-    // privacy page: section anchors exist once per language (kids / kids-ko)
+    // privacy page: section anchors exist once per language (kids, kids-ko, kids-ja, ...)
     document.querySelectorAll('a[data-section]').forEach(function (a) {
-      if (lang === 'ko') a.setAttribute('href', a.getAttribute('href') + '-ko');
+      if (lang !== 'en') a.setAttribute('href', a.getAttribute('href') + '-' + lang);
+    });
+    // header language menu: mark the current language, close on a click outside or Escape
+    document.querySelectorAll('.kv-lang').forEach(function (menu) {
+      menu.querySelectorAll('a[href^="?lang="]').forEach(function (a) {
+        if (a.getAttribute('href') === '?lang=' + lang) a.setAttribute('aria-current', 'true');
+      });
+      document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.removeAttribute('open'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.removeAttribute('open'); });
     });
   });
 })();

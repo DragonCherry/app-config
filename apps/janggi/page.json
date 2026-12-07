@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "장기 by 콩빌런",
-    "en": "Janggi by KongVillain"
+    "en": "Janggi by KongVillain",
+    "ja": "Janggi by KongVillain",
+    "zh_CN": "Janggi by KongVillain",
+    "zh_TW": "Janggi by KongVillain",
+    "es": "Janggi by KongVillain",
+    "fr": "Janggi by KongVillain",
+    "de": "Janggi by KongVillain",
+    "pt_BR": "Janggi by KongVillain",
+    "ru": "Janggi by KongVillain",
+    "it": "Janggi by KongVillain",
+    "tr": "Janggi by KongVillain",
+    "id": "Janggi by KongVillain",
+    "vi": "Janggi by KongVillain",
+    "th": "Janggi by KongVillain",
+    "ar": "Janggi by KongVillain"
   },
   "tagline": {
     "ko": "전통 규칙 그대로의 한국 장기.",
-    "en": "Korean chess with the full traditional rules."
+    "en": "Korean chess with the full traditional rules.",
+    "ja": "伝統ルールそのままの、韓国のチャンギ。",
+    "zh_CN": "完整传统规则的韩国象棋。",
+    "zh_TW": "完整傳統規則的韓國象棋。",
+    "es": "El ajedrez coreano con todas las reglas tradicionales.",
+    "fr": "Les échecs coréens, avec toutes les règles traditionnelles.",
+    "de": "Koreanisches Schach mit allen traditionellen Regeln.",
+    "pt_BR": "O xadrez coreano com todas as regras tradicionais.",
+    "ru": "Корейские шахматы по полным традиционным правилам.",
+    "it": "Gli scacchi coreani con tutte le regole tradizionali.",
+    "tr": "Tüm geleneksel kurallarıyla Kore satrancı.",
+    "id": "Catur Korea dengan aturan tradisional lengkap.",
+    "vi": "Cờ tướng Hàn Quốc với đầy đủ luật truyền thống.",
+    "th": "หมากรุกเกาหลีด้วยกติกาดั้งเดิมครบถ้วน",
+    "ar": "الشطرنج الكوري بقواعده التقليدية الكاملة."
   },
   "features": {
     "ko": [
@@ -33,6 +61,118 @@
       "Saved games, wins and losses for each level",
       "A short picture demo of how to play",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "宮の斜め線、砲、馬と象の塞ぎ、ビッチャンまで、伝統ルールに対応",
+      "楚（チョ）か漢（ハン）を選べて、定番の配置は4種類",
+      "5段階のコンピュータレベルと「待った」機能",
+      "対局の保存、レベルごとの勝敗記録",
+      "絵でわかる、短い遊び方デモ",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "传统规则：九宫斜线、炮、蹩马腿与塞象眼、王见王（Bikjang）",
+      "可选执楚或执汉，四种经典布阵",
+      "电脑共五个难度，还能悔棋",
+      "保存对局，按难度统计胜负",
+      "简短的图解玩法演示",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "傳統規則：九宮斜線、炮、蹩馬腿與塞象眼、王見王（bikjang）",
+      "可選擇執楚或執漢，並有四種經典開局陣型",
+      "五種電腦難度與悔棋",
+      "可儲存對局，並記錄各難度的勝負",
+      "簡短的圖解教學，看圖就懂玩法",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "Reglas tradicionales: líneas del palacio, cañones, caballos y elefantes bloqueados, bikjang",
+      "Juega con Cho o con Han, con las cuatro disposiciones clásicas",
+      "Máquina con cinco niveles y deshacer",
+      "Partidas guardadas, victorias y derrotas de cada nivel",
+      "Una breve demostración con imágenes de cómo se juega",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "Règles traditionnelles : lignes du palais, canons, chevaux et éléphants bloqués, bikjang",
+      "Jouez Cho ou Han, avec les quatre dispositions classiques",
+      "Cinq niveaux d’ordinateur et annulation du coup",
+      "Parties sauvegardées, victoires et défaites par niveau",
+      "Une courte démo en images pour apprendre à jouer",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "Traditionelle Regeln: Palastlinien, Kanonen, blockierte Pferde und Elefanten, Bikjang",
+      "Als Cho oder Han spielen, mit den vier klassischen Aufstellungen",
+      "Fünf Computerstufen und Zug zurücknehmen",
+      "Gespeicherte Partien, Siege und Niederlagen für jede Stufe",
+      "Eine kurze Bilder-Demo, wie man spielt",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "Regras tradicionais: linhas do palácio, canhões, cavalos e elefantes bloqueados, bikjang",
+      "Jogue de Cho ou de Han, com as quatro disposições clássicas",
+      "Cinco níveis de computador e desfazer",
+      "Partidas salvas, vitórias e derrotas de cada nível",
+      "Uma breve demonstração em imagens de como jogar",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "Традиционные правила: линии дворца, пушки, блокировка коня и слона, бикчан",
+      "Играйте за Чо или за Хан, на выбор четыре классические расстановки",
+      "Пять уровней сложности компьютера и отмена хода",
+      "Сохранённые партии, победы и поражения по каждому уровню",
+      "Короткая демонстрация правил в картинках",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "Regole tradizionali: linee del palazzo, cannoni, cavalli ed elefanti bloccati, bikjang",
+      "Gioca con Cho o con Han, con le quattro disposizioni classiche",
+      "Cinque livelli di difficoltà del computer e annulla mossa",
+      "Partite salvate, vittorie e sconfitte per ogni livello",
+      "Una breve dimostrazione illustrata di come si gioca",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "Geleneksel kurallar: saray çizgileri, toplar, engellenen atlar ve filler, bikjang",
+      "Cho veya Han olarak oynama, dört klasik diziliş",
+      "Beş bilgisayar seviyesi ve geri alma",
+      "Kayıtlı oyunlar, her seviye için galibiyet ve mağlubiyet",
+      "Nasıl oynanacağını gösteren kısa resimli demo",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Aturan tradisional: garis istana, meriam, kuda dan gajah yang bisa terhalang, bikjang",
+      "Main sebagai Cho atau Han, dengan empat susunan klasik",
+      "Lima level komputer dan batalkan langkah",
+      "Permainan tersimpan, rekor menang dan kalah tiap level",
+      "Demo bergambar singkat cara bermain",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Luật truyền thống: đường chéo trong cung, pháo, mã và tượng bị cản, bikjang",
+      "Chơi quân Cho hoặc Han, với bốn thế bày quân kinh điển",
+      "Năm cấp độ máy và hoàn tác nước đi",
+      "Lưu ván đang chơi, thống kê thắng và thua theo từng cấp độ",
+      "Phần minh họa bằng hình ảnh ngắn về cách chơi",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "กติกาดั้งเดิม: เส้นทแยงในวัง ปืนใหญ่ ม้าและช้างที่ถูกขวาง และบิกจัง",
+      "เลือกเล่นฝั่งโช (Cho) หรือฮัน (Han) พร้อมการจัดตัวหมากแบบดั้งเดิม 4 แบบ",
+      "คอมพิวเตอร์ 5 ระดับ และย้อนตาได้",
+      "บันทึกเกม และสถิติชนะแพ้แยกตามระดับ",
+      "สาธิตวิธีเล่นสั้นๆ ด้วยภาพ",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "القواعد التقليدية: خطوط القصر، والمدافع، والأحصنة والفيلة المحجوبة، وبيكجانغ",
+      "العب بقطع تشو أو هان، مع أربعة ترتيبات كلاسيكية للبداية",
+      "خمسة مستويات للكمبيوتر وإمكانية التراجع",
+      "حفظ الألعاب وسجل الفوز والخسارة لكل مستوى",
+      "عرض توضيحي قصير بالصور لطريقة اللعب",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "screenshots": []

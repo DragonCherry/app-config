@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "오목 by 콩빌런",
-    "en": "Gomoku by KongVillain"
+    "en": "Gomoku by KongVillain",
+    "ja": "Gomoku by KongVillain",
+    "zh_CN": "Gomoku by KongVillain",
+    "zh_TW": "Gomoku by KongVillain",
+    "es": "Gomoku by KongVillain",
+    "fr": "Gomoku by KongVillain",
+    "de": "Gomoku by KongVillain",
+    "pt_BR": "Gomoku by KongVillain",
+    "ru": "Gomoku by KongVillain",
+    "it": "Gomoku by KongVillain",
+    "tr": "Gomoku by KongVillain",
+    "id": "Gomoku by KongVillain",
+    "vi": "Gomoku by KongVillain",
+    "th": "Gomoku by KongVillain",
+    "ar": "Gomoku by KongVillain"
   },
   "tagline": {
     "ko": "다섯 알을 먼저 잇는 오목.",
-    "en": "Five in a row: simple to learn, fun to master."
+    "en": "Five in a row: simple to learn, fun to master.",
+    "ja": "5つ並べたら勝ち。覚えやすく、奥が深い五目並べ。",
+    "zh_CN": "五子连珠：易学易玩，越玩越有趣。",
+    "zh_TW": "五子連線，簡單易學，越玩越有趣。",
+    "es": "Cinco en línea: fácil de aprender y divertido de dominar.",
+    "fr": "Cinq pierres alignées : facile à apprendre, passionnant à maîtriser.",
+    "de": "Fünf in einer Reihe: leicht zu lernen, spannend zu meistern.",
+    "pt_BR": "Cinco em linha: fácil de aprender, divertido de dominar.",
+    "ru": "Пять в ряд: легко научиться, интересно совершенствоваться.",
+    "it": "Cinque in fila: facile da imparare, divertente da padroneggiare.",
+    "tr": "Arka arkaya beş taş: öğrenmesi kolay, ustalaşması eğlenceli.",
+    "id": "Lima berderet: mudah dipelajari, seru untuk dikuasai.",
+    "vi": "Năm quân thẳng hàng: dễ học, càng chơi càng mê.",
+    "th": "เรียงห้าให้ได้ก่อน เรียนรู้ง่าย สนุกกับการเอาชนะ",
+    "ar": "خمسة في صف: سهلة التعلّم وممتعة الإتقان."
   },
   "features": {
     "ko": [
@@ -33,6 +61,118 @@
       "Preview your stone before confirming, undo any time",
       "Saved games, iCloud sync, wins and losses for each level",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "コンピュータと対戦、または1台の端末で2人対戦",
+      "フリースタイルルール：5つ以上並べたら勝ち",
+      "5段階のコンピュータレベル",
+      "確定する前に石の位置をプレビュー、いつでも「待った」",
+      "対局の保存、iCloud同期、レベルごとの勝敗記録",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "可与电脑对弈，也可两人共用一台设备对战",
+      "自由规则：连成五子或以上即获胜",
+      "电脑共五个难度",
+      "落子前可预览，随时可悔棋",
+      "保存对局、iCloud 同步、按难度统计胜负",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "可對戰電腦，或兩人共用一台裝置",
+      "自由規則：連成五子或以上即獲勝",
+      "五種電腦難度",
+      "落子前可預覽，隨時可悔棋",
+      "可儲存對局、iCloud 同步，並記錄各難度的勝負",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "Juega contra la máquina o de dos jugadores en un mismo dispositivo",
+      "Regla libre: gana quien consiga cinco o más en línea",
+      "Máquina con cinco niveles",
+      "Vista previa de tu ficha antes de confirmar y deshacer en cualquier momento",
+      "Partidas guardadas, sincronización con iCloud y victorias y derrotas de cada nivel",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "Jouez contre l’ordinateur, ou à deux sur le même appareil",
+      "Règle libre : cinq pierres alignées ou plus, et c’est gagné",
+      "Cinq niveaux d’ordinateur",
+      "Aperçu de votre pierre avant de confirmer, annulation à tout moment",
+      "Parties sauvegardées, synchronisation iCloud, victoires et défaites par niveau",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "Gegen den Computer spielen oder zu zweit auf einem Gerät",
+      "Freestyle-Regel: Wer fünf oder mehr in einer Reihe hat, gewinnt",
+      "Fünf Computerstufen",
+      "Stein vor dem Bestätigen in der Vorschau ansehen, jederzeit Zug zurücknehmen",
+      "Gespeicherte Partien, iCloud-Synchronisierung, Siege und Niederlagen für jede Stufe",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "Jogue contra o computador ou em dois no mesmo aparelho",
+      "Regra livre: cinco ou mais em linha vencem",
+      "Cinco níveis de computador",
+      "Veja a pedra antes de confirmar e desfaça quando quiser",
+      "Partidas salvas, sincronização com iCloud, vitórias e derrotas de cada nível",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "Игра с компьютером или вдвоём на одном устройстве",
+      "Свободные правила: пять и более в ряд означают победу",
+      "Пять уровней сложности компьютера",
+      "Предварительный просмотр хода перед подтверждением, отмена хода в любой момент",
+      "Сохранённые партии, синхронизация через iCloud, победы и поражения по каждому уровню",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "Gioca contro il computer, oppure in due sullo stesso dispositivo",
+      "Regola freestyle: vince chi allinea cinque pietre o più",
+      "Cinque livelli di difficoltà del computer",
+      "Anteprima della pietra prima di confermare, annulla mossa in qualsiasi momento",
+      "Partite salvate, sincronizzazione iCloud, vittorie e sconfitte per ogni livello",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "Bilgisayara karşı ya da tek cihazda iki oyunculu oynama",
+      "Serbest kural: arka arkaya beş veya daha fazla taş kazandırır",
+      "Beş bilgisayar seviyesi",
+      "Onaylamadan önce taşı önizleme, istediğiniz an geri alma",
+      "Kayıtlı oyunlar, iCloud eşzamanlama, her seviye için galibiyet ve mağlubiyet",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Lawan komputer, atau dua pemain di satu perangkat",
+      "Aturan bebas: lima atau lebih berderet menang",
+      "Lima level komputer",
+      "Pratinjau bidak sebelum dikonfirmasi, batalkan kapan saja",
+      "Permainan tersimpan, sinkron iCloud, rekor menang dan kalah tiap level",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Chơi với máy, hoặc hai người chơi trên một thiết bị",
+      "Luật tự do: nối được năm quân trở lên thành một hàng là thắng",
+      "Năm cấp độ máy",
+      "Xem trước quân cờ trước khi xác nhận, hoàn tác bất cứ lúc nào",
+      "Lưu ván đang chơi, đồng bộ iCloud, thống kê thắng và thua theo từng cấp độ",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "เล่นกับคอมพิวเตอร์ หรือเล่นสองคนบนเครื่องเดียว",
+      "กติกาฟรีสไตล์: เรียงติดกันตั้งแต่ห้าตัวขึ้นไปเป็นฝ่ายชนะ",
+      "คอมพิวเตอร์ 5 ระดับ",
+      "ดูตัวอย่างหมากก่อนยืนยัน และย้อนตาได้ทุกเมื่อ",
+      "บันทึกเกม ซิงก์ iCloud และสถิติชนะแพ้แยกตามระดับ",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "العب ضد الكمبيوتر، أو لاعبان على جهاز واحد",
+      "القاعدة الحرة: خمسة أحجار أو أكثر في صف تعني الفوز",
+      "خمسة مستويات للكمبيوتر",
+      "معاينة موضع الحجر قبل التأكيد، والتراجع في أي وقت",
+      "حفظ الألعاب، ومزامنة iCloud، وسجل الفوز والخسارة لكل مستوى",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "screenshots": []

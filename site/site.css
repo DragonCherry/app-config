@@ -39,7 +39,7 @@ p { margin: 0 0 12px; }
 .app-head h1 { margin-bottom: 4px; }
 .tagline { margin: 0 0 6px; color: var(--kv-muted); }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; font-size: 14px; color: var(--kv-muted); }
-.meta .status { font-size: 12px; margin-left: 8px; padding: 1px 9px; border: 1px solid var(--kv-line); border-radius: 99px; }
+.meta .status { font-size: 12px; margin-inline-start: 8px; padding: 1px 9px; border: 1px solid var(--kv-line); border-radius: 99px; }
 .store { margin-top: 20px; }
 .features { list-style: none; margin: 0 0 16px; padding: 0; }
 .features li { padding: 11px 0; border-bottom: 1px solid var(--kv-line); }
@@ -51,7 +51,7 @@ p { margin: 0 0 12px; }
 .rows { list-style: none; margin: 0; padding: 0; }
 .rows li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 0; border-bottom: 1px solid var(--kv-line); }
 .rows li:last-child { border-bottom: 0; }
-.rows .name { margin-right: auto; color: inherit; text-decoration: none; font-weight: 550; }
+.rows .name { margin-inline-end: auto; color: inherit; text-decoration: none; font-weight: 550; }
 .row-links { display: flex; gap: 16px; font-size: 14px; }
 
 /* privacy */

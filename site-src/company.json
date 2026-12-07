@@ -1,101 +1,353 @@
 {
   "name": {
     "ko": "콩빌런패밀리",
-    "en": "KongVillain Family"
+    "en": "KongVillain Family",
+    "ja": "KongVillain Family",
+    "zh_CN": "KongVillain Family",
+    "zh_TW": "KongVillain Family",
+    "es": "KongVillain Family",
+    "fr": "KongVillain Family",
+    "de": "KongVillain Family",
+    "pt_BR": "KongVillain Family",
+    "ru": "KongVillain Family",
+    "it": "KongVillain Family",
+    "tr": "KongVillain Family",
+    "id": "KongVillain Family",
+    "vi": "KongVillain Family",
+    "th": "KongVillain Family",
+    "ar": "KongVillain Family"
   },
   "email": "konggremlin@gmail.com",
   "copyright": "© 2026 KongVillain Family (CHAERI LEE)",
   "headline": {
     "ko": "누구나 공평하게 배울 수 있도록",
-    "en": "Learning, open to everyone"
+    "en": "Learning, open to everyone",
+    "ja": "学びを、だれにでも",
+    "zh_CN": "让每个人都能学习",
+    "zh_TW": "讓每個人都能學習",
+    "es": "Aprender, al alcance de todos",
+    "fr": "L’apprentissage ouvert à tous",
+    "de": "Lernen für alle",
+    "pt_BR": "Aprender é para todos",
+    "ru": "Учиться может каждый",
+    "it": "Imparare è un diritto di tutti",
+    "tr": "Öğrenme, herkese açık",
+    "id": "Belajar terbuka untuk semua",
+    "vi": "Học tập rộng mở cho mọi người",
+    "th": "การเรียนรู้ที่เปิดให้ทุกคน",
+    "ar": "التعلّم متاح للجميع"
   },
   "intro": {
     "ko": "아이들도 안심하고 쓰는 교육 앱을 무료로 만듭니다.",
-    "en": "We make free learning apps that are safe for children."
+    "en": "We make free learning apps that are safe for children.",
+    "ja": "お子さまも安心して使える、無料の学習アプリをつくっています。",
+    "zh_CN": "我们制作免费的学习应用，孩子用着也放心。",
+    "zh_TW": "我們製作讓孩子也能安心使用的免費學習 App。",
+    "es": "Creamos apps educativas gratuitas y seguras para los niños.",
+    "fr": "Nous créons des applis éducatives gratuites, sûres pour les enfants.",
+    "de": "Wir entwickeln kostenlose Lern-Apps, die für Kinder sicher sind.",
+    "pt_BR": "Criamos apps educativos gratuitos e seguros para crianças.",
+    "ru": "Мы создаём бесплатные обучающие приложения, безопасные для детей.",
+    "it": "Creiamo app educative gratuite, sicure anche per i bambini.",
+    "tr": "Çocuklar için güvenli, ücretsiz eğitim uygulamaları yapıyoruz.",
+    "id": "Kami membuat aplikasi belajar gratis yang aman untuk anak-anak.",
+    "vi": "Chúng tôi làm các ứng dụng học tập miễn phí, an toàn cho trẻ em.",
+    "th": "เราสร้างแอปการเรียนรู้ฟรีที่ปลอดภัยสำหรับเด็ก",
+    "ar": "نصنع تطبيقات تعليمية مجانية وآمنة للأطفال."
   },
   "philosophyTitle": {
     "ko": "운영 철학",
-    "en": "What we stand for"
+    "en": "What we stand for",
+    "ja": "私たちの考え方",
+    "zh_CN": "我们的理念",
+    "zh_TW": "我們的理念",
+    "es": "Nuestra filosofía",
+    "fr": "Nos valeurs",
+    "de": "Wofür wir stehen",
+    "pt_BR": "No que acreditamos",
+    "ru": "Наши принципы",
+    "it": "I nostri valori",
+    "tr": "Neye inanıyoruz",
+    "id": "Prinsip kami",
+    "vi": "Điều chúng tôi theo đuổi",
+    "th": "สิ่งที่เรายึดมั่น",
+    "ar": "ما نؤمن به"
   },
   "philosophy": [
     {
       "title": {
         "ko": "공평한 배움",
-        "en": "Fair access to learning"
+        "en": "Fair access to learning",
+        "ja": "だれもが学べる環境",
+        "zh_CN": "公平的学习机会",
+        "zh_TW": "公平的學習機會",
+        "es": "Acceso justo al aprendizaje",
+        "fr": "Un accès équitable à l’apprentissage",
+        "de": "Gleiche Chancen beim Lernen",
+        "pt_BR": "Aprender com igualdade",
+        "ru": "Равный доступ к знаниям",
+        "it": "Pari opportunità di apprendimento",
+        "tr": "Öğrenmeye eşit erişim",
+        "id": "Belajar yang adil",
+        "vi": "Cơ hội học tập công bằng",
+        "th": "โอกาสเรียนรู้ที่เท่าเทียม",
+        "ar": "فرصة عادلة للتعلّم"
       },
       "body": {
         "ko": "좋은 교육 앱을 무료로 드려, 누구에게나 같은 배움의 기회가 닿게 합니다.",
-        "en": "Good learning apps, free, so everyone has the same chance to learn."
+        "en": "Good learning apps, free, so everyone has the same chance to learn.",
+        "ja": "すぐれた学習アプリを無料でお届けし、だれにでも同じ学びのチャンスを。",
+        "zh_CN": "好的学习应用免费提供，让每个人都有同样的学习机会。",
+        "zh_TW": "提供優質的免費學習 App，讓每個人都有同樣的學習機會。",
+        "es": "Buenas apps educativas, gratis, para que todos tengan la misma oportunidad de aprender.",
+        "fr": "De bonnes applis éducatives, gratuites, pour que chacun ait la même chance d’apprendre.",
+        "de": "Gute Lern-Apps, kostenlos, damit alle die gleiche Chance zu lernen haben.",
+        "pt_BR": "Bons apps educativos, de graça, para que todos tenham a mesma chance de aprender.",
+        "ru": "Хорошие обучающие приложения бесплатно, чтобы у каждого был одинаковый шанс учиться.",
+        "it": "Buone app educative, gratuite, perché tutti abbiano le stesse possibilità di imparare.",
+        "tr": "Nitelikli eğitim uygulamaları ücretsiz; böylece herkesin öğrenmek için aynı şansı olur.",
+        "id": "Aplikasi belajar yang bagus dan gratis, agar semua orang punya kesempatan belajar yang sama.",
+        "vi": "Ứng dụng học tập chất lượng, miễn phí, để ai cũng có cơ hội học như nhau.",
+        "th": "แอปการเรียนรู้ดีๆ ที่ใช้ได้ฟรี เพื่อให้ทุกคนมีโอกาสเรียนรู้เท่าเทียมกัน",
+        "ar": "تطبيقات تعليمية جيدة ومجانية، ليحصل الجميع على الفرصة نفسها للتعلّم."
       }
     },
     {
       "title": {
         "ko": "안심",
-        "en": "Safe"
+        "en": "Safe",
+        "ja": "安心",
+        "zh_CN": "安心",
+        "zh_TW": "安心",
+        "es": "Seguridad",
+        "fr": "Sécurité",
+        "de": "Sicher",
+        "pt_BR": "Seguro",
+        "ru": "Безопасность",
+        "it": "Sicurezza",
+        "tr": "Güvenli",
+        "id": "Aman",
+        "vi": "An toàn",
+        "th": "ปลอดภัย",
+        "ar": "آمن"
       },
       "body": {
         "ko": "아이에게 맡겨도 걱정 없도록 만듭니다.",
-        "en": "Made so you can hand it to a child without worry."
+        "en": "Made so you can hand it to a child without worry.",
+        "ja": "お子さまに安心して渡せるアプリをつくります。",
+        "zh_CN": "放心交给孩子使用，是我们做每一款应用的出发点。",
+        "zh_TW": "用心打造，讓你放心把它交給孩子。",
+        "es": "Hechas para que puedas dárselas a un niño sin preocuparte.",
+        "fr": "Conçues pour que vous puissiez les confier à un enfant sans souci.",
+        "de": "So gemacht, dass man sie Kindern ganz unbesorgt in die Hand geben kann.",
+        "pt_BR": "Feito para você entregar a uma criança sem preocupação.",
+        "ru": "Мы делаем приложения так, чтобы ребёнку их можно было доверить без тревоги.",
+        "it": "Pensate per poterle affidare a un bambino senza preoccupazioni.",
+        "tr": "Bir çocuğa içiniz rahat vereceğiniz şekilde tasarlandı.",
+        "id": "Dibuat agar Anda bisa memberikannya kepada anak tanpa khawatir.",
+        "vi": "Được làm ra để bạn yên tâm trao cho con.",
+        "th": "ทำขึ้นให้ส่งต่อให้เด็กใช้ได้อย่างสบายใจ",
+        "ar": "نصنعه لتسلّمه لطفلك وأنت مطمئن."
       }
     },
     {
       "title": {
         "ko": "깔끔함",
-        "en": "Simple"
+        "en": "Simple",
+        "ja": "シンプル",
+        "zh_CN": "简洁",
+        "zh_TW": "簡單",
+        "es": "Sencillez",
+        "fr": "Simplicité",
+        "de": "Einfach",
+        "pt_BR": "Simples",
+        "ru": "Простота",
+        "it": "Semplicità",
+        "tr": "Sade",
+        "id": "Sederhana",
+        "vi": "Đơn giản",
+        "th": "เรียบง่าย",
+        "ar": "بسيط"
       },
       "body": {
         "ko": "꼭 필요한 것만 담아, 누구나 쉽게 씁니다.",
-        "en": "Only what is needed, so anyone can use it easily."
+        "en": "Only what is needed, so anyone can use it easily.",
+        "ja": "必要なものだけを備え、だれでも気軽に使えます。",
+        "zh_CN": "只保留真正需要的功能，人人都能轻松上手。",
+        "zh_TW": "只留下必要的功能，人人都能輕鬆上手。",
+        "es": "Solo lo necesario, para que cualquiera pueda usarlas con facilidad.",
+        "fr": "Seulement l’essentiel, pour que chacun s’en serve facilement.",
+        "de": "Nur das, was wirklich nötig ist, damit jeder sie leicht nutzen kann.",
+        "pt_BR": "Só o que é preciso, para que qualquer pessoa use com facilidade.",
+        "ru": "Только самое нужное, чтобы любой мог легко пользоваться.",
+        "it": "Solo ciò che serve, così tutti le usano con facilità.",
+        "tr": "Yalnızca gerekli olanlar var; herkes kolayca kullanabilir.",
+        "id": "Hanya yang benar-benar perlu, sehingga mudah dipakai siapa saja.",
+        "vi": "Chỉ có những gì cần thiết, để ai cũng dùng dễ dàng.",
+        "th": "มีเฉพาะสิ่งที่จำเป็น ให้ทุกคนใช้งานได้ง่าย",
+        "ar": "ما نحتاجه فقط، ليسهل على الجميع استخدامه."
       }
     },
     {
       "title": {
         "ko": "평생 무료",
-        "en": "Free for life"
+        "en": "Free for life",
+        "ja": "ずっと無料",
+        "zh_CN": "永久免费",
+        "zh_TW": "永久免費",
+        "es": "Gratis para siempre",
+        "fr": "Gratuit pour toujours",
+        "de": "Für immer kostenlos",
+        "pt_BR": "Grátis para sempre",
+        "ru": "Бесплатно навсегда",
+        "it": "Gratis per sempre",
+        "tr": "Ömür boyu ücretsiz",
+        "id": "Gratis selamanya",
+        "vi": "Miễn phí trọn đời",
+        "th": "ฟรีตลอดชีวิต",
+        "ar": "مجاني مدى الحياة"
       },
       "body": {
         "ko": "앱은 평생 무료입니다. 사용을 가로막는 광고는 넣지 않고, 운영에 필요한 최소한의 배너만 둡니다.",
-        "en": "Our apps stay free. We never use ads that get in your way, only the small banner needed to keep things running."
+        "en": "Our apps stay free. We never use ads that get in your way, only the small banner needed to keep things running.",
+        "ja": "アプリはずっと無料です。使うのをじゃまする広告は入れず、運営に必要な小さなバナーだけを表示します。",
+        "zh_CN": "我们的应用会一直免费。我们绝不放会打扰你使用的广告，只保留维持运营所必需的小小横幅。",
+        "zh_TW": "我們的 App 會一直免費。我們絕不放會妨礙使用的廣告，只保留維持營運所需的小小橫幅廣告。",
+        "es": "Nuestras apps seguirán siendo gratuitas. Nunca incluimos anuncios que estorben, solo el pequeño banner necesario para mantenerlas en marcha.",
+        "fr": "Nos applis restent gratuites. Nous n’imposons jamais de publicités qui vous gênent, seulement la petite bannière nécessaire pour continuer à les faire vivre.",
+        "de": "Unsere Apps bleiben kostenlos. Wir setzen keine Werbung ein, die dich stört, sondern nur das kleine Banner, das nötig ist, um den Betrieb zu sichern.",
+        "pt_BR": "Nossos apps continuam gratuitos. Nunca usamos anúncios que atrapalham o uso, apenas o pequeno banner necessário para manter tudo funcionando.",
+        "ru": "Наши приложения останутся бесплатными. Мы никогда не показываем рекламу, которая мешает пользоваться, только небольшой баннер, необходимый для работы приложений.",
+        "it": "Le nostre app restano gratuite. Niente pubblicità invadente che ostacola l'uso: solo il piccolo banner necessario per andare avanti.",
+        "tr": "Uygulamalarımız ücretsiz kalacak. Kullanımınızın önüne geçen reklamlar koymuyoruz; yalnızca işleyişi sürdürmek için gereken küçük bir banner var.",
+        "id": "Aplikasi kami tetap gratis. Kami tidak memasang iklan yang mengganggu, hanya banner kecil yang diperlukan agar aplikasi tetap berjalan.",
+        "vi": "Ứng dụng của chúng tôi luôn miễn phí. Chúng tôi không dùng quảng cáo gây cản trở khi bạn sử dụng, chỉ có một biểu ngữ nhỏ cần thiết để duy trì hoạt động.",
+        "th": "แอปของเราใช้ได้ฟรีตลอดไป เราไม่ใส่โฆษณาที่มารบกวนการใช้งาน มีเพียงแบนเนอร์เล็กๆ เท่าที่จำเป็นต่อการดูแลแอปให้ดำเนินต่อไปได้",
+        "ar": "تبقى تطبيقاتنا مجانية. لا نضع إعلانات تجارية تعترض طريقك، بل إعلان بانر صغيرًا فقط يلزمنا لاستمرار العمل."
       }
     }
   ],
   "channelsTitle": {
     "ko": "콩빌런패밀리 채널",
-    "en": "Follow KongVillain Family"
+    "en": "Follow KongVillain Family",
+    "ja": "KongVillain Family をフォロー",
+    "zh_CN": "关注 KongVillain Family",
+    "zh_TW": "追蹤 KongVillain Family",
+    "es": "Sigue a KongVillain Family",
+    "fr": "Suivez KongVillain Family",
+    "de": "Folge KongVillain Family",
+    "pt_BR": "Siga a KongVillain Family",
+    "ru": "Мы в сети: KongVillain Family",
+    "it": "Segui KongVillain Family",
+    "tr": "KongVillain Family'yi takip edin",
+    "id": "Ikuti KongVillain Family",
+    "vi": "Theo dõi KongVillain Family",
+    "th": "ติดตาม KongVillain Family",
+    "ar": "تابع KongVillain Family"
   },
   "channels": [
     {
       "name": {
         "ko": "유튜브",
-        "en": "YouTube"
+        "en": "YouTube",
+        "ja": "YouTube",
+        "zh_CN": "YouTube",
+        "zh_TW": "YouTube",
+        "es": "YouTube",
+        "fr": "YouTube",
+        "de": "YouTube",
+        "pt_BR": "YouTube",
+        "ru": "YouTube",
+        "it": "YouTube",
+        "tr": "YouTube",
+        "id": "YouTube",
+        "vi": "YouTube",
+        "th": "YouTube",
+        "ar": "YouTube"
       },
       "url": "https://www.youtube.com/channel/UC5YpfiXsCoeuLBpCH1pnZEg"
     },
     {
       "name": {
         "ko": "인스타그램",
-        "en": "Instagram"
+        "en": "Instagram",
+        "ja": "Instagram",
+        "zh_CN": "Instagram",
+        "zh_TW": "Instagram",
+        "es": "Instagram",
+        "fr": "Instagram",
+        "de": "Instagram",
+        "pt_BR": "Instagram",
+        "ru": "Instagram",
+        "it": "Instagram",
+        "tr": "Instagram",
+        "id": "Instagram",
+        "vi": "Instagram",
+        "th": "Instagram",
+        "ar": "Instagram"
       },
       "url": "https://www.instagram.com/konggremlin/"
     },
     {
       "name": {
         "ko": "네이버 블로그",
-        "en": "Naver Blog (Korean)"
+        "en": "Naver Blog (Korean)",
+        "ja": "Naver ブログ（韓国語）",
+        "zh_CN": "Naver 博客（韩语）",
+        "zh_TW": "Naver Blog（韓語）",
+        "es": "Naver Blog (en coreano)",
+        "fr": "Naver Blog (en coréen)",
+        "de": "Naver Blog (Koreanisch)",
+        "pt_BR": "Naver Blog (em coreano)",
+        "ru": "Naver Blog (на корейском)",
+        "it": "Naver Blog (in coreano)",
+        "tr": "Naver Blog (Korece)",
+        "id": "Naver Blog (bahasa Korea)",
+        "vi": "Naver Blog (tiếng Hàn)",
+        "th": "Naver Blog (ภาษาเกาหลี)",
+        "ar": "مدونة Naver (بالكورية)"
       },
       "url": "https://blog.naver.com/firedreamer"
     },
     {
       "name": {
         "ko": "네이버 클립",
-        "en": "Naver Clip (Korean)"
+        "en": "Naver Clip (Korean)",
+        "ja": "Naver クリップ（韓国語）",
+        "zh_CN": "Naver Clip（韩语）",
+        "zh_TW": "Naver Clip（韓語）",
+        "es": "Naver Clip (en coreano)",
+        "fr": "Naver Clip (en coréen)",
+        "de": "Naver Clip (Koreanisch)",
+        "pt_BR": "Naver Clip (em coreano)",
+        "ru": "Naver Clip (на корейском)",
+        "it": "Naver Clip (in coreano)",
+        "tr": "Naver Clip (Korece)",
+        "id": "Naver Clip (bahasa Korea)",
+        "vi": "Naver Clip (tiếng Hàn)",
+        "th": "Naver Clip (ภาษาเกาหลี)",
+        "ar": "Naver Clip (بالكورية)"
       },
       "url": "https://clip.naver.com/@kongvillain"
     },
     {
       "name": {
         "ko": "워드프레스 (영문)",
-        "en": "WordPress"
+        "en": "WordPress",
+        "ja": "WordPress（英語）",
+        "zh_CN": "WordPress（英语）",
+        "zh_TW": "WordPress（英語）",
+        "es": "WordPress (en inglés)",
+        "fr": "WordPress (en anglais)",
+        "de": "WordPress (Englisch)",
+        "pt_BR": "WordPress (em inglês)",
+        "ru": "WordPress (на английском)",
+        "it": "WordPress (in inglese)",
+        "tr": "WordPress (İngilizce)",
+        "id": "WordPress (bahasa Inggris)",
+        "vi": "WordPress (tiếng Anh)",
+        "th": "WordPress (ภาษาอังกฤษ)",
+        "ar": "WordPress (بالإنجليزية)"
       },
       "url": "https://kongvillain.wordpress.com"
     }

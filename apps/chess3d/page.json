@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "3D체스 by 콩빌런",
-    "en": "3D Chess by KongVillain"
+    "en": "3D Chess by KongVillain",
+    "ja": "3D Chess by KongVillain",
+    "zh_CN": "3D Chess by KongVillain",
+    "zh_TW": "3D Chess by KongVillain",
+    "es": "3D Chess by KongVillain",
+    "fr": "3D Chess by KongVillain",
+    "de": "3D Chess by KongVillain",
+    "pt_BR": "3D Chess by KongVillain",
+    "ru": "3D Chess by KongVillain",
+    "it": "3D Chess by KongVillain",
+    "tr": "3D Chess by KongVillain",
+    "id": "3D Chess by KongVillain",
+    "vi": "3D Chess by KongVillain",
+    "th": "3D Chess by KongVillain",
+    "ar": "3D Chess by KongVillain"
   },
   "tagline": {
     "ko": "온 가족이 함께 두는 3D 체스.",
-    "en": "Chess on a 3D board, for the whole family."
+    "en": "Chess on a 3D board, for the whole family.",
+    "ja": "家族みんなで楽しむ、3Dのチェス。",
+    "zh_CN": "3D 棋盘上的国际象棋，全家一起玩。",
+    "zh_TW": "全家人一起玩的 3D 西洋棋。",
+    "es": "Ajedrez en un tablero 3D, para toda la familia.",
+    "fr": "Les échecs sur un plateau 3D, pour toute la famille.",
+    "de": "Schach auf einem 3D-Brett, für die ganze Familie.",
+    "pt_BR": "Xadrez em um tabuleiro 3D, para toda a família.",
+    "ru": "Шахматы на 3D-доске для всей семьи.",
+    "it": "Gli scacchi su una scacchiera 3D, per tutta la famiglia.",
+    "tr": "3D tahtada satranç, tüm aile için.",
+    "id": "Catur di papan 3D, untuk seluruh keluarga.",
+    "vi": "Cờ vua trên bàn cờ 3D, cho cả gia đình.",
+    "th": "หมากรุกสากลบนกระดาน 3 มิติ สำหรับทั้งครอบครัว",
+    "ar": "شطرنج على رقعة ثلاثية الأبعاد، للعائلة كلها."
   },
   "features": {
     "ko": [
@@ -33,6 +61,118 @@
       "Move highlights, 3 hints per game and undo",
       "Wins and losses for each level",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "リアルタイムで描画される3Dの盤",
+      "5段階のレベルのコンピュータと対戦",
+      "キャスリング、アンパッサン、プロモーション、あらゆる引き分けに対応",
+      "動かせるマスの表示、1ゲームにつきヒント3回、「待った」機能",
+      "レベルごとの勝敗記録",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "实时渲染的 3D 棋盘",
+      "与电脑对弈，共五个难度",
+      "王车易位、吃过路兵、升变，以及各种和棋规则",
+      "走法高亮、每局 3 次提示，还能悔棋",
+      "按难度统计胜负记录",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "即時繪製的 3D 棋盤",
+      "五種難度可挑戰電腦",
+      "王車易位、吃過路兵、升變，以及各種和棋規則",
+      "可走位置提示、每局 3 次提示與悔棋",
+      "各難度的勝負紀錄",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "Un tablero 3D dibujado en tiempo real",
+      "Juega contra la máquina en cinco niveles",
+      "Enroque, captura al paso, coronación y todos los tipos de tablas",
+      "Casillas posibles resaltadas, 3 pistas por partida y deshacer",
+      "Victorias y derrotas de cada nivel",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "Un plateau 3D dessiné en temps réel",
+      "Jouez contre l’ordinateur à cinq niveaux",
+      "Roque, prise en passant, promotion et tous les types de nulle",
+      "Coups possibles en surbrillance, 3 indices par partie et annulation du coup",
+      "Victoires et défaites pour chaque niveau",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "Ein 3D-Brett, das in Echtzeit gezeichnet wird",
+      "Gegen den Computer spielen, in fünf Stufen",
+      "Rochade, en passant, Umwandlung und alle Arten von Remis",
+      "Zugmarkierungen, 3 Tipps pro Partie und Zug zurücknehmen",
+      "Siege und Niederlagen für jede Stufe",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "Um tabuleiro 3D desenhado em tempo real",
+      "Jogue contra o computador em cinco níveis",
+      "Roque, en passant, promoção e todos os tipos de empate",
+      "Destaque das jogadas, 3 dicas por partida e desfazer",
+      "Vitórias e derrotas de cada nível",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "3D-доска, которая рисуется в реальном времени",
+      "Игра с компьютером на пяти уровнях сложности",
+      "Рокировка, взятие на проходе, превращение пешки и все виды ничьей",
+      "Подсветка ходов, 3 подсказки за партию и отмена хода",
+      "Победы и поражения по каждому уровню",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "Una scacchiera 3D disegnata in tempo reale",
+      "Gioca contro il computer a cinque livelli",
+      "Arrocco, presa al varco, promozione e ogni tipo di patta",
+      "Mosse evidenziate, 3 suggerimenti a partita e annulla mossa",
+      "Vittorie e sconfitte per ogni livello",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "Gerçek zamanlı çizilen 3D tahta",
+      "Bilgisayara karşı beş seviyede oynama",
+      "Rok, en passant, terfi ve her tür beraberlik",
+      "Hamle vurguları, oyun başına 3 ipucu ve geri alma",
+      "Her seviye için galibiyet ve mağlubiyet kayıtları",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Papan 3D yang digambar secara real time",
+      "Lawan komputer dengan lima level",
+      "Rokade, en passant, promosi, dan semua jenis remis",
+      "Sorotan langkah, 3 petunjuk per permainan, dan batalkan langkah",
+      "Rekor menang dan kalah untuk tiap level",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Bàn cờ 3D được vẽ theo thời gian thực",
+      "Chơi với máy ở năm cấp độ",
+      "Nhập thành, bắt tốt qua đường, phong cấp và mọi kiểu hòa cờ",
+      "Đánh dấu nước đi, 3 gợi ý mỗi ván và hoàn tác nước đi",
+      "Thống kê thắng và thua theo từng cấp độ",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "กระดาน 3 มิติที่แสดงผลแบบเรียลไทม์",
+      "เล่นกับคอมพิวเตอร์ได้ 5 ระดับ",
+      "การเข้าป้อม การกินผ่าน (en passant) การเลื่อนขั้น และกติกาเสมอครบทุกแบบ",
+      "ไฮไลต์ช่องที่เดินได้ คำใบ้ 3 ครั้งต่อเกม และย้อนตา",
+      "สถิติชนะและแพ้แยกตามระดับ",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "رقعة ثلاثية الأبعاد تُرسم في الوقت الفعلي",
+      "العب ضد الكمبيوتر بخمسة مستويات",
+      "التبييت والأخذ بالمرور والترقية وكل أنواع التعادل",
+      "إبراز النقلات الممكنة، و3 تلميحات في كل لعبة، وإمكانية التراجع",
+      "سجل الفوز والخسارة لكل مستوى",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "screenshots": []

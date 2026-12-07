@@ -15,7 +15,7 @@ schema/config.schema.json # the format every config must follow
 schema/notices.schema.json
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
 tools/build-site.mjs      # node tools/build-site.mjs — builds the company site (CI: --check)
-site-src/                 # company.json + the common templates (header, footer, page, index, app, support)
+site-src/                 # company.json, strings.json (UI labels) + the common templates (header, footer, page, index, app, support)
 site/                     # public pages (static, no external scripts, no tracking, no cookies)
   index.html support.html apps/<appId>.html          # generated, do not edit
   privacy.html                                       # policy text by hand; header/footer/app table stamped
@@ -31,7 +31,7 @@ Static pages built from one set of templates: change the format once, rebuild, c
   `head.html`. Page bodies: `index.html`, `app.html`, `support.html`. Company name, e-mail, intro: `site-src/company.json`.
   Look: `site/site-chrome.css` (header/footer) and `site/site.css` (content).
 - **Edit an app page**: change `apps/<appId>/page.json`, then `node tools/build-site.mjs`, commit everything, push `main`.
-- **Add an app page**: copy `apps/_template/page.json` to `apps/<appId>/page.json`, set `appId`, texts (ko + en),
+- **Add an app page**: copy `apps/_template/page.json` to `apps/<appId>/page.json`, set `appId`, texts (all 16 languages),
   `order`, and put its 256 px icon at `site/assets/icons/<appId>.png`; add its row facts to `privacy.html`; build.
 - Fields: `listed` (false = page exists but is not on the index, footer or support page; used while on hold),
   `status` (`coming-soon` | `released` | `hold`), `appStoreId` (the App Store link appears only when `released`),
@@ -40,11 +40,20 @@ Static pages built from one set of templates: change the format once, rebuild, c
   app whose policy really differs; a path under `site/` or an https URL. Default: the common `privacy.html`).
 - **Contact is e-mail only** (konggremlin@gmail.com): no forms, issue trackers or chat links. The site's three links
   use subjects `[문의][<appId>]` and `[FEEDBACK][<appId>]` (bugs and ideas in one; old `[BUG]` / `[IDEA]` still triaged).
-- Language: `?lang=ko|en`, else the browser language (`#ko` / `#en` links still work).
+- **Languages: the 16 of the apps** (KongKit `AppSettings.LANGUAGES`): ko en ja zh_CN zh_TW es fr de pt_BR ru it tr id vi
+  th ar. Every text in `company.json`, `strings.json` and `page.json` has all 16 keys (`name` outside Korean is the
+  English store name, company name "KongVillain Family"); hand-written pages (privacy, FAQ, notices titles) have one
+  `<section class="lang" data-lang="…">` per language with the same markup as the English one. The build fails
+  (also in CI) when a language, a list item, an element or a link is missing. Translations: sense-equivalent and natural,
+  in-app labels exactly as the app shows them (app `i18n/strings.csv`, KongKit `kongkit_strings.csv`); the privacy policy
+  keeps the exact meaning of the English text.
+- Language choice: `?lang=<code>` (the apps pass their locale; `zh-Hant`, `pt-PT`, `ja_JP` style also understood), else
+  `#ko` / `#en`, else the browser languages; anything else is English. Header: language menu with all 16. Arabic is
+  `dir="rtl"`; CJK, Thai and Arabic use the system fonts (site-chrome.css).
 - Existing URLs are in App Store records and app builds: never rename or move them.
 
 App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.html`, privacy
-`…/site/privacy.html` (one policy for all apps, en + ko), marketing `…/site/apps/<appId>.html`.
+`…/site/privacy.html` (one policy for all apps, 16 languages), marketing `…/site/apps/<appId>.html`.
 `privacy.html` is one common policy for all apps. Keep it in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
 devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md). Kids apps collect nothing (its own section).
 
@@ -120,7 +129,9 @@ Add a notice: put a new object at the top of `notices`, then validate and push:
 - Edit: change the text in place (keep the `id`). Remove: delete the object (or set `endAt`).
 - `node tools/validate.mjs` → commit → push `main`. Live in 1–10 min, no app update needed.
 
-FAQ: `site/apps/<appId>/faq.html` (static, ko + en in one file). Edit the `kk-item` blocks directly.
+FAQ: `site/apps/<appId>/faq.html` (static, all 16 languages in one file). Edit the `kk-item` blocks directly, in every
+language section (same markup in each; `node tools/build-site.mjs` reports a section that differs). Notices empty /
+offline / loading texts: `site-src/strings.json` (`notices.*`), stamped into `kk-page.js` by the build.
 Page query (set by the app): `lang`, `app=1` (native look: no web header/footer, links shown as plain text),
 `theme=light|dark`, `bg` / `card` / `text` / `accent` (hex without `#`), `kids=1` (no outside links, not even mail).
 Shared look and logic: `site/kk-page.css`, `site/kk-page.js` (no tracking, no cookies, no storage).

@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "콩빌런 점프",
-    "en": "Kong Villain Jump"
+    "en": "Kong Villain Jump",
+    "ja": "Kong Villain Jump",
+    "zh_CN": "Kong Villain Jump",
+    "zh_TW": "Kong Villain Jump",
+    "es": "Kong Villain Jump",
+    "fr": "Kong Villain Jump",
+    "de": "Kong Villain Jump",
+    "pt_BR": "Kong Villain Jump",
+    "ru": "Kong Villain Jump",
+    "it": "Kong Villain Jump",
+    "tr": "Kong Villain Jump",
+    "id": "Kong Villain Jump",
+    "vi": "Kong Villain Jump",
+    "th": "Kong Villain Jump",
+    "ar": "Kong Villain Jump"
   },
   "tagline": {
     "ko": "콩을 던지며 달리는 횡스크롤 점프 모험.",
-    "en": "A side-scrolling jump adventure with Kong Villain."
+    "en": "A side-scrolling jump adventure with Kong Villain.",
+    "ja": "Kong Villainと冒険する、横スクロールのジャンプアクション。",
+    "zh_CN": "和 Kong Villain 一起踏上横版跳跃大冒险。",
+    "zh_TW": "和 Kong Villain 一起展開橫向捲軸跳躍冒險。",
+    "es": "Una aventura de saltos con desplazamiento lateral junto a Kong Villain.",
+    "fr": "Une aventure de saut à défilement latéral avec Kong Villain.",
+    "de": "Ein Jump-and-Run-Abenteuer mit Kong Villain.",
+    "pt_BR": "Uma aventura de pulos com rolagem lateral ao lado do Kong Villain.",
+    "ru": "Приключение-платформер с прыжками вместе с Kong Villain.",
+    "it": "Un'avventura di salti a scorrimento laterale con Kong Villain.",
+    "tr": "Kong Villain ile yatay kaydırmalı bir zıplama macerası.",
+    "id": "Petualangan lompat side-scrolling bersama Kong Villain.",
+    "vi": "Cuộc phiêu lưu nhảy qua màn hình cuộn ngang cùng Kong Villain.",
+    "th": "ผจญภัยกระโดดแบบเลื่อนด้านข้างไปกับ Kong Villain",
+    "ar": "مغامرة قفز جانبية التمرير مع Kong Villain."
   },
   "features": {
     "ko": [
@@ -29,6 +57,90 @@
       "Three stages with three bosses; choose 3, 5, 7 or 9 lives",
       "Collect coins and buy seasonal outfits",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "スティックで歩き、ジャンプと豆投げで冒険",
+      "3つのステージと3体のボス、ライフは3・5・7・9から選べます",
+      "コインを集めて、季節の衣装を買おう",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "用摇杆行走，跳跃并投掷豆子",
+      "三个关卡、三个 Boss，可选择 3、5、7 或 9 条命",
+      "收集金币，购买四季服装",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "用搖桿移動，按鈕跳躍並丟豆子",
+      "三個關卡、三位頭目；可選擇 3、5、7 或 9 條命",
+      "收集金幣，購買各季節的服裝",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "Camina con el joystick, salta y lanza judías",
+      "Tres fases con tres jefes; elige 3, 5, 7 o 9 vidas",
+      "Reúne monedas y compra disfraces de temporada",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "Déplacez-vous avec le joystick, sautez et lancez des haricots",
+      "Trois niveaux avec trois boss ; choisissez 3, 5, 7 ou 9 vies",
+      "Ramassez des pièces et achetez des tenues de saison",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "Mit dem Joystick laufen, springen und Bohnen werfen",
+      "Drei Level mit drei Endgegnern; wähle 3, 5, 7 oder 9 Leben",
+      "Münzen sammeln und Kleidung für die Jahreszeiten kaufen",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "Ande com o direcional, pule e jogue feijões",
+      "Três fases com três chefes; escolha 3, 5, 7 ou 9 vidas",
+      "Junte moedas e compre roupas de cada estação",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "Ходите джойстиком, прыгайте и бросайте бобы",
+      "Три уровня и три босса; на выбор 3, 5, 7 или 9 жизней",
+      "Собирайте монеты и покупайте сезонные наряды",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "Cammina con la levetta, salta e lancia i fagioli",
+      "Tre livelli con tre boss; scegli 3, 5, 7 o 9 vite",
+      "Raccogli monete e compra costumi stagionali",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "Analog çubukla yürüyün, zıplayın ve fasulye fırlatın",
+      "Üç bölüm ve üç patron; 3, 5, 7 veya 9 can seçin",
+      "Jeton toplayın ve mevsimlik kıyafetler satın alın",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Berjalan dengan thumbstick, melompat, dan melempar kacang",
+      "Tiga stage dengan tiga bos; pilih 3, 5, 7, atau 9 nyawa",
+      "Kumpulkan koin dan beli kostum musiman",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Đi bằng cần điều khiển, nhảy và ném đậu",
+      "Ba màn chơi với ba trùm; chọn 3, 5, 7 hoặc 9 mạng",
+      "Thu thập đồng xu và mua trang phục theo mùa",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "เดินด้วยจอยสติ๊ก กระโดดและขว้างถั่ว",
+      "3 ด่านกับบอส 3 ตัว เลือกได้ว่าจะมี 3, 5, 7 หรือ 9 ชีวิต",
+      "เก็บเหรียญและซื้อชุดตามฤดูกาล",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "تحرّك بعصا التحكم، واقفز، وارمِ حبات الفول",
+      "ثلاث مراحل بثلاثة زعماء؛ اختر 3 أو 5 أو 7 أو 9 أرواح",
+      "اجمع العملات واشترِ ملابس موسمية",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "screenshots": []

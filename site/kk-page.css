@@ -4,9 +4,7 @@
    ?theme=light|dark), system font, rounded cards with separators and chevrons, no selection callouts or zoom. */
 :root { --kk-sep: rgba(127, 127, 127, 0.22); --kk-radius: 14px; }
 
-/* language: kk-page.js shows one section (html[data-lang]); without scripts both are shown */
-html[data-lang="ko"] section.lang[data-lang="en"],
-html[data-lang="en"] section.lang[data-lang="ko"] { display: none; }
+/* language: kk-page.js shows one section (html[data-lang]; the rules are in site-chrome.css) */
 html[data-lang] section.lang + section.lang { border-top: 0; margin-top: 0; padding-top: 8px; }
 html[data-lang] .lang-switch { display: none; }
 
@@ -17,9 +15,9 @@ html[data-lang] .lang-switch { display: none; }
 .kk-q:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .kk-q .kk-t { flex: 1; }
 .kk-q .kk-date { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-bottom: 2px; }
-.kk-pin { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; }
+.kk-pin { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 0 6px; margin-inline-end: 6px; vertical-align: 1px; }
 .kk-chev { flex: 0 0 auto; width: 9px; height: 9px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
-  transform: rotate(45deg); margin: -4px 4px 0 0; transition: transform 0.25s ease; opacity: 0.7; }
+  transform: rotate(45deg); margin: -4px 0 0 0; margin-inline-end: 4px; transition: transform 0.25s ease; opacity: 0.7; }
 .kk-item.open .kk-chev { transform: rotate(225deg); margin-top: 4px; }
 .kk-a-in { padding: 0 16px 16px; color: var(--text); }
 .kk-a-in p { margin: 0 0 10px; }

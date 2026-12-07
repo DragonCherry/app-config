@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "리버시 by 콩빌런",
-    "en": "Reversi by KongVillain"
+    "en": "Reversi by KongVillain",
+    "ja": "Reversi by KongVillain",
+    "zh_CN": "Reversi by KongVillain",
+    "zh_TW": "Reversi by KongVillain",
+    "es": "Reversi by KongVillain",
+    "fr": "Reversi by KongVillain",
+    "de": "Reversi by KongVillain",
+    "pt_BR": "Reversi by KongVillain",
+    "ru": "Reversi by KongVillain",
+    "it": "Reversi by KongVillain",
+    "tr": "Reversi by KongVillain",
+    "id": "Reversi by KongVillain",
+    "vi": "Reversi by KongVillain",
+    "th": "Reversi by KongVillain",
+    "ar": "Reversi by KongVillain"
   },
   "tagline": {
     "ko": "누구나 쉽게 배우는 8×8 리버시.",
-    "en": "An 8×8 Reversi anyone can learn in a minute."
+    "en": "An 8×8 Reversi anyone can learn in a minute.",
+    "ja": "1分で覚えられる、8×8のリバーシ。",
+    "zh_CN": "8×8 黑白棋，一分钟就能学会。",
+    "zh_TW": "一分鐘就能學會的 8×8 黑白棋。",
+    "es": "Un Reversi de 8×8 que cualquiera aprende en un minuto.",
+    "fr": "Un Reversi 8×8 qu’on apprend en une minute.",
+    "de": "Ein 8×8-Reversi, das jeder in einer Minute lernt.",
+    "pt_BR": "Um Reversi 8×8 que qualquer um aprende em um minuto.",
+    "ru": "Реверси 8×8, правила которого можно освоить за минуту.",
+    "it": "Un Reversi 8×8 che chiunque impara in un minuto.",
+    "tr": "Bir dakikada öğrenilen 8×8 Reversi.",
+    "id": "Reversi 8×8 yang bisa dipelajari siapa saja dalam semenit.",
+    "vi": "Cờ Reversi 8×8, ai cũng học được trong một phút.",
+    "th": "Reversi 8×8 ที่ใครๆ ก็เรียนรู้ได้ในหนึ่งนาที",
+    "ar": "Reversi 8×8 يتعلمه أي شخص في دقيقة."
   },
   "features": {
     "ko": [
@@ -33,6 +61,118 @@
       "Undo, saved games, wins and losses for each level",
       "A picture demo of how to play",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "置ける場所をドットで表示",
+      "スコアカードと自動パス",
+      "5段階のコンピュータレベル",
+      "「待った」機能、対局の保存、レベルごとの勝敗記録",
+      "絵でわかる遊び方デモ",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "用圆点标出所有可落子的位置",
+      "比分牌和自动跳过",
+      "电脑共五个难度",
+      "悔棋、保存对局、按难度统计胜负",
+      "图解玩法演示",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "以圓點標示所有可落子的位置",
+      "計分板與自動跳過回合",
+      "五種電腦難度",
+      "悔棋、儲存對局，並記錄各難度的勝負",
+      "圖解教學，看圖就懂玩法",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "Unos puntos marcan todas las casillas donde puedes jugar",
+      "Marcadores y pase automático",
+      "Máquina con cinco niveles",
+      "Deshacer, partidas guardadas y victorias y derrotas de cada nivel",
+      "Una demostración con imágenes de cómo se juega",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "Des points indiquent tous les coups possibles",
+      "Cartes de score et passage automatique du tour",
+      "Cinq niveaux d’ordinateur",
+      "Annulation du coup, parties sauvegardées, victoires et défaites par niveau",
+      "Une démo en images pour apprendre à jouer",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "Punkte zeigen jeden möglichen Zug",
+      "Punktetafeln und automatisches Passen",
+      "Fünf Computerstufen",
+      "Zug zurücknehmen, gespeicherte Partien, Siege und Niederlagen für jede Stufe",
+      "Eine Bilder-Demo, wie man spielt",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "Pontos mostram todos os lugares onde você pode jogar",
+      "Placar e passe automático",
+      "Cinco níveis de computador",
+      "Desfazer, partidas salvas, vitórias e derrotas de cada nível",
+      "Uma demonstração em imagens de como jogar",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "Точки показывают все доступные ходы",
+      "Табло со счётом и автоматический пропуск хода",
+      "Пять уровней сложности компьютера",
+      "Отмена хода, сохранённые партии, победы и поражения по каждому уровню",
+      "Правила игры в картинках",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "Dei puntini mostrano tutte le mosse possibili",
+      "Tabellone dei punteggi e passaggio automatico del turno",
+      "Cinque livelli di difficoltà del computer",
+      "Annulla mossa, partite salvate, vittorie e sconfitte per ogni livello",
+      "Una dimostrazione illustrata di come si gioca",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "Noktalar, oynayabileceğiniz her yeri gösterir",
+      "Skor kartları ve otomatik pas",
+      "Beş bilgisayar seviyesi",
+      "Geri alma, kayıtlı oyunlar, her seviye için galibiyet ve mağlubiyet",
+      "Nasıl oynanacağını gösteren resimli demo",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "Titik menunjukkan semua tempat yang bisa Anda mainkan",
+      "Kartu skor dan lewat giliran otomatis",
+      "Lima level komputer",
+      "Batalkan langkah, permainan tersimpan, rekor menang dan kalah tiap level",
+      "Demo bergambar cara bermain",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "Các chấm hiển thị mọi ô bạn có thể đi",
+      "Bảng điểm và tự động bỏ lượt",
+      "Năm cấp độ máy",
+      "Hoàn tác, lưu ván đang chơi, thống kê thắng và thua theo từng cấp độ",
+      "Phần minh họa bằng hình ảnh về cách chơi",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "แสดงจุดบอกทุกช่องที่วางได้",
+      "กระดานคะแนนและข้ามตาอัตโนมัติ",
+      "คอมพิวเตอร์ 5 ระดับ",
+      "ย้อนตา บันทึกเกม และสถิติชนะแพ้แยกตามระดับ",
+      "สาธิตวิธีเล่นด้วยภาพ",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "نقاط تُظهر كل موضع يمكنك اللعب فيه",
+      "بطاقات النتيجة والتمرير التلقائي للدور",
+      "خمسة مستويات للكمبيوتر",
+      "التراجع، وحفظ الألعاب، وسجل الفوز والخسارة لكل مستوى",
+      "عرض توضيحي بالصور لطريقة اللعب",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "screenshots": []

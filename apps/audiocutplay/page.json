@@ -10,11 +10,39 @@
   ],
   "name": {
     "ko": "오디오 컷 by 콩빌런",
-    "en": "Audio Cut by KongVillain"
+    "en": "Audio Cut by KongVillain",
+    "ja": "Audio Cut by KongVillain",
+    "zh_CN": "Audio Cut by KongVillain",
+    "zh_TW": "Audio Cut by KongVillain",
+    "es": "Audio Cut by KongVillain",
+    "fr": "Audio Cut by KongVillain",
+    "de": "Audio Cut by KongVillain",
+    "pt_BR": "Audio Cut by KongVillain",
+    "ru": "Audio Cut by KongVillain",
+    "it": "Audio Cut by KongVillain",
+    "tr": "Audio Cut by KongVillain",
+    "id": "Audio Cut by KongVillain",
+    "vi": "Audio Cut by KongVillain",
+    "th": "Audio Cut by KongVillain",
+    "ar": "Audio Cut by KongVillain"
   },
   "tagline": {
     "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생.",
-    "en": "Cut long recordings into parts and play them anywhere."
+    "en": "Cut long recordings into parts and play them anywhere.",
+    "ja": "長い録音を分割して、どこでも再生。",
+    "zh_CN": "把长录音切成多段，随时随地播放。",
+    "zh_TW": "把長錄音切成多段，隨處都能播放。",
+    "es": "Corta grabaciones largas en partes y reprodúcelas donde quieras.",
+    "fr": "Découpez de longs enregistrements en parties et écoutez-les partout.",
+    "de": "Lange Aufnahmen in Teile schneiden und überall abspielen.",
+    "pt_BR": "Divida gravações longas em partes e ouça em qualquer lugar.",
+    "ru": "Разделяйте длинные записи на части и слушайте где угодно.",
+    "it": "Dividi le registrazioni lunghe in parti e ascoltale ovunque.",
+    "tr": "Uzun kayıtları parçalara ayırın, her yerde çalın.",
+    "id": "Potong rekaman panjang menjadi beberapa bagian dan putar di mana saja.",
+    "vi": "Cắt bản ghi âm dài thành nhiều đoạn và phát ở bất cứ đâu.",
+    "th": "ตัดไฟล์เสียงยาวเป็นส่วนๆ แล้วเล่นได้ทุกที่",
+    "ar": "قصّ التسجيلات الطويلة إلى أجزاء وشغّلها في أي مكان."
   },
   "features": {
     "ko": [
@@ -34,6 +62,132 @@
       "Playlists: add tracks and put them in any order",
       "Optional iCloud backup, export the whole library as one zip",
       "English and Korean, no account needed, your files stay on your device"
+    ],
+    "ja": [
+      "無音部分を見つけて、長い録音を自動で分割",
+      "波形上で分割位置の追加・移動・削除、前後のトリミング、すべての操作を取り消し可能",
+      "「ファイル」アプリから音声ファイル、フォルダ、zipを読み込み",
+      "バックグラウンド再生・ロック画面での再生、リピートとA-Bループ",
+      "プレイリストを作成し、トラックを追加して好きな順に並べ替え",
+      "iCloudバックアップ（任意）、ライブラリ全体を1つのzipとして書き出し",
+      "英語と韓国語に対応、アカウント不要、ファイルは端末の中だけに保存"
+    ],
+    "zh_CN": [
+      "按静音处自动拆分长录音",
+      "在波形上添加、移动或删除分割点，裁剪首尾，每一步都可撤销",
+      "从“文件”App 导入音频文件、文件夹或 zip 压缩包",
+      "支持后台和锁定屏幕播放、重复播放与 A-B 循环",
+      "播放列表：添加音轨并任意调整顺序",
+      "可选的 iCloud 备份，可将整个资料库导出为一个 zip",
+      "支持英语和韩语，无需账号，文件只保存在你的设备上"
+    ],
+    "zh_TW": [
+      "依靜音處自動分割長錄音",
+      "在波形上新增、移動或刪除分割點，修剪頭尾，每一步都能復原",
+      "從「檔案」App 匯入音訊檔案、資料夾或 zip 壓縮檔",
+      "背景與鎖定畫面播放、重複播放與 A-B 區間循環",
+      "播放清單：加入曲目並任意調整順序",
+      "可選用 iCloud 備份，整個音訊庫可匯出成一個 zip",
+      "支援英文與韓文，不需帳號，檔案只留在你的裝置上"
+    ],
+    "es": [
+      "Divide automáticamente las grabaciones largas en los silencios",
+      "Añade, mueve o elimina puntos de corte sobre la forma de onda, recorta los extremos y deshaz cualquier paso",
+      "Importa archivos de audio, carpetas o archivos zip desde la app Archivos",
+      "Reproducción en segundo plano y desde la pantalla bloqueada, repetición y bucle A-B",
+      "Listas de reproducción: añade pistas y ordénalas como quieras",
+      "Copia de seguridad opcional en iCloud y exportación de toda la biblioteca en un solo zip",
+      "En inglés y coreano, sin necesidad de cuenta, con tus archivos solo en tu dispositivo"
+    ],
+    "fr": [
+      "Découpage automatique des longs enregistrements aux silences",
+      "Ajoutez, déplacez ou supprimez des points de coupe sur la forme d’onde, rognez les extrémités, annulez chaque étape",
+      "Importez des fichiers audio, des dossiers ou des archives zip depuis l’app Fichiers",
+      "Lecture en arrière-plan et sur l’écran verrouillé, répétition et boucle A-B",
+      "Listes de lecture : ajoutez des pistes et classez-les dans l’ordre voulu",
+      "Sauvegarde iCloud facultative, export de toute la bibliothèque dans un seul zip",
+      "En anglais et en coréen, sans compte, vos fichiers restent sur votre appareil"
+    ],
+    "de": [
+      "Lange Aufnahmen automatisch an den Pausen teilen",
+      "Trennpunkte in der Wellenform hinzufügen, verschieben oder entfernen, Anfang und Ende kürzen, jeden Schritt rückgängig machen",
+      "Audiodateien, Ordner oder Zip-Archive aus der Dateien-App importieren",
+      "Wiedergabe im Hintergrund und auf dem Sperrbildschirm, Wiederholung und A-B-Schleife",
+      "Wiedergabelisten: Titel hinzufügen und beliebig anordnen",
+      "Optionales iCloud-Backup, die ganze Mediathek als eine Zip-Datei exportieren",
+      "Englisch und Koreanisch, kein Account nötig, deine Dateien bleiben auf deinem Gerät"
+    ],
+    "pt_BR": [
+      "Divisão automática de gravações longas nos silêncios",
+      "Adicione, mova ou remova pontos de divisão na forma de onda, corte as pontas e desfaça qualquer etapa",
+      "Importe arquivos de áudio, pastas ou arquivos zip pelo app Arquivos",
+      "Reprodução em segundo plano e na tela bloqueada, repetição e repetição A-B",
+      "Playlists: adicione faixas e coloque na ordem que quiser",
+      "Backup opcional no iCloud e exportação de toda a biblioteca em um único zip",
+      "Em inglês e coreano, sem precisar de conta, com seus arquivos só no seu aparelho"
+    ],
+    "ru": [
+      "Автоматическое разделение длинных записей по паузам",
+      "Добавляйте, перемещайте и удаляйте точки разделения на волне, обрезайте начало и конец, отменяйте любой шаг",
+      "Импорт аудиофайлов, папок и zip-архивов из приложения «Файлы»",
+      "Воспроизведение в фоне и на заблокированном экране, повтор и A-B повтор",
+      "Плейлисты: добавляйте треки и располагайте их в любом порядке",
+      "Резервное копирование в iCloud по желанию, экспорт всей медиатеки одним zip-файлом",
+      "Английский и корейский языки, аккаунт не нужен, ваши файлы остаются на вашем устройстве"
+    ],
+    "it": [
+      "Divisione automatica delle registrazioni lunghe nei punti di silenzio",
+      "Aggiungi, sposta o rimuovi i punti di divisione sulla forma d'onda, taglia inizio e fine, annulla qualsiasi passaggio",
+      "Importa file audio, cartelle o archivi zip dall'app File",
+      "Riproduzione in background e dalla schermata di blocco, ripetizione e ciclo A-B",
+      "Playlist: aggiungi i brani e mettili nell'ordine che preferisci",
+      "Backup iCloud facoltativo, esportazione di tutta la libreria in un unico zip",
+      "In inglese e coreano, nessun account necessario, i tuoi file restano sul tuo dispositivo"
+    ],
+    "tr": [
+      "Uzun kayıtları sessizlik noktalarından otomatik bölme",
+      "Dalga formu üzerinde bölme noktaları ekleme, taşıma veya silme, uçları kırpma, her adımı geri alma",
+      "Dosyalar uygulamasından ses dosyalarını, klasörleri veya zip arşivlerini içe aktarma",
+      "Arka planda ve kilit ekranında oynatma, tekrar ve A-B döngüsü",
+      "Çalma listeleri: parçaları ekleyin ve istediğiniz sıraya koyun",
+      "İsteğe bağlı iCloud yedekleme, tüm kitaplığı tek bir zip olarak dışa aktarma",
+      "İngilizce ve Korece, hesap gerekmez, dosyalarınız cihazınızda kalır"
+    ],
+    "id": [
+      "Pisahkan rekaman panjang otomatis di bagian yang hening",
+      "Tambah, geser, atau hapus titik pemisah pada gelombang suara, pangkas bagian awal dan akhir, batalkan langkah apa pun",
+      "Impor file audio, folder, atau arsip zip dari aplikasi File",
+      "Pemutaran di latar belakang dan layar kunci, ulangi, dan pengulangan A-B",
+      "Daftar putar: tambahkan lagu dan atur urutannya sesuka Anda",
+      "Pencadangan iCloud opsional, ekspor seluruh pustaka sebagai satu zip",
+      "Tersedia dalam bahasa Inggris dan Korea, tanpa akun, file Anda tetap di perangkat Anda"
+    ],
+    "vi": [
+      "Tự động tách bản ghi âm dài tại các quãng lặng",
+      "Thêm, di chuyển hoặc xóa điểm cắt trên dạng sóng, cắt đầu cuối, hoàn tác từng bước",
+      "Nhập tệp âm thanh, thư mục hoặc tệp nén zip từ ứng dụng Tệp",
+      "Phát khi chạy nền và trên màn hình khóa, lặp lại và lặp đoạn A-B",
+      "Danh sách phát: thêm bản nhạc và sắp xếp theo thứ tự tùy ý",
+      "Sao lưu iCloud tùy chọn, xuất toàn bộ thư viện thành một tệp zip",
+      "Tiếng Anh và tiếng Hàn, không cần tài khoản, tệp của bạn chỉ nằm trên thiết bị của bạn"
+    ],
+    "th": [
+      "แบ่งไฟล์เสียงยาวอัตโนมัติตามช่วงที่เงียบ",
+      "เพิ่ม ย้าย หรือลบจุดแบ่งบนรูปคลื่นเสียง ตัดหัวท้าย และเลิกทำได้ทุกขั้นตอน",
+      "นำเข้าไฟล์เสียง โฟลเดอร์ หรือไฟล์ zip จากแอปไฟล์",
+      "เล่นเบื้องหลังและบนหน้าจอล็อก เล่นซ้ำ และวนซ้ำช่วง A-B",
+      "เพลย์ลิสต์: เพิ่มแทร็กและเรียงลำดับได้ตามใจ",
+      "สำรองข้อมูลด้วย iCloud ได้ตามต้องการ และส่งออกคลังทั้งหมดเป็นไฟล์ zip ไฟล์เดียว",
+      "มีภาษาอังกฤษและเกาหลี ไม่ต้องมีบัญชี ไฟล์ของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น"
+    ],
+    "ar": [
+      "تقسيم التسجيلات الطويلة تلقائيًا عند فترات الصمت",
+      "أضف نقاط التقسيم على الموجة الصوتية أو انقلها أو احذفها، وقصّ البداية والنهاية، وتراجع عن أي خطوة",
+      "استيراد ملفات صوتية أو مجلدات أو أرشيفات zip من تطبيق الملفات",
+      "التشغيل في الخلفية ومن شاشة القفل، مع التكرار وتكرار المقطع A-B",
+      "قوائم التشغيل: أضف المقاطع ورتّبها كما تشاء",
+      "نسخ احتياطي اختياري في iCloud، وتصدير المكتبة كاملة في ملف zip واحد",
+      "بالإنجليزية والكورية، دون حاجة إلى حساب، وتبقى ملفاتك على جهازك"
     ]
   },
   "privacyUrl": "https://dragoncherry.github.io/audiofileplayer-support/privacy.html",

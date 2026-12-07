@@ -4,21 +4,58 @@
 @media (prefers-color-scheme: dark) {
   :root { --kv-text: #eceef0; --kv-muted: #9aa0a8; --kv-line: #2a2d31; --kv-accent: #8ab4ee; }
 }
-/* one language at a time once a script has set html[data-lang]; without scripts both are shown */
-html[data-lang="ko"] [data-lang="en"],
-html[data-lang="en"] [data-lang="ko"] { display: none !important; }
+/* one language at a time once a script has set html[data-lang] (16 languages, the apps' list);
+   without scripts Korean and English are shown */
+html[data-lang="ko"] [data-lang]:not([data-lang="ko"]),
+html[data-lang="en"] [data-lang]:not([data-lang="en"]),
+html[data-lang="ja"] [data-lang]:not([data-lang="ja"]),
+html[data-lang="zh_CN"] [data-lang]:not([data-lang="zh_CN"]),
+html[data-lang="zh_TW"] [data-lang]:not([data-lang="zh_TW"]),
+html[data-lang="es"] [data-lang]:not([data-lang="es"]),
+html[data-lang="fr"] [data-lang]:not([data-lang="fr"]),
+html[data-lang="de"] [data-lang]:not([data-lang="de"]),
+html[data-lang="pt_BR"] [data-lang]:not([data-lang="pt_BR"]),
+html[data-lang="ru"] [data-lang]:not([data-lang="ru"]),
+html[data-lang="it"] [data-lang]:not([data-lang="it"]),
+html[data-lang="tr"] [data-lang]:not([data-lang="tr"]),
+html[data-lang="id"] [data-lang]:not([data-lang="id"]),
+html[data-lang="vi"] [data-lang]:not([data-lang="vi"]),
+html[data-lang="th"] [data-lang]:not([data-lang="th"]),
+html[data-lang="ar"] [data-lang]:not([data-lang="ar"]) { display: none !important; }
+html:not([data-lang]) [data-lang]:not([data-lang="ko"]):not([data-lang="en"]) { display: none !important; }
+
+/* scripts: the system font of each script (no web fonts), and CJK lines may break between characters */
+html[lang][lang="ja"] body, body [lang="ja"] { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+html[lang][lang="zh-CN"] body, body [lang="zh-CN"] { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html[lang][lang="zh-TW"] body, body [lang="zh-TW"] { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+html[lang][lang="th"] body, body [lang="th"] { font-family: -apple-system, BlinkMacSystemFont, Thonburi, "Leelawadee UI", "Noto Sans Thai", "Noto Sans Thai UI", Tahoma, sans-serif; }
+html[lang][lang="ar"] body, body [lang="ar"] { font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; }
+html[lang][lang="ja"] body, html[lang][lang="zh-CN"] body, html[lang][lang="zh-TW"] body { word-break: normal; line-break: strict; }
+html[lang][lang="th"] body { line-height: 1.8; }
+html[lang][lang="ar"] body { line-height: 1.8; }
+html[lang="ar"] body *, html[lang="th"] body *, html[lang="ja"] body *, html[lang="zh-CN"] body *, html[lang="zh-TW"] body * { letter-spacing: normal !important; }
 html:not([data-lang]) header.site span[data-lang] + span[data-lang]::before,
 html:not([data-lang]) footer.site span[data-lang] + span[data-lang]::before { content: " · "; }
 
 header.site { display: block; margin: 0 0 40px; padding: 0; border: 0; color: var(--kv-text); font-size: 15px; }
 header.site a { color: inherit; text-decoration: none; margin: 0; }
 header.site a:hover { color: var(--kv-accent); }
-header.site .kv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 4px 0 14px; border-bottom: 1px solid var(--kv-line); }
-header.site .kv-brand { font-weight: 650; font-size: 16px; letter-spacing: -0.01em; margin-right: auto; }
+header.site .kv-bar { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 4px 0 14px; border-bottom: 1px solid var(--kv-line); }
+header.site .kv-brand { font-weight: 650; font-size: 16px; letter-spacing: -0.01em; margin-inline-end: auto; }
 header.site .kv-nav { display: flex; gap: 20px; color: var(--kv-muted); }
-header.site .kv-lang { display: flex; gap: 10px; font-size: 12px; letter-spacing: 0.04em; color: var(--kv-muted); }
-html[data-lang="ko"] header.site .kv-lang a[hreflang="ko"],
-html[data-lang="en"] header.site .kv-lang a[hreflang="en"] { color: var(--kv-text); font-weight: 700; }
+/* language menu: a <details>; the list drops down under the bar (2 columns, fits a phone) */
+header.site .kv-lang { font-size: 13px; color: var(--kv-muted); }
+header.site .kv-lang summary { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 3px 12px; border: 1px solid var(--kv-line);
+  border-radius: 99px; cursor: pointer; list-style: none; -webkit-user-select: none; user-select: none; white-space: nowrap; }
+header.site .kv-lang summary::-webkit-details-marker { display: none; }
+header.site .kv-lang summary:hover, header.site .kv-lang[open] summary { color: var(--kv-text); border-color: var(--kv-muted); }
+header.site .kv-lang .ico { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+header.site .kv-lang ul { position: absolute; z-index: 20; top: calc(100% - 6px); inset-inline-end: 0; width: min(360px, 100%);
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 6px; margin: 0; padding: 8px; list-style: none;
+  background: var(--bg, #fff); border: 1px solid var(--kv-line); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14); }
+header.site .kv-lang li a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--kv-text); font-size: 15px; line-height: 1.3; }
+header.site .kv-lang li a:hover { background: var(--kv-line); color: var(--kv-text); }
+header.site .kv-lang li a[aria-current] { color: var(--kv-accent); font-weight: 700; }
 header.site .kv-sub { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 10px; font-size: 14px; color: var(--kv-muted); }
 @media (max-width: 480px) {
   header.site .kv-nav { order: 3; width: 100%; }

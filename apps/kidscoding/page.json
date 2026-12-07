@@ -11,11 +11,39 @@
   ],
   "name": {
     "ko": "키즈코딩 by 콩빌런",
-    "en": "Kids Coding by KongVillain"
+    "en": "Kids Coding by KongVillain",
+    "ja": "Kids Coding by KongVillain",
+    "zh_CN": "Kids Coding by KongVillain",
+    "zh_TW": "Kids Coding by KongVillain",
+    "es": "Kids Coding by KongVillain",
+    "fr": "Kids Coding by KongVillain",
+    "de": "Kids Coding by KongVillain",
+    "pt_BR": "Kids Coding by KongVillain",
+    "ru": "Kids Coding by KongVillain",
+    "it": "Kids Coding by KongVillain",
+    "tr": "Kids Coding by KongVillain",
+    "id": "Kids Coding by KongVillain",
+    "vi": "Kids Coding by KongVillain",
+    "th": "Kids Coding by KongVillain",
+    "ar": "Kids Coding by KongVillain"
   },
   "tagline": {
     "ko": "명령 블록으로 푸는 어린이 코딩 퍼즐.",
-    "en": "Coding puzzles for children, built with command blocks."
+    "en": "Coding puzzles for children, built with command blocks.",
+    "ja": "命令ブロックで解く、子ども向けプログラミングパズル。",
+    "zh_CN": "用指令积木闯关的儿童编程益智游戏。",
+    "zh_TW": "用指令積木解題的兒童程式設計謎題。",
+    "es": "Rompecabezas de programación para niños, con bloques de comandos.",
+    "fr": "Des énigmes de programmation pour enfants, avec des blocs de commandes.",
+    "de": "Programmierrätsel für Kinder, gelöst mit Befehlsblöcken.",
+    "pt_BR": "Quebra-cabeças de programação para crianças, com blocos de comando.",
+    "ru": "Головоломки по программированию для детей из блоков-команд.",
+    "it": "Rompicapo di coding per bambini, risolti con i blocchi di comando.",
+    "tr": "Komut bloklarıyla çözülen çocuk kodlama bulmacaları.",
+    "id": "Teka-teki coding untuk anak, dengan blok perintah.",
+    "vi": "Câu đố lập trình cho trẻ em, giải bằng các khối lệnh.",
+    "th": "ปริศนาเขียนโค้ดสำหรับเด็ก แก้ได้ด้วยบล็อกคำสั่ง",
+    "ar": "ألغاز برمجة للأطفال، تُحَل بكتل الأوامر."
   },
   "features": {
     "ko": [
@@ -33,11 +61,137 @@
       "Settings and bug reports sit behind a parent check",
       "Progress stays on the device and your family’s own iCloud",
       "16 languages, plays offline, no account needed"
+    ],
+    "ja": [
+      "順序、くり返し、関数、条件、デバッグを学べる63問のパズル",
+      "ボタンもブロックもすべて絵だから、文字が読めなくても遊べる",
+      "1ステップずつの実行と、段階的なヒント",
+      "設定と不具合・改善の報告は、保護者確認の先にあります",
+      "進み具合は端末とご家族のiCloudにだけ保存",
+      "16言語対応、オフラインでプレイ可能、アカウント不要"
+    ],
+    "zh_CN": [
+      "63 道谜题，涵盖顺序、循环、函数、条件和调试",
+      "所有按钮和积木都是图画，不识字也能玩",
+      "支持单步运行和循序渐进的提示",
+      "设置和问题反馈都需要先通过家长验证",
+      "学习进度只保存在设备和你家人自己的 iCloud 中",
+      "支持 16 种语言，离线可玩，无需账号"
+    ],
+    "zh_TW": [
+      "63 道謎題：循序執行、迴圈、函式、條件判斷與除錯",
+      "所有按鈕和積木都是圖案，不識字也能玩",
+      "逐步執行與循序漸進的提示",
+      "設定與錯誤回報需先通過家長驗證",
+      "進度只儲存在裝置與你家人自己的 iCloud",
+      "支援 16 種語言，可離線遊玩，不需帳號"
+    ],
+    "es": [
+      "63 rompecabezas: secuencias, bucles, funciones, condiciones y depuración",
+      "Todos los botones y bloques son imágenes, sin necesidad de leer",
+      "Ejecución paso a paso y pistas graduales",
+      "Los ajustes y los informes de errores están tras una verificación para padres",
+      "El progreso se queda en el dispositivo y en el iCloud de tu propia familia",
+      "16 idiomas, funciona sin conexión, sin necesidad de cuenta"
+    ],
+    "fr": [
+      "63 énigmes : séquences, boucles, fonctions, conditions et débogage",
+      "Chaque bouton et chaque bloc est une image, nul besoin de savoir lire",
+      "Exécution pas à pas et indices progressifs",
+      "Les réglages et les signalements de bugs sont protégés par un contrôle parental",
+      "La progression reste sur l’appareil et dans l’iCloud de votre famille",
+      "16 langues, jeu hors ligne, sans compte"
+    ],
+    "de": [
+      "63 Rätsel: Abfolgen, Schleifen, Funktionen, Bedingungen und Fehlersuche",
+      "Jede Schaltfläche und jeder Block ist ein Bild, Lesen ist nicht nötig",
+      "Schrittweises Ausführen und Tipps in Stufen",
+      "Einstellungen und Fehlermeldungen liegen hinter einer Elternabfrage",
+      "Der Fortschritt bleibt auf dem Gerät und in der eigenen iCloud deiner Familie",
+      "16 Sprachen, spielbar ohne Internet, kein Account nötig"
+    ],
+    "pt_BR": [
+      "63 quebra-cabeças: sequências, repetições, funções, condições e depuração",
+      "Todos os botões e blocos são imagens, sem precisar saber ler",
+      "Execução passo a passo e dicas graduais",
+      "Configurações e relatos de erros ficam atrás de uma verificação para pais",
+      "O progresso fica no aparelho e no iCloud da sua própria família",
+      "16 idiomas, funciona offline, sem precisar de conta"
+    ],
+    "ru": [
+      "63 головоломки: последовательности, циклы, функции, условия и отладка",
+      "Все кнопки и блоки нарисованы, читать не нужно",
+      "Пошаговое выполнение и подсказки по нарастающей",
+      "Настройки и сообщения об ошибках защищены родительским контролем",
+      "Прогресс хранится на устройстве и в личном iCloud вашей семьи",
+      "16 языков, работает офлайн, аккаунт не нужен"
+    ],
+    "it": [
+      "63 rompicapo: sequenze, cicli, funzioni, condizioni e debugging",
+      "Ogni pulsante e ogni blocco è un'immagine, non serve saper leggere",
+      "Esecuzione passo passo e suggerimenti graduali",
+      "Impostazioni e segnalazioni di bug sono protette da un controllo per genitori",
+      "I progressi restano sul dispositivo e nell'iCloud della tua famiglia",
+      "16 lingue, funziona offline, nessun account necessario"
+    ],
+    "tr": [
+      "63 bulmaca: sıralar, döngüler, fonksiyonlar, koşullar ve hata ayıklama",
+      "Her düğme ve blok bir resim, okumaya gerek yok",
+      "Adım adım çalıştırma ve kademeli ipuçları",
+      "Ayarlar ve hata bildirimleri ebeveyn doğrulamasının arkasında",
+      "İlerleme cihazda ve ailenizin kendi iCloud'unda kalır",
+      "16 dil, çevrimdışı oynanır, hesap gerekmez"
+    ],
+    "id": [
+      "63 teka-teki: urutan, perulangan, fungsi, kondisi, dan debugging",
+      "Setiap tombol dan blok berupa gambar, tidak perlu membaca",
+      "Menjalankan langkah demi langkah dan petunjuk bertahap",
+      "Pengaturan dan laporan bug ada di balik verifikasi orang tua",
+      "Kemajuan hanya tersimpan di perangkat dan iCloud keluarga Anda sendiri",
+      "16 bahasa, bisa dimainkan offline, tanpa akun"
+    ],
+    "vi": [
+      "63 câu đố: trình tự, vòng lặp, hàm, điều kiện và gỡ lỗi",
+      "Mọi nút và khối lệnh đều là hình ảnh, không cần biết chữ",
+      "Chạy từng bước và gợi ý dần dần",
+      "Cài đặt và báo lỗi nằm sau bước xác nhận của phụ huynh",
+      "Tiến trình chỉ lưu trên thiết bị và iCloud riêng của gia đình bạn",
+      "16 ngôn ngữ, chơi không cần mạng, không cần tài khoản"
+    ],
+    "th": [
+      "ปริศนา 63 ข้อ ครอบคลุมลำดับ การวนซ้ำ ฟังก์ชัน เงื่อนไข และการดีบั๊ก",
+      "ทุกปุ่มและทุกบล็อกเป็นรูปภาพ ไม่ต้องอ่านหนังสือก็เล่นได้",
+      "รันทีละขั้นและมีคำใบ้ทีละระดับ",
+      "การตั้งค่าและการแจ้งปัญหาอยู่หลังการยืนยันผู้ปกครอง",
+      "ความคืบหน้าเก็บไว้ในอุปกรณ์และ iCloud ของครอบครัวคุณเท่านั้น",
+      "รองรับ 16 ภาษา เล่นออฟไลน์ได้ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "63 لغزًا: التسلسل والحلقات التكرارية والدوال والشروط وتصحيح الأخطاء",
+      "كل زر وكل كتلة صورة، فلا حاجة إلى القراءة",
+      "تشغيل خطوة بخطوة وتلميحات متدرجة",
+      "الإعدادات وبلاغات الأخطاء خلف بوابة تحقق للوالدين",
+      "يبقى التقدم على الجهاز وفي iCloud الخاص بعائلتك",
+      "16 لغة، يعمل دون اتصال بالإنترنت، دون حاجة إلى حساب"
     ]
   },
   "note": {
     "ko": "보호자께: 어떤 데이터도 수집하지 않는 어린이용 앱입니다.",
-    "en": "For parents: a children’s app that collects no data."
+    "en": "For parents: a children’s app that collects no data.",
+    "ja": "保護者の方へ：データをいっさい収集しない、お子さま向けアプリです。",
+    "zh_CN": "致家长：这是一款不收集任何数据的儿童应用。",
+    "zh_TW": "給家長：這是不蒐集任何資料的兒童 App。",
+    "es": "Para padres: una app infantil que no recopila ningún dato.",
+    "fr": "Pour les parents : une app pour enfants qui ne collecte aucune donnée.",
+    "de": "Für Eltern: eine Kinder-App, die keine Daten erhebt.",
+    "pt_BR": "Para os pais: um app infantil que não coleta nenhum dado.",
+    "ru": "Для родителей: детское приложение, которое не собирает никаких данных.",
+    "it": "Per i genitori: un'app per bambini che non raccoglie alcun dato.",
+    "tr": "Ebeveynler için: hiçbir veri toplamayan bir çocuk uygulaması.",
+    "id": "Untuk orang tua: aplikasi anak yang tidak mengumpulkan data.",
+    "vi": "Dành cho phụ huynh: ứng dụng dành cho trẻ em, không thu thập dữ liệu.",
+    "th": "ถึงผู้ปกครอง: แอปสำหรับเด็กที่ไม่เก็บข้อมูลใดๆ",
+    "ar": "للوالدين: تطبيق للأطفال لا يجمع أي بيانات."
   },
   "screenshots": []
 }
