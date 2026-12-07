@@ -14,16 +14,20 @@
     "en": "Kong Villain Jump"
   },
   "tagline": {
-    "ko": "콩빌런과 함께하는 점프 게임.",
-    "en": "A jumping game with Kong Villain."
+    "ko": "콩을 던지며 달리는 횡스크롤 점프 모험.",
+    "en": "A side-scrolling jump adventure with Kong Villain."
   },
   "features": {
     "ko": [
-      "콩빌런을 움직여 장애물을 넘는 점프 게임",
+      "조이스틱으로 걷고, 점프와 콩 던지기 버튼으로 모험",
+      "스테이지 3개와 보스 셋, 목숨 3·5·7·9 선택",
+      "동전을 모아 계절 옷 입히기",
       "16개 언어, 오프라인 플레이, 계정 필요 없음"
     ],
     "en": [
-      "Guide Kong Villain and jump over obstacles",
+      "Walk with the thumbstick, jump and throw beans",
+      "Three stages with three bosses; choose 3, 5, 7 or 9 lives",
+      "Collect coins and buy seasonal outfits",
       "16 languages, plays offline, no account needed"
     ]
   },

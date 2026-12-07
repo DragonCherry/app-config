@@ -22,7 +22,7 @@
       "실시간으로 그리는 3D 체스판",
       "컴퓨터 난이도 5단계",
       "캐슬링, 앙파상, 프로모션과 모든 무승부 규칙",
-      "갈 수 있는 칸 표시, 힌트, 무르기",
+      "갈 수 있는 칸 표시, 게임마다 힌트 3번, 무르기",
       "난이도별 승·패 기록",
       "16개 언어, 오프라인 플레이, 계정 필요 없음"
     ],
@@ -30,7 +30,7 @@
       "A 3D board drawn in real time",
       "Play the computer at five levels",
       "Castling, en passant, promotion and every kind of draw",
-      "Move highlights, hints and undo",
+      "Move highlights, 3 hints per game and undo",
       "Wins and losses for each level",
       "16 languages, plays offline, no account needed"
     ]
