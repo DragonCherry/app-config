@@ -44,8 +44,8 @@ p { margin: 0 0 12px; }
 .store-soon { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 16px; border: 1px dashed var(--kv-line); border-radius: 8px; color: var(--kv-muted); font-size: 15px; }
 /* per-platform lines: the visitor's device decides (site.js); a computer sees both */
 /* one line per platform (owner 2026-12-08), each with its mark */
-.status .os { display: block; line-height: 1.6; }
-.os-mark { width: 1.1em; height: 1.1em; vertical-align: -0.18em; margin-inline-end: 5px; fill: currentColor; }
+.status .os { display: flex; align-items: center; line-height: 1.6; }
+.os-mark { width: 1.1em; height: 1.1em; flex: none; margin-inline-end: 5px; fill: currentColor; position: relative; top: 1px; }
 .store-soon .os-mark { width: 18px; height: 18px; margin-inline-end: 8px; }
 .os-ios .os-mark, .status .os:first-child .os-mark { color: var(--kv-text); }
 .os-and .os-mark { color: #3ddc84; }
