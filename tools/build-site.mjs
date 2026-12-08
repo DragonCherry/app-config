@@ -184,17 +184,18 @@ jsBlock('site/kk-page.js', 'strings', `var LANGS = ${JSON.stringify(LANGS)};\n  
 // site.css then shows only that platform's line (both on a computer)
 // an iOS-only app (android.status "none") keeps its iOS line on every device, so Android visitors see it is an iPhone app
 const iosCls = (a) => (a.android.status === 'none' ? 'os' : 'os os-ios');
-const osStatus = (a) => `<span class="${iosCls(a)}">iOS · ${t(STATUS[a.status])}</span>`
-  + (a.android.status === 'none' ? '' : `<span class="os os-and">Android · ${t(STATUS[a.android.status])}</span>`);
+// one line per platform with an emoji (owner 2026-12-08: "iOS Android 각각 다른 줄로 이모지 써서", not one text line)
+const osStatus = (a) => `<span class="${iosCls(a)}">🍎 iOS · ${t(STATUS[a.status])}</span>`
+  + (a.android.status === 'none' ? '' : `<span class="os os-and">🤖 Android · ${t(STATUS[a.android.status])}</span>`);
 const appStoreUrl = (a) => `https://apps.apple.com/app/id${a.appStoreId}`;
 const playUrl = (a) => `https://play.google.com/store/apps/details?id=${a.android.playId}`;
 function storeBlock(a) {
   const ios = a.status === 'released'
     ? `<a class="button" href="${appStoreUrl(a)}">App Store</a>`
-    : `<span class="store-soon">iOS&nbsp;·&nbsp;${t(STATUS[a.status])}</span>`;
+    : `<span class="store-soon">🍎&nbsp;iOS&nbsp;·&nbsp;${t(STATUS[a.status])}</span>`;
   const and = a.android.status === 'none' ? ''
     : a.android.status === 'released' ? `<a class="button" href="${playUrl(a)}">Google Play</a>`
-    : `<span class="store-soon">Android&nbsp;·&nbsp;${t(STATUS[a.android.status])}</span>`;
+    : `<span class="store-soon">🤖&nbsp;Android&nbsp;·&nbsp;${t(STATUS[a.android.status])}</span>`;
   return `<p class="store"><span class="${iosCls(a)}">${ios}</span>${and ? `<span class="os os-and">${and}</span>` : ''}</p>\n`;
 }
 
