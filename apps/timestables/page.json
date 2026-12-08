@@ -262,22 +262,22 @@
     ]
   },
   "note": {
-    "ko": "보호자께: 어떤 데이터도 수집하지 않는 어린이용 앱입니다.",
-    "en": "For parents: a children’s app that collects no data.",
-    "ja": "保護者の方へ：データをいっさい収集しない、お子さま向けアプリです。",
-    "zh_CN": "致家长：这是一款不收集任何数据的儿童应用。",
-    "zh_TW": "給家長：這是不蒐集任何資料的兒童 App。",
-    "es": "Para padres: una app infantil que no recopila ningún dato.",
-    "fr": "Pour les parents : une app pour enfants qui ne collecte aucune donnée.",
-    "de": "Für Eltern: eine Kinder-App, die keine Daten erhebt.",
-    "pt_BR": "Para os pais: um app infantil que não coleta nenhum dado.",
-    "ru": "Для родителей: детское приложение, которое не собирает никаких данных.",
-    "it": "Per i genitori: un'app per bambini che non raccoglie alcun dato.",
-    "tr": "Ebeveynler için: hiçbir veri toplamayan bir çocuk uygulaması.",
-    "id": "Untuk orang tua: aplikasi anak yang tidak mengumpulkan data.",
-    "vi": "Dành cho phụ huynh: ứng dụng dành cho trẻ em, không thu thập dữ liệu.",
-    "th": "ถึงผู้ปกครอง: แอปสำหรับเด็กที่ไม่เก็บข้อมูลใดๆ",
-    "ar": "للوالدين: تطبيق للأطفال لا يجمع أي بيانات."
+    "ko": "보호자께: 개인정보를 수집하지 않는 어린이용 앱입니다. 버그 수정을 위한 익명 오류 보고와 사용 횟수만 보냅니다.",
+    "en": "For parents: a children’s app that collects no personal data; it sends only anonymous error reports and usage counts to fix bugs.",
+    "ja": "保護者の方へ：個人情報を収集しない、お子さま向けアプリです。不具合修正のため、匿名のエラーレポートと利用回数だけを送信します。",
+    "zh_CN": "致家长：这是一款不收集个人信息的儿童应用，只会为修复错误发送匿名错误报告和使用次数。",
+    "zh_TW": "給家長：這是不蒐集個人資料的兒童 App，只會為修正錯誤傳送匿名錯誤報告和使用次數。",
+    "es": "Para padres: una app infantil que no recopila datos personales; solo envía informes de errores anónimos y recuentos de uso para corregir fallos.",
+    "fr": "Pour les parents : une app pour enfants qui ne collecte aucune donnée personnelle ; elle envoie seulement des rapports d’erreur anonymes et des nombres d’utilisations pour corriger les bugs.",
+    "de": "Für Eltern: eine Kinder-App, die keine personenbezogenen Daten erhebt; sie sendet nur anonyme Fehlerberichte und Nutzungszahlen, um Fehler zu beheben.",
+    "pt_BR": "Para os pais: um app infantil que não coleta dados pessoais; ele só envia relatórios de erro anônimos e contagens de uso para corrigir falhas.",
+    "ru": "Для родителей: детское приложение, которое не собирает персональные данные; оно отправляет только анонимные отчёты об ошибках и счётчики использования, чтобы исправлять ошибки.",
+    "it": "Per i genitori: un'app per bambini che non raccoglie dati personali; invia solo segnalazioni di errore anonime e conteggi di utilizzo per correggere i bug.",
+    "tr": "Ebeveynler için: kişisel veri toplamayan bir çocuk uygulaması; hataları düzeltmek için yalnızca anonim hata raporları ve kullanım sayıları gönderir.",
+    "id": "Untuk orang tua: aplikasi anak yang tidak mengumpulkan data pribadi; hanya mengirim laporan error anonim dan jumlah penggunaan untuk memperbaiki bug.",
+    "vi": "Dành cho phụ huynh: ứng dụng trẻ em không thu thập dữ liệu cá nhân; chỉ gửi báo cáo lỗi ẩn danh và số lần sử dụng để sửa lỗi.",
+    "th": "ถึงผู้ปกครอง: แอปสำหรับเด็กที่ไม่เก็บข้อมูลส่วนบุคคล ส่งเฉพาะรายงานข้อผิดพลาดแบบไม่ระบุตัวตนและจำนวนครั้งที่ใช้งานเพื่อแก้ไขข้อบกพร่อง",
+    "ar": "للوالدين: تطبيق للأطفال لا يجمع أي بيانات شخصية، ويرسل فقط تقارير أخطاء مجهولة الهوية وأعداد الاستخدام لإصلاح الأخطاء."
   },
   "screenshots": []
 }
