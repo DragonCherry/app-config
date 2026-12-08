@@ -432,8 +432,8 @@
     "ar": "له سياسته الخاصة"
   },
   "privacy.groupKids": {
-    "ko": "어린이 앱 · 수집 없음",
-    "en": "Children’s app · collects nothing",
+    "ko": "어린이 앱 · 익명 진단만",
+    "en": "Children’s app · anonymous diagnostics only",
     "ja": "お子さま向けアプリ・情報は収集しません",
     "zh_CN": "儿童应用 · 不收集任何数据",
     "zh_TW": "兒童 App · 不蒐集任何資料",

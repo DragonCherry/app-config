@@ -37,7 +37,7 @@
 <ul>
   <li>There are no accounts, no sign-in and no registration. We never ask for your name, email address, phone number, photos, contacts or location.</li>
   <li>Your games, progress, records and settings stay on your device (and, if you use it, your own iCloud).</li>
-  <li><strong>The children’s apps (Kids Coding, Kids Voca, Times Tables) collect no data at all</strong>: no crash reports, no analytics, no identifiers sent to us or anyone else.</li>
+  <li><strong>The children’s apps (Kids Coding, Kids Voca, Times Tables) collect no personal data and no identifiers</strong>. They send only anonymous diagnostics (error and crash reports, install and daily-use counts) that cannot be linked to a child, a device or a family (section 7).</li>
   <li>In Chess 3D, Janggi, Gomoku, Reversi, Open Voca and Kong Villain Jump, the only data that leaves your device automatically to us is crash, error and app-session diagnostics together with a random per-device identifier (section 5), used only to fix bugs and to count how many devices use each app version. It is not linked to your identity and not used for tracking.</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi and Open Voca include Google’s advertising software for banner ads. While ads are switched off it collects and sends nothing; when they are on, Google receives the data described in section 6. The ads are not personalized.</li>
   <li>We do not track you across other companies’ apps or websites, do not sell data, and do not build profiles.</li>
@@ -60,7 +60,7 @@
 <h2 class="part" id="diagnostics">Apps that send diagnostics</h2>
 
 <h2>5. Crash and error reports and the device identifier (Sentry)</h2>
-<p>This section applies to <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Open Voca</strong> and <strong>Kong Villain Jump</strong>. It does not apply to the children’s apps, which contain no crash reporting. When one of these apps crashes or hits an error, it sends a diagnostic report to Sentry, a crash-reporting service run by Functional Software, Inc. We use these reports only to find and fix problems in the apps. A report can contain:</p>
+<p>This section applies to <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Open Voca</strong> and <strong>Kong Villain Jump</strong>. It does not apply to the children’s apps, which contain no Sentry software and send only the anonymous reports described in section 7. When one of these apps crashes or hits an error, it sends a diagnostic report to Sentry, a crash-reporting service run by Functional Software, Inc. We use these reports only to find and fix problems in the apps. A report can contain:</p>
 <ul>
   <li>technical details of the error (error message, stack trace);</li>
   <li>app version, iOS version, device model, app language;</li>
@@ -83,10 +83,15 @@
 </ul>
 <p>We request <strong>non-personalized ads</strong> only: ads are chosen from context such as the app and the approximate area, not from a profile of you, and we do not track you across other companies’ apps or websites. If you are in the European Economic Area, the United Kingdom or Switzerland, Google’s consent screen asks for your choice before ads are requested, and you can change it later in the app’s Settings. Google may process data in the United States and other countries. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. The children’s apps contain no advertising software.</p>
 
-<h2 class="part" id="kids">Children’s apps: nothing is collected</h2>
+<h2 class="part" id="kids">Children’s apps: no personal data, anonymous diagnostics only</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables and children</h2>
-<p><strong>Kids Coding</strong>, <strong>Kids Voca</strong> and <strong>Times Tables</strong> are made for children (Kids Coding and Kids Voca in the App Store Kids Category). They collect no data at all: they contain no crash reporting, no analytics and no third-party software that collects data, and they send no identifiers or device information to us or anyone else. The only network requests are downloads of public files (settings, notices, FAQ, the “More apps” list) from GitHub Pages (section 2), which carry no personal information. Progress is stored on the device and, if the family uses iCloud, in the family’s own iCloud, which we cannot read. Anything that leaves the app (email, the App Store) is behind a parental gate.</p>
+<p><strong>Kids Coding</strong>, <strong>Kids Voca</strong> and <strong>Times Tables</strong> are made for children (Kids Coding and Kids Voca in the App Store Kids Category). They collect no personal data and no identifiers, and they contain no third-party software that collects data (no analytics or advertising software). To find and fix bugs and to know roughly how many families use each app, they send a few anonymous diagnostic messages to our own server (a Cloudflare Worker run by us), which drops everything else and passes them on to our error-reporting service Sentry (Functional Software, Inc.):</p>
+<ul>
+  <li><strong>Usage counts</strong>: one message the first time the app is opened, and at most one per day when it is used. Each contains only the app and its version, the platform (iOS or Android) and its major version (for example “18”), the date (the day only, no time), and how long ago the app was installed in rough ranges (the same day, 1 day, 2–6, 7–29, 30 days or more).</li>
+  <li><strong>Error and crash reports</strong>: the error message and where in the app’s code it happened (file, function and line), which screen was open, the last steps inside the app as short code names (for example “level_start”, never anything a child typed or said), the app engine version, phone or tablet, the graphics mode, whether the device reported low memory, and how long the app had been open.</li>
+</ul>
+<p>These messages contain no name, account, device ID, advertising ID, device model, language or time zone, and no IP address: our server does not record or pass on the IP address, and Sentry is set not to store it. They are not used for tracking or advertising, are not combined with other data and cannot be linked to a child, a device or a family. Sentry keeps them for up to 90 days. The app keeps two dates on the device (the install day and the last day it was used) only to send the counts above; they are never sent. The other network requests are downloads of public files (settings, notices, FAQ, the “More apps” list) from GitHub Pages (section 2), which carry no personal information. Progress is stored on the device and, if the family uses iCloud, in the family’s own iCloud, which we cannot read. Anything that leaves the app (email, the App Store) is behind a parental gate.</p>
 <p><strong>Speaking game in Kids Voca.</strong> It uses the microphone and Apple’s speech recognition, with your permission, only while the microphone button is red. Speech is recognized on the device only; the audio is never saved or sent to us or anyone else. A parent can switch the game off.</p>
 <p>The apps are made for all ages, including children. We do not knowingly collect personal information from anyone, including children under 13 (or the applicable age in your country). Crash reports contain no personal information. If you believe a child has sent us personal information (for example by email), contact us and we will delete it.</p>
 
@@ -112,7 +117,7 @@
 <ul>
   <li>계정, 로그인, 회원가입이 없습니다. 이름, 이메일, 전화번호, 사진, 연락처, 위치를 요청하지 않습니다.</li>
   <li>게임, 진행 상황, 전적, 설정은 기기 안에(사용하는 경우 본인의 iCloud에도) 저장됩니다.</li>
-  <li><strong>어린이 앱(키즈코딩, 키즈보카, 구구단)은 어떤 데이터도 수집하지 않습니다</strong>. 오류 보고나 분석 정보를 보내지 않으며, 저희나 다른 누구에게 보내는 식별자도 없습니다.</li>
+  <li><strong>어린이 앱(키즈코딩, 키즈보카, 구구단)은 개인정보와 식별자를 수집하지 않습니다</strong>. 아이·기기·가족과 연결할 수 없는 익명 진단 정보(오류·멈춤 보고, 설치·일일 사용 횟수)만 보냅니다(7항).</li>
   <li>체스 3D, 장기, 오목, 리버시, 오픈보카, 콩빌런 점프에서 기기에서 저희 쪽으로 자동 전송되는 데이터는 오류(충돌)·앱 사용 세션 진단 정보와 기기별 무작위 식별자(5항)뿐이며, 버그를 고치고 앱 버전별 사용 기기 수를 세는 데만 씁니다. 사용자 신원과 연결되지 않고 추적에 쓰이지 않습니다.</li>
   <li>체스 3D, 장기, 오목, 리버시, 오픈보카에는 배너 광고용 Google 광고 소프트웨어가 들어 있습니다. 광고가 꺼져 있는 동안에는 아무것도 수집·전송하지 않으며, 켜지면 6항의 정보가 Google에 전달됩니다. 광고는 맞춤형이 아닙니다.</li>
   <li>다른 회사의 앱·웹사이트에 걸쳐 사용자를 추적하지 않고, 데이터를 판매하지 않으며, 프로필을 만들지 않습니다.</li>
@@ -135,7 +140,7 @@
 <h2 class="part" id="diagnostics-ko">진단 정보를 보내는 앱</h2>
 
 <h2>5. 오류·충돌 보고와 기기 식별자 (Sentry)</h2>
-<p>이 항목은 <strong>체스 3D</strong>, <strong>장기</strong>, <strong>오목</strong>, <strong>리버시</strong>, <strong>오픈보카</strong>, <strong>콩빌런 점프</strong>에 적용되며, 오류 보고 기능이 없는 어린이 앱에는 해당하지 않습니다. 이 앱들이 멈추거나 오류가 생기면 Functional Software, Inc.가 운영하는 오류 보고 서비스 Sentry로 진단 보고가 전송됩니다. 이 보고는 앱의 문제를 찾고 고치는 데만 사용합니다. 보고에는 다음이 들어갈 수 있습니다.</p>
+<p>이 항목은 <strong>체스 3D</strong>, <strong>장기</strong>, <strong>오목</strong>, <strong>리버시</strong>, <strong>오픈보카</strong>, <strong>콩빌런 점프</strong>에 적용되며, Sentry 소프트웨어가 없고 7항의 익명 보고만 보내는 어린이 앱에는 해당하지 않습니다. 이 앱들이 멈추거나 오류가 생기면 Functional Software, Inc.가 운영하는 오류 보고 서비스 Sentry로 진단 보고가 전송됩니다. 이 보고는 앱의 문제를 찾고 고치는 데만 사용합니다. 보고에는 다음이 들어갈 수 있습니다.</p>
 <ul>
   <li>오류의 기술 정보(오류 메시지, 스택 트레이스)</li>
   <li>앱 버전, iOS 버전, 기기 모델, 앱 언어</li>
@@ -158,10 +163,15 @@
 </ul>
 <p><strong>비맞춤형 광고</strong>만 요청합니다. 광고는 사용자 프로필이 아니라 앱 종류나 대략적인 지역 같은 맥락으로 선택되며, 다른 회사의 앱·웹사이트에 걸쳐 추적하지 않습니다. 유럽경제지역, 영국, 스위스에서는 광고를 요청하기 전에 Google 동의 화면이 선택을 묻고, 이후 앱 설정에서 바꿀 수 있습니다. Google은 미국 등 국외에서 데이터를 처리할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites">Google 서비스를 사용하는 앱의 정보를 Google이 사용하는 방식</a>, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요. 어린이 앱에는 광고 소프트웨어가 없습니다.</p>
 
-<h2 class="part" id="kids-ko">어린이 앱: 아무것도 수집하지 않음</h2>
+<h2 class="part" id="kids-ko">어린이 앱: 개인정보 없음, 익명 진단 정보만</h2>
 
 <h2>7. 키즈코딩, 키즈보카, 구구단과 어린이</h2>
-<p><strong>키즈코딩</strong>, <strong>키즈보카</strong>, <strong>구구단</strong>은 어린이를 위한 앱입니다(키즈코딩과 키즈보카는 App Store 키즈 카테고리). 어떤 데이터도 수집하지 않습니다. 오류 보고, 분석, 데이터를 수집하는 제3자 소프트웨어가 없으며, 식별자나 기기 정보를 저희나 다른 누구에게도 보내지 않습니다. 네트워크 요청은 GitHub Pages의 공개 파일(설정, 공지, 자주 묻는 질문, “다른 앱” 목록)을 내려받는 것뿐이며(2항), 개인정보가 담기지 않습니다. 진행 기록은 기기에, 가족이 iCloud를 쓰는 경우에는 가족 본인의 iCloud에도 저장되며 저희는 볼 수 없습니다. 앱 밖으로 나가는 기능(이메일, App Store)은 모두 보호자 확인(부모 게이트) 뒤에 있습니다.</p>
+<p><strong>키즈코딩</strong>, <strong>키즈보카</strong>, <strong>구구단</strong>은 어린이를 위한 앱입니다(키즈코딩과 키즈보카는 App Store 키즈 카테고리). 개인정보와 식별자를 수집하지 않으며, 데이터를 수집하는 제3자 소프트웨어(분석·광고 소프트웨어)가 없습니다. 버그를 찾아 고치고 앱마다 대략 몇 가족이 쓰는지 알기 위해, 저희가 운영하는 서버(Cloudflare Worker)로 익명 진단 메시지를 조금 보냅니다. 이 서버는 아래 항목 외의 모든 것을 버리고 오류 보고 서비스 Sentry(Functional Software, Inc.)로 넘깁니다.</p>
+<ul>
+  <li><strong>사용 횟수</strong>: 앱을 처음 열 때 한 번, 그리고 사용한 날 하루에 한 번까지. 앱과 버전, 플랫폼(iOS 또는 Android)과 주 버전(예: “18”), 날짜(시각 없이 날짜만), 설치 후 지난 기간의 대략적인 구간(당일, 1일, 2–6일, 7–29일, 30일 이상)만 담깁니다.</li>
+  <li><strong>오류·멈춤 보고</strong>: 오류 메시지와 앱 코드에서 오류가 난 위치(파일, 함수, 줄), 열려 있던 화면, 앱 안에서 직전에 한 동작을 나타내는 짧은 코드 이름(예: “level_start”, 아이가 입력하거나 말한 내용은 절대 담기지 않음), 앱 엔진 버전, 휴대폰/태블릿 구분, 그래픽 방식, 기기의 메모리 부족 알림 여부, 앱을 연 뒤 지난 시간.</li>
+</ul>
+<p>이 메시지에는 이름, 계정, 기기 ID, 광고 ID, 기기 모델, 언어, 시간대, IP 주소가 담기지 않습니다. 저희 서버는 IP 주소를 기록하거나 넘기지 않고, Sentry도 IP 주소를 저장하지 않도록 설정했습니다. 추적이나 광고에 쓰지 않고, 다른 데이터와 합치지 않으며, 아이·기기·가족과 연결할 수 없습니다. Sentry는 최대 90일 동안 보관합니다. 앱은 위 횟수를 보내기 위해서만 날짜 두 개(설치한 날, 마지막으로 사용한 날)를 기기에 저장하며, 이 날짜는 전송하지 않습니다. 그 밖의 네트워크 요청은 GitHub Pages의 공개 파일(설정, 공지, 자주 묻는 질문, “다른 앱” 목록)을 내려받는 것뿐이며(2항), 개인정보가 담기지 않습니다. 진행 기록은 기기에, 가족이 iCloud를 쓰는 경우에는 가족 본인의 iCloud에도 저장되며 저희는 볼 수 없습니다. 앱 밖으로 나가는 기능(이메일, App Store)은 모두 보호자 확인(부모 게이트) 뒤에 있습니다.</p>
 <p><strong>키즈보카의 말하기 놀이.</strong> 권한을 허용한 경우에만, 마이크 버튼이 빨간색인 동안 마이크와 Apple 음성 인식을 사용합니다. 음성은 기기 안에서만 인식하며, 녹음을 저장하거나 저희나 다른 누구에게 보내지 않습니다. 보호자는 이 놀이를 끌 수 있습니다.</p>
 <p>앱은 어린이를 포함한 모든 연령을 위해 만들었습니다. 저희는 만 14세 미만 아동을 포함해 누구의 개인정보도 의도적으로 수집하지 않습니다. 오류 보고에는 개인정보가 없습니다. 아이가 이메일 등으로 개인정보를 보냈다고 생각되면 연락해 주세요. 바로 삭제하겠습니다.</p>
 
