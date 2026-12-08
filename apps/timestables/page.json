@@ -2,8 +2,8 @@
   "appId": "timestables",
   "order": 65,
   "listed": true,
-  "status": "coming-soon",
-  "appStoreId": "",
+  "status": "released",
+  "appStoreId": "6844134026",
   "kids": true,
   "platforms": [
     "iPhone",
