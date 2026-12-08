@@ -1,6 +1,7 @@
 # app-config
 
-Serverless remote config and notices for our apps, served by GitHub Pages (CDN).
+Serverless remote config and notices for our apps, served by GitHub Pages (CDN) and mirrored to Cloudflare Pages
+(`apps/**`, `shared/**`; apps read Cloudflare first, GitHub Pages as fallback; see `docs/server-migration.md`).
 **Public repo — never put secrets here.**
 
 ## Layout
@@ -15,6 +16,8 @@ schema/config.schema.json # the format every config must follow
 schema/notices.schema.json
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
 tools/build-site.mjs      # node tools/build-site.mjs — builds the company site (CI: --check)
+tools/deploy-cloudflare.mjs # mirrors apps/** + shared/** to Cloudflare Pages (CI on push to main; --verify [--github])
+docs/server-migration.md  # what may move to our own server without a privacy label, and what stays
 site-src/                 # company.json, strings.json (UI labels) + the common templates (header, footer, page, index, app, support)
 site/                     # public pages (static, no external scripts, no tracking, no cookies)
   index.html support.html apps/<appId>.html          # generated, do not edit
@@ -59,7 +62,9 @@ App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.
 `privacy.html` is one common policy for all apps. Keep it in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
 devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md). Kids apps collect nothing (its own section).
 
-URL per app: `https://dragoncherry.github.io/app-config/apps/<appId>/config.json`
+URL per app: `https://kongvillain-config.pages.dev/apps/<appId>/config.json` (KongKit >= 0.12.6 / 0.11.4 first),
+`https://dragoncherry.github.io/app-config/apps/<appId>/config.json` (fallback; older builds read only this).
+`app-ads.txt` stays at `https://dragoncherry.github.io/app-ads.txt` (the developer website in the stores).
 
 ## What a config holds
 
@@ -94,7 +99,8 @@ the `SKAdNetworkItems` list, App Tracking Transparency, and where the banner slo
 1. On launch fetch the URL with a 3 s timeout (cache 10–60 min).
 2. Validate `schemaVersion == 1`; on any failure use the last good copy, else the defaults bundled in the app.
 3. Remember shown notice ids on the device; skip expired or not-yet-started ones.
-4. Changes go live 1–10 min after push (Pages build + CDN cache).
+4. Changes go live 1–10 min after push (Pages build + CDN cache); the Cloudflare copy about 1 min after push
+   (CI job `cloudflare`, cache 5 min).
 
 ## Change workflow
 
