@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:00:00Z",
+  "updatedAt": "2026-12-09T12:00:00Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -37,6 +37,23 @@
         "ko": "등급을 올리며 익히는 영어 단어·문법·표현·듣기"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=2"
+    },
+    {
+      "appId": "openkorean",
+      "bundleId": "com.kongvillain.openkorean",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Open Korean",
+        "ko": "오픈코리안",
+        "ja": "オープンコリアン"
+      },
+      "tagline": {
+        "en": "From Hangul to fluent Korean, step by step",
+        "ko": "한글부터 유창한 한국어까지 단계별로"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/openkorean.png?v=1"
     },
     {
       "appId": "kongjump",
