@@ -52,6 +52,8 @@ const ICON = {
   code: svg('<path d="m8.500 8-4 4 4 4m7-8 4 4-4 4M13.500 6l-3 12"/>'),
 };
 
+// content hash of the shared web assets (cache busting, owner saw a stale stylesheet 2026-12-08)
+const ASSETV = (await import('node:crypto')).createHash('sha256').update(['site/site.css', 'site/site-chrome.css', 'site/site.js'].map((p) => fs.readFileSync(path.join(root, p))).join('')).digest('hex').slice(0, 10);
 const STATUS = { released: LABELS['status.released'], 'coming-soon': LABELS['status.coming-soon'], hold: LABELS['status.hold'] };
 
 const apps = [];
@@ -144,7 +146,7 @@ function page(file, rootRel, appId, title, description, main) {
   // released iOS app pages: Safari's own "Open in App Store" banner (Apple smart app banner; iPhone/iPad only)
   const a = byId[appId];
   const banner = a && a.status === 'released' && file === `site/apps/${appId}.html` ? `\n<meta name="apple-itunes-app" content="app-id=${a.appStoreId}">` : '';
-  html = block(html, 'head', fill(tpl('head'), { root: rootRel }) + banner, file);
+  html = block(html, 'head', fill(tpl('head'), { root: rootRel, assetv: ASSETV }) + banner, file);
   emit(file, stamp(html, rootRel, appId, file));
 }
 
@@ -189,11 +191,11 @@ const iosCls = (a) => (a.android.status === 'none' ? 'os' : 'os os-ios');
 // (Apple "Download on the App Store" from developer.apple.com, Google "Get it on Google Play" ko/en), used as the
 // stores' marketing guidelines allow (link to our app, unmodified, not smaller than the minimum height)
 const OS_MARK = {
-  ios: '<svg class="os-mark" viewBox="0 0 256 256" aria-hidden="true"><path d="M128.23,30A40,40,0,0,1,167,0h1a8,8,0,0,1,0,16h-1a24,24,0,0,0-23.24,18,8,8,0,1,1-15.5-4ZM223.3,169.59a8.07,8.07,0,0,0-2.8-3.4C203.53,154.53,200,134.64,200,120c0-17.67,13.47-33.06,21.5-40.67a8,8,0,0,0,0-11.62C208.82,55.74,187.82,48,168,48a72.23,72.23,0,0,0-40,12.13,71.56,71.56,0,0,0-90.71,9.09A74.63,74.63,0,0,0,16,123.4a127,127,0,0,0,40.14,89.73A39.8,39.8,0,0,0,83.59,224h87.68a39.84,39.84,0,0,0,29.12-12.57,125,125,0,0,0,17.82-24.6C225.23,174,224.33,172,223.3,169.59Z"/></svg>',
-  and: '<svg class="os-mark" viewBox="0 0 256 256" aria-hidden="true"><path d="M207.06,80.67c-.74-.74-1.49-1.46-2.24-2.17l24.84-24.84a8,8,0,0,0-11.32-11.32l-26,26a111.43,111.43,0,0,0-128.55.19L37.66,42.34A8,8,0,0,0,26.34,53.66L51.4,78.72A113.38,113.38,0,0,0,16,161.13V184a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160A111.25,111.25,0,0,0,207.06,80.67ZM92,160a12,12,0,1,1,12-12A12,12,0,0,1,92,160Zm72,0a12,12,0,1,1,12-12A12,12,0,0,1,164,160Z"/></svg>',
+  ios: '<svg class="os-mark" width="14" height="14" viewBox="0 0 256 256" role="img" aria-label="iOS"><path d="M128.23,30A40,40,0,0,1,167,0h1a8,8,0,0,1,0,16h-1a24,24,0,0,0-23.24,18,8,8,0,1,1-15.5-4ZM223.3,169.59a8.07,8.07,0,0,0-2.8-3.4C203.53,154.53,200,134.64,200,120c0-17.67,13.47-33.06,21.5-40.67a8,8,0,0,0,0-11.62C208.82,55.74,187.82,48,168,48a72.23,72.23,0,0,0-40,12.13,71.56,71.56,0,0,0-90.71,9.09A74.63,74.63,0,0,0,16,123.4a127,127,0,0,0,40.14,89.73A39.8,39.8,0,0,0,83.59,224h87.68a39.84,39.84,0,0,0,29.12-12.57,125,125,0,0,0,17.82-24.6C225.23,174,224.33,172,223.3,169.59Z"/></svg>',
+  and: '<svg class="os-mark" width="14" height="14" viewBox="0 0 256 256" role="img" aria-label="Android"><path d="M207.06,80.67c-.74-.74-1.49-1.46-2.24-2.17l24.84-24.84a8,8,0,0,0-11.32-11.32l-26,26a111.43,111.43,0,0,0-128.55.19L37.66,42.34A8,8,0,0,0,26.34,53.66L51.4,78.72A113.38,113.38,0,0,0,16,161.13V184a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160A111.25,111.25,0,0,0,207.06,80.67ZM92,160a12,12,0,1,1,12-12A12,12,0,0,1,92,160Zm72,0a12,12,0,1,1,12-12A12,12,0,0,1,164,160Z"/></svg>',
 };
-const osStatus = (a) => `<span class="${iosCls(a)}">${OS_MARK.ios}iOS · ${t(STATUS[a.status])}</span>`
-  + (a.android.status === 'none' ? '' : `<span class="os os-and">${OS_MARK.and}Android · ${t(STATUS[a.android.status])}</span>`);
+const osStatus = (a) => `<span class="${iosCls(a)}">${OS_MARK.ios}${t(STATUS[a.status])}</span>`
+  + (a.android.status === 'none' ? '' : `<span class="os os-and">${OS_MARK.and}${t(STATUS[a.android.status])}</span>`);
 const appStoreUrl = (a) => `https://apps.apple.com/app/id${a.appStoreId}`;
 const playUrl = (a) => `https://play.google.com/store/apps/details?id=${a.android.playId}`;
 // root = '../' on app pages; Google's badge has a Korean version, every other language uses the English one
@@ -201,10 +203,10 @@ const playBadge = (root) => LANGS.map((l) => `<img ${attrs(l)} class="badge play
 function storeBlock(a, root = '../') {
   const ios = a.status === 'released'
     ? `<a class="badge-link" href="${appStoreUrl(a)}"><img class="badge" src="${root}assets/badges/app-store.svg" alt="Download on the App Store"></a>`
-    : `<span class="store-soon">${OS_MARK.ios}iOS&nbsp;·&nbsp;${t(STATUS[a.status])}</span>`;
+    : `<span class="store-soon">${OS_MARK.ios}${t(STATUS[a.status])}</span>`;
   const and = a.android.status === 'none' ? ''
     : a.android.status === 'released' ? `<a class="badge-link" href="${playUrl(a)}">${playBadge(root)}</a>`
-    : `<span class="store-soon">${OS_MARK.and}Android&nbsp;·&nbsp;${t(STATUS[a.android.status])}</span>`;
+    : `<span class="store-soon">${OS_MARK.and}${t(STATUS[a.android.status])}</span>`;
   return `<p class="store"><span class="${iosCls(a)}">${ios}</span>${and ? `<span class="os os-and">${and}</span>` : ''}</p>\n`;
 }
 
@@ -249,7 +251,7 @@ for (const a of apps) {
   const group = (a) => LABELS[a.privacyUrl ? 'privacy.groupOwn' : a.kids ? 'privacy.groupKids' : 'privacy.groupDiag'];
   const table = `<h2 class="policy-h">${L['label.privacy.tableTitle']}</h2>\n<ul class="rows policy-apps">\n${apps.map((a) => `  <li id="${a.appId}"><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><span class="name">${t(a.name)}</span><span class="row-links"><a href="${a.privacyUrl ? privacyOf(a, '') : a.kids ? '#kids' : '#diagnostics'}"${a.privacyUrl ? '' : ' data-section'}>${t(group(a))}</a></span></li>`).join('\n')}\n</ul>`;
   let html = read(file);
-  html = block(html, 'head', fill(tpl('head'), { root: '' }), file);
+  html = block(html, 'head', fill(tpl('head'), { root: '', assetv: ASSETV }), file);
   html = block(html, 'apps', table, file);
   checkSections(html, file);
   emit(file, stamp(html, '', null, file));
