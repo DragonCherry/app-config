@@ -62,6 +62,10 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
   if (a.appId !== id) errors.push(`${id}/page.json: appId must equal the folder name`);
   if (!STATUS[a.status]) errors.push(`${id}/page.json: status must be one of ${Object.keys(STATUS).join(', ')}`);
   if (a.status === 'released' && !/^\d+$/.test(a.appStoreId || '')) errors.push(`${id}/page.json: released apps need appStoreId`);
+  // Android (owner 2026-12-08: the store shown follows the visitor's device and each platform's own release state)
+  a.android = a.android || { status: 'coming-soon' };
+  if (a.android.status !== 'none' && !STATUS[a.android.status]) errors.push(`${id}/page.json: android.status must be none or one of ${Object.keys(STATUS).join(', ')}`);
+  if (a.android.status === 'released' && !/^[a-z][a-z0-9_]*(\.[a-z0-9_]+)+$/.test(a.android.playId || '')) errors.push(`${id}/page.json: released Android apps need android.playId (package name)`);
   for (const k of ['name', 'tagline', 'features', ...(a.note ? ['note'] : [])]) {
     try { need(a[k], `${id}/page.json ${k}`); } catch (e) { errors.push(e.message); continue; }
     if (k === 'features' && LANGS.some((l) => a.features[l].length !== a.features.en.length)) errors.push(`${id}/page.json: features need the same number of items in every language`);
@@ -137,7 +141,10 @@ function emit(file, content) {
 
 function page(file, rootRel, appId, title, description, main) {
   let html = fill(tpl('page'), { title: esc(title), description: esc(description), main }) + '\n';
-  html = block(html, 'head', fill(tpl('head'), { root: rootRel }), file);
+  // released iOS app pages: Safari's own "Open in App Store" banner (Apple smart app banner; iPhone/iPad only)
+  const a = byId[appId];
+  const banner = a && a.status === 'released' && file === `site/apps/${appId}.html` ? `\n<meta name="apple-itunes-app" content="app-id=${a.appStoreId}">` : '';
+  html = block(html, 'head', fill(tpl('head'), { root: rootRel }) + banner, file);
   emit(file, stamp(html, rootRel, appId, file));
 }
 
@@ -173,8 +180,26 @@ const notices = Object.fromEntries(LANGS.map((l) => [l, Object.fromEntries(['emp
 jsBlock('site/site.js', 'langs', `var LANGS = ${JSON.stringify(LANGS)};`);
 jsBlock('site/kk-page.js', 'strings', `var LANGS = ${JSON.stringify(LANGS)};\n  var T = ${JSON.stringify(notices, null, 2).replace(/\n/g, '\n  ')};`);
 
+// per-platform status and store buttons: site.js marks <html> os-ios / os-android / os-desktop from the visitor's device,
+// site.css then shows only that platform's line (both on a computer)
+// an iOS-only app (android.status "none") keeps its iOS line on every device, so Android visitors see it is an iPhone app
+const iosCls = (a) => (a.android.status === 'none' ? 'os' : 'os os-ios');
+const osStatus = (a) => `<span class="${iosCls(a)}">iOS · ${t(STATUS[a.status])}</span>`
+  + (a.android.status === 'none' ? '' : `<span class="os os-and">Android · ${t(STATUS[a.android.status])}</span>`);
+const appStoreUrl = (a) => `https://apps.apple.com/app/id${a.appStoreId}`;
+const playUrl = (a) => `https://play.google.com/store/apps/details?id=${a.android.playId}`;
+function storeBlock(a) {
+  const ios = a.status === 'released'
+    ? `<a class="button" href="${appStoreUrl(a)}">App Store</a>`
+    : `<span class="store-soon">iOS&nbsp;·&nbsp;${t(STATUS[a.status])}</span>`;
+  const and = a.android.status === 'none' ? ''
+    : a.android.status === 'released' ? `<a class="button" href="${playUrl(a)}">Google Play</a>`
+    : `<span class="store-soon">Android&nbsp;·&nbsp;${t(STATUS[a.android.status])}</span>`;
+  return `<p class="store"><span class="${iosCls(a)}">${ios}</span>${and ? `<span class="os os-and">${and}</span>` : ''}</p>\n`;
+}
+
 // index
-const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${t(STATUS[a.status])}</span></span></a></li>`).join('\n');
+const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${osStatus(a)}</span></span></a></li>`).join('\n');
 const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt><dd>${t(p.body)}</dd></div>`).join('\n');
 // what we do (media content, software): same clean list as the philosophy, with a line icon
 const work = company.work.map((w, i) => {
@@ -194,14 +219,14 @@ page('site/support.html', '', null, `지원 · Support | ${company.name.en}`,
 
 // app pages
 for (const a of apps) {
-  const store = a.status === 'released' ? `<p class="store"><a class="button" href="https://apps.apple.com/app/id${a.appStoreId}">App Store</a></p>\n` : '';
+  const store = storeBlock(a);
   const li = (list) => list.map((x) => `<li>${esc(x)}</li>`).join('');
   const shots = (a.screenshots || []).length ? `\n<section class="block">\n  <h2>${L['label.screens']}</h2>\n  <div class="shots">${a.screenshots.map((s) => `<img src="../${esc(s)}" alt="" loading="lazy">`).join('')}</div>\n</section>\n` : '';
   const hook = a.hook ? `<section class="hook">\n  <p class="hook-line">${t(a.hook.headline)}</p>\n  <p class="hook-intro">${t(a.hook.intro)}</p>\n</section>\n` : '';
   const description = a.hook ? `${a.hook.headline.ko} ${a.hook.intro.ko} ${a.hook.headline.en} ${a.hook.intro.en}` : `${a.tagline.ko} ${a.tagline.en}`;
   page(`site/apps/${a.appId}.html`, '../', a.appId, `${a.name.ko} · ${a.name.en} | ${company.name.en}`, description,
     fill(tpl('app'), { ...L, appId: a.appId, hook, 'icon.device': ICON.device, name: t(a.name), tagline: t(a.tagline), platforms: esc(a.platforms.join(' · ')),
-      status: t(STATUS[a.status]), store, features: LANGS.map((l) => `  <ul class="features lang" ${attrs(l)}>${li(a.features[l])}</ul>`).join('\n'),
+      status: osStatus(a), store, features: LANGS.map((l) => `  <ul class="features lang" ${attrs(l)}>${li(a.features[l])}</ul>`).join('\n'),
       note: a.note ? `  <p class="muted">${t(a.note)}</p>\n` : '', screenshots: shots,
       contactNote: a.kids ? L['label.contactKids'] : L['label.mailOnly'],
       contact: contact(a), privacyUrl: privacyOf(a, '../') }));

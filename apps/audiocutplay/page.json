@@ -4,6 +4,7 @@
   "listed": true,
   "status": "released",
   "appStoreId": "6840907747",
+  "android": { "status": "none" },
   "kids": false,
   "platforms": [
     "iPhone"

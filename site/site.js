@@ -26,6 +26,10 @@
   var hash = /^#(ko|en)$/.exec(location.hash);
   var lang = q.get('lang') ? pick(q.get('lang')) || 'en' : (hash && hash[1]) || browser();
   var root = document.documentElement;
+  // visitor's device → which store line shows (owner 2026-12-08): iPhone/iPad = App Store, Android = Google Play, else both
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  root.classList.add(ios ? 'os-ios' : /Android/.test(ua) ? 'os-android' : 'os-desktop');
   root.setAttribute('data-lang', lang);
   root.lang = lang.replace('_', '-');
   root.dir = lang === 'ar' ? 'rtl' : 'ltr';
