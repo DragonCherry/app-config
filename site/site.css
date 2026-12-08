@@ -41,7 +41,7 @@ p { margin: 0 0 12px; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; font-size: 14px; color: var(--kv-muted); }
 .meta .status { flex-basis: 100%; font-size: 13px; margin-top: 4px; }
 .store { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; }
-.store-soon { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 1px dashed var(--kv-line); border-radius: 8px; color: var(--kv-muted); font-size: 15px; }
+.store-soon { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 16px; border: 1px dashed var(--kv-line); border-radius: 8px; color: var(--kv-muted); font-size: 15px; }
 /* per-platform lines: the visitor's device decides (site.js); a computer sees both */
 /* one line per platform (owner 2026-12-08), each with its mark */
 .status .os { display: block; line-height: 1.6; }
@@ -51,8 +51,8 @@ p { margin: 0 0 12px; }
 .os-and .os-mark { color: #3ddc84; }
 /* official store badges: keep Apple's/Google's minimum height (40px) and do not alter them */
 .badge-link { display: inline-flex; }
-.badge { height: 48px; width: auto; display: block; }
-.badge.play { height: 48px; }
+.badge { height: 40px; width: auto; display: block; }
+.badge.play { height: 56px; margin: -8px 0; } /* Google's PNG carries its own transparent margin */
 html.os-ios .os-and, html.os-android .os-ios { display: none; }
 /* hook: the app page's lead (catchy line + one plain sentence) */
 .hook { margin-top: 28px; }
