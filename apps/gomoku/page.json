@@ -65,22 +65,22 @@
       "ar": "خمسة أحجار في صف، فهل تسبق خصمك إليها؟"
     },
     "intro": {
-      "ko": "컴퓨터와 혼자, 또는 한 기기로 둘이서 평생 무료로 두는 오목이에요.",
-      "en": "Play Gomoku on your own against the computer or with a friend on one device, free for life.",
-      "ja": "コンピュータと1人で、または1台の端末で2人で、ずっと無料で遊べる五目並べです。",
-      "zh_CN": "可以一个人对战电脑，也可以两人共用一台设备，永久免费的五子棋。",
-      "zh_TW": "可以一個人挑戰電腦，也可以兩人共用一台裝置對弈的五子棋，終身免費。",
-      "es": "Un Gomoku para jugar solo contra la máquina o de dos jugadores en un mismo dispositivo, gratis de por vida.",
-      "fr": "Un Gomoku à jouer seul contre l’ordinateur ou à deux sur le même appareil, gratuit à vie.",
-      "de": "Gomoku allein gegen den Computer oder zu zweit auf einem Gerät, lebenslang kostenlos.",
-      "pt_BR": "Um Gomoku para jogar sozinho contra o computador ou em dois no mesmo aparelho, grátis para sempre.",
-      "ru": "Гомоку для игры в одиночку против компьютера или вдвоём на одном устройстве, бесплатно навсегда.",
-      "it": "Gioca a Gomoku da solo contro il computer o in due su un solo dispositivo, gratis per sempre.",
-      "tr": "Bilgisayara karşı tek başınıza ya da tek cihazda iki kişi oynayabileceğiniz, ömür boyu ücretsiz bir Gomoku.",
-      "id": "Main Gomoku sendirian melawan komputer, atau berdua dengan teman di satu perangkat, gratis selamanya.",
-      "vi": "Chơi Gomoku một mình với máy, hoặc cùng bạn bè trên một thiết bị, miễn phí trọn đời.",
-      "th": "เล่น Gomoku คนเดียวกับคอมพิวเตอร์ หรือสองคนบนเครื่องเดียว ฟรีตลอดชีวิต",
-      "ar": "العب Gomoku وحدك ضد الكمبيوتر، أو مع صديق على جهاز واحد، مجانًا مدى الحياة."
+      "ko": "컴퓨터와 혼자, 또는 한 기기로 둘이서 평생 무료로 두는 오목이에요. 몇 판을 두어도 결제 화면이나 전면 광고가 끼어들지 않아요.",
+      "en": "Play Gomoku on your own against the computer or with a friend on one device, free for life. However many games you play, no payment screens or full-screen ads get in the way.",
+      "ja": "コンピュータと1人で、または1台の端末で2人で、ずっと無料で遊べる五目並べです。何局打っても、課金画面や全画面広告が割り込むことはありません。",
+      "zh_CN": "可以一个人对战电脑，也可以两人共用一台设备，永久免费的五子棋。不管下多少局，都不会有付费页面或全屏广告来打扰。",
+      "zh_TW": "可以一個人挑戰電腦，也可以兩人共用一台裝置對弈的五子棋，終身免費。不管下幾局，都不會有付費畫面或全螢幕廣告來打擾。",
+      "es": "Un Gomoku para jugar solo contra la máquina o de dos jugadores en un mismo dispositivo, gratis de por vida. Juegues las partidas que juegues, no se cuelan pantallas de pago ni anuncios a pantalla completa.",
+      "fr": "Un Gomoku à jouer seul contre l’ordinateur ou à deux sur le même appareil, gratuit à vie. Quel que soit le nombre de parties, aucun écran de paiement ni aucune publicité plein écran ne vient s’interposer.",
+      "de": "Gomoku allein gegen den Computer oder zu zweit auf einem Gerät, lebenslang kostenlos. Egal wie viele Partien du spielst, es drängen sich keine Bezahlbildschirme und keine Vollbildwerbung dazwischen.",
+      "pt_BR": "Um Gomoku para jogar sozinho contra o computador ou em dois no mesmo aparelho, grátis para sempre. Não importa quantas partidas você jogue, nenhuma tela de pagamento ou anúncio em tela cheia aparece no meio.",
+      "ru": "Гомоку для игры в одиночку против компьютера или вдвоём на одном устройстве, бесплатно навсегда. Сколько бы партий вы ни сыграли, экраны оплаты и полноэкранная реклама не вклиниваются в игру.",
+      "it": "Gioca a Gomoku da solo contro il computer o in due su un solo dispositivo, gratis per sempre. Per quante partite tu faccia, non si intromettono schermate di pagamento né pubblicità a schermo intero.",
+      "tr": "Bilgisayara karşı tek başınıza ya da tek cihazda iki kişi oynayabileceğiniz, ömür boyu ücretsiz bir Gomoku. Kaç oyun oynarsanız oynayın, araya ödeme ekranı ya da tam ekran reklam girmez.",
+      "id": "Main Gomoku sendirian melawan komputer, atau berdua dengan teman di satu perangkat, gratis selamanya. Berapa kali pun Anda bermain, layar pembayaran atau iklan layar penuh tidak akan menyela.",
+      "vi": "Chơi Gomoku một mình với máy, hoặc cùng bạn bè trên một thiết bị, miễn phí trọn đời. Dù chơi bao nhiêu ván, màn hình thanh toán hay quảng cáo toàn màn hình cũng không chen vào.",
+      "th": "เล่น Gomoku คนเดียวกับคอมพิวเตอร์ หรือสองคนบนเครื่องเดียว ฟรีตลอดชีวิต จะเล่นกี่กระดานก็ไม่มีหน้าจอชำระเงินหรือโฆษณาเต็มจอมาขัดจังหวะ",
+      "ar": "العب Gomoku وحدك ضد الكمبيوتر، أو مع صديق على جهاز واحد، مجانًا مدى الحياة. مهما لعبت من مباريات، لا تقاطعك شاشات دفع ولا إعلانات بملء الشاشة."
     }
   },
   "features": {
