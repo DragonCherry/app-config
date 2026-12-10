@@ -186,8 +186,8 @@
     {
       "appId": "timestables",
       "bundleId": "com.kongvillain.timestables",
-      "appStoreId": "",
-      "released": false,
+      "appStoreId": "6844134026",
+      "released": true,
       "kidsSafe": true,
       "name": {
         "en": "Times Tables",
