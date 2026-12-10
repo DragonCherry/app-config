@@ -45,9 +45,22 @@
       "released": false,
       "kidsSafe": false,
       "name": {
-        "en": "Open Korean",
-        "ko": "오픈코리안",
-        "ja": "オープンコリアン"
+        "en": "TOPIK Prep - Learn Korean",
+        "ko": "TOPIK 대비 - 한국어 배우기·한글",
+        "ja": "TOPIK対策 - 韓国語勉強・ハングル",
+        "zh_CN": "TOPIK备考 - 学韩语·韩文入门",
+        "zh_TW": "TOPIK備考 - 學韓文·韓語入門",
+        "es": "Curso TOPIK - Aprender coreano",
+        "fr": "Prépa TOPIK - Cours de coréen",
+        "de": "TOPIK-Kurs - Koreanisch lernen",
+        "pt_BR": "Curso TOPIK - Aprender coreano",
+        "ru": "Курс TOPIK - Корейский язык",
+        "it": "Corso TOPIK - Imparare coreano",
+        "tr": "TOPIK Hazırlık - Korece Öğren",
+        "id": "Latihan TOPIK - Belajar Korea",
+        "vi": "Luyện thi TOPIK - Tiếng Hàn",
+        "th": "ติว TOPIK - เรียนภาษาเกาหลี",
+        "ar": "تحضير TOPIK - تعلم الكورية"
       },
       "tagline": {
         "en": "From Hangul to fluent Korean, step by step",

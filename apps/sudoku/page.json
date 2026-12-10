@@ -65,22 +65,22 @@
       "ar": "هل حللت لغز اليوم؟"
     },
     "intro": {
-      "ko": "매일 새 퍼즐과 다섯 단계 난이도, 답이 딱 하나인 9×9 스도쿠를 평생 무료로 즐겨요.",
-      "en": "A new puzzle every day, five difficulty levels and 9×9 grids with exactly one solution, free for life.",
-      "ja": "毎日の新しいパズルと5段階の難易度、答えがひとつだけの9×9数独を、ずっと無料で楽しめます。",
-      "zh_CN": "每天一道新题，五个难度，每道 9×9 数独都只有一个答案，永久免费。",
-      "zh_TW": "每天一道新題、五種難度，還有答案唯一的 9×9 數獨，終身免費暢玩。",
-      "es": "Un sudoku nuevo cada día, cinco niveles de dificultad y cuadrículas de 9×9 con una única solución, gratis de por vida.",
-      "fr": "Une nouvelle grille chaque jour, cinq niveaux de difficulté et des grilles 9×9 à solution unique, gratuit à vie.",
-      "de": "Jeden Tag ein neues Rätsel, fünf Schwierigkeitsstufen und 9×9-Gitter mit genau einer Lösung, lebenslang kostenlos.",
-      "pt_BR": "Um desafio novo todo dia, cinco níveis de dificuldade e Sudoku 9×9 com uma única resposta, grátis para sempre.",
-      "ru": "Новая головоломка каждый день, пять уровней сложности и судоку 9×9 с единственным решением, бесплатно навсегда.",
-      "it": "Un nuovo puzzle ogni giorno, cinque livelli di difficoltà e schemi 9×9 con una sola soluzione, gratis per sempre.",
-      "tr": "Her gün yeni bir bulmaca, beş zorluk seviyesi ve tek çözümlü 9×9 Sudoku, ömür boyu ücretsiz.",
-      "id": "Teka-teki baru setiap hari, lima level kesulitan, dan sudoku 9×9 dengan tepat satu jawaban, gratis selamanya.",
-      "vi": "Câu đố mới mỗi ngày, năm cấp độ khó và Sudoku 9×9 chỉ có đúng một đáp án, miễn phí trọn đời.",
-      "th": "ปริศนาใหม่ทุกวัน 5 ระดับความยาก และซูโดกุ 9×9 ที่มีคำตอบเดียว เล่นฟรีตลอดชีวิต",
-      "ar": "لغز جديد كل يوم، وخمسة مستويات صعوبة، وسودوكو 9×9 بحل واحد فقط، مجانًا مدى الحياة."
+      "ko": "매일 새 퍼즐과 다섯 단계 난이도, 답이 딱 하나인 9×9 스도쿠를 평생 무료로 즐겨요. 오늘의 퍼즐도 다섯 단계도 결제 유도 없이 열려 있고, 전면 광고도 없어요.",
+      "en": "A new puzzle every day, five difficulty levels and 9×9 grids with exactly one solution, free for life. The daily puzzle and all five levels are open with no payment prompts, and there are no full-screen ads either.",
+      "ja": "毎日の新しいパズルと5段階の難易度、答えがひとつだけの9×9数独を、ずっと無料で楽しめます。今日のパズルも5段階の難易度も課金の誘導なしで使え、全画面広告もありません。",
+      "zh_CN": "每天一道新题，五个难度，每道 9×9 数独都只有一个答案，永久免费。每日一题和五个难度都不会诱导付费，也没有全屏广告。",
+      "zh_TW": "每天一道新題、五種難度，還有答案唯一的 9×9 數獨，終身免費暢玩。每日一題和五種難度都不會誘導付費，也沒有全螢幕廣告。",
+      "es": "Un sudoku nuevo cada día, cinco niveles de dificultad y cuadrículas de 9×9 con una única solución, gratis de por vida. El sudoku del día y los cinco niveles están disponibles sin invitaciones a pagar, y tampoco hay anuncios a pantalla completa.",
+      "fr": "Une nouvelle grille chaque jour, cinq niveaux de difficulté et des grilles 9×9 à solution unique, gratuit à vie. La grille du jour comme les cinq niveaux sont accessibles sans incitation à payer, et il n’y a pas non plus de publicité plein écran.",
+      "de": "Jeden Tag ein neues Rätsel, fünf Schwierigkeitsstufen und 9×9-Gitter mit genau einer Lösung, lebenslang kostenlos. Das Tagesrätsel und alle fünf Stufen sind ohne Kaufaufforderungen freigeschaltet, und Vollbildwerbung gibt es auch nicht.",
+      "pt_BR": "Um desafio novo todo dia, cinco níveis de dificuldade e Sudoku 9×9 com uma única resposta, grátis para sempre. O desafio do dia e os cinco níveis estão liberados sem pedidos de pagamento, e também não há anúncios em tela cheia.",
+      "ru": "Новая головоломка каждый день, пять уровней сложности и судоку 9×9 с единственным решением, бесплатно навсегда. Головоломка дня и все пять уровней открыты без навязывания покупок, и полноэкранной рекламы тоже нет.",
+      "it": "Un nuovo puzzle ogni giorno, cinque livelli di difficoltà e schemi 9×9 con una sola soluzione, gratis per sempre. Il puzzle del giorno e tutti e cinque i livelli sono disponibili senza inviti a pagare, e non c'è nemmeno pubblicità a schermo intero.",
+      "tr": "Her gün yeni bir bulmaca, beş zorluk seviyesi ve tek çözümlü 9×9 Sudoku, ömür boyu ücretsiz. Günün bulmacası da beş seviye de ödemeye yönlendirme olmadan açık, tam ekran reklam da yok.",
+      "id": "Teka-teki baru setiap hari, lima level kesulitan, dan sudoku 9×9 dengan tepat satu jawaban, gratis selamanya. Teka-teki harian dan kelima level terbuka tanpa dorongan membayar, dan iklan layar penuh pun tidak ada.",
+      "vi": "Câu đố mới mỗi ngày, năm cấp độ khó và Sudoku 9×9 chỉ có đúng một đáp án, miễn phí trọn đời. Câu đố hôm nay và cả năm cấp độ đều mở sẵn mà không có lời mời trả tiền, cũng không có quảng cáo toàn màn hình.",
+      "th": "ปริศนาใหม่ทุกวัน 5 ระดับความยาก และซูโดกุ 9×9 ที่มีคำตอบเดียว เล่นฟรีตลอดชีวิต ทั้งปริศนาประจำวันและทั้ง 5 ระดับเปิดให้เล่นโดยไม่มีการชวนให้จ่ายเงิน และไม่มีการแสดงโฆษณาเต็มจอ",
+      "ar": "لغز جديد كل يوم، وخمسة مستويات صعوبة، وسودوكو 9×9 بحل واحد فقط، مجانًا مدى الحياة. لغز اليوم والمستويات الخمسة كلها متاحة دون مطالبات بالدفع، ولا تظهر إعلانات بملء الشاشة أيضًا."
     }
   },
   "features": {

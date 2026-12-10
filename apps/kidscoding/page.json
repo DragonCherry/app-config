@@ -65,22 +65,22 @@
       "ar": "هل يستطيع طفل لا يعرف القراءة بعد أن يتعلم البرمجة؟"
     },
     "intro": {
-      "ko": "모든 블록이 그림이라, 아이가 퍼즐을 풀며 순서와 반복, 조건을 자연스럽게 익히는 평생 무료 코딩 앱이에요.",
-      "en": "Every block is a picture, so your child picks up sequences, loops and conditions naturally while solving puzzles, free for life.",
-      "ja": "すべてのブロックが絵だから、パズルを解きながら順序・くり返し・条件が自然と身につく、ずっと無料のプログラミングアプリです。",
-      "zh_CN": "所有积木都是图画，孩子在解谜中自然掌握顺序、循环和条件，是一款永久免费的编程 App。",
-      "zh_TW": "所有積木都是圖案，孩子在解謎中自然學會順序、迴圈與條件判斷，終身免費的程式設計 App。",
-      "es": "Todos los bloques son imágenes, así que tu hijo aprende secuencias, bucles y condiciones de forma natural resolviendo rompecabezas; una app de programación gratis de por vida.",
-      "fr": "Chaque bloc est une image : en résolvant des énigmes, votre enfant découvre tout naturellement les séquences, les boucles et les conditions, dans une app gratuite à vie.",
-      "de": "Jeder Block ist ein Bild, sodass dein Kind beim Lösen der Rätsel ganz natürlich Abfolgen, Schleifen und Bedingungen kennenlernt, lebenslang kostenlos.",
-      "pt_BR": "Todos os blocos são imagens, então seu filho resolve quebra-cabeças e aprende sequências, repetições e condições naturalmente, em um app de programação grátis para sempre.",
-      "ru": "Все блоки нарисованы, поэтому ваш ребёнок, решая головоломки, сам осваивает последовательности, циклы и условия, в приложении по программированию, бесплатном навсегда.",
-      "it": "Ogni blocco è un'immagine, così tuo figlio impara in modo naturale sequenze, cicli e condizioni risolvendo rompicapo, in un'app di coding gratis per sempre.",
-      "tr": "Her blok bir resim olduğundan çocuğunuz bulmacaları çözerken sıra, döngü ve koşulları doğal yoldan öğrenir; ömür boyu ücretsiz bir kodlama uygulaması.",
-      "id": "Setiap blok berupa gambar, jadi anak Anda belajar urutan, perulangan, dan kondisi secara alami sambil memecahkan teka-teki, gratis selamanya.",
-      "vi": "Mọi khối lệnh đều là hình ảnh, nên con bạn tự nhiên làm quen với trình tự, vòng lặp và điều kiện khi giải câu đố, miễn phí trọn đời.",
-      "th": "ทุกบล็อกเป็นรูปภาพ ลูกจึงเรียนรู้ลำดับ การวนซ้ำ และเงื่อนไขได้เองตามธรรมชาติขณะแก้ปริศนา เป็นแอปเขียนโค้ดที่ฟรีตลอดชีวิต",
-      "ar": "كل كتلة صورة، فيتعلّم طفلك التسلسل والتكرار والشروط بشكل طبيعي وهو يحل الألغاز، في تطبيق برمجة مجاني مدى الحياة."
+      "ko": "모든 블록이 그림이라, 아이가 퍼즐을 풀며 순서와 반복, 조건을 자연스럽게 익히는 평생 무료 코딩 앱이에요. 내 아이를 생각하며 만들어, 75단계 끝까지 결제 없이 풀 수 있어요.",
+      "en": "Every block is a picture, so your child picks up sequences, loops and conditions naturally while solving puzzles, free for life. We made it with our own child in mind, so you can solve all 75 levels to the end without paying.",
+      "ja": "すべてのブロックが絵だから、パズルを解きながら順序・くり返し・条件が自然と身につく、ずっと無料のプログラミングアプリです。わが子を思って作ったから、75ステージを最後まで課金なしで解けます。",
+      "zh_CN": "所有积木都是图画，孩子在解谜中自然掌握顺序、循环和条件，是一款永久免费的编程 App。我们是想着自家孩子做的，75 关一直到最后都不用付费。",
+      "zh_TW": "所有積木都是圖案，孩子在解謎中自然學會順序、迴圈與條件判斷，終身免費的程式設計 App。我們是想著自己的孩子做的，75 關一路玩到最後都不用付費。",
+      "es": "Todos los bloques son imágenes, así que tu hijo aprende secuencias, bucles y condiciones de forma natural resolviendo rompecabezas; una app de programación gratis de por vida. La hicimos pensando en nuestro propio hijo, así que se pueden resolver los 75 niveles hasta el final sin pagar.",
+      "fr": "Chaque bloc est une image : en résolvant des énigmes, votre enfant découvre tout naturellement les séquences, les boucles et les conditions, dans une app gratuite à vie. Nous l’avons conçue en pensant à notre propre enfant : les 75 niveaux se résolvent jusqu’au bout sans payer.",
+      "de": "Jeder Block ist ein Bild, sodass dein Kind beim Lösen der Rätsel ganz natürlich Abfolgen, Schleifen und Bedingungen kennenlernt, lebenslang kostenlos. Wir haben sie mit Blick auf unser eigenes Kind gemacht, deshalb lassen sich alle 75 Level bis zum Ende ohne Bezahlen lösen.",
+      "pt_BR": "Todos os blocos são imagens, então seu filho resolve quebra-cabeças e aprende sequências, repetições e condições naturalmente, em um app de programação grátis para sempre. Fizemos pensando no nosso próprio filho, por isso dá para resolver as 75 fases até o fim sem pagar nada.",
+      "ru": "Все блоки нарисованы, поэтому ваш ребёнок, решая головоломки, сам осваивает последовательности, циклы и условия, в приложении по программированию, бесплатном навсегда. Мы делали его, думая о своём ребёнке, поэтому все 75 уровней можно пройти до конца без оплаты.",
+      "it": "Ogni blocco è un'immagine, così tuo figlio impara in modo naturale sequenze, cicli e condizioni risolvendo rompicapo, in un'app di coding gratis per sempre. L'abbiamo creata pensando a nostro figlio, così si possono risolvere tutti i 75 livelli fino alla fine senza pagare.",
+      "tr": "Her blok bir resim olduğundan çocuğunuz bulmacaları çözerken sıra, döngü ve koşulları doğal yoldan öğrenir; ömür boyu ücretsiz bir kodlama uygulaması. Kendi çocuğumuzu düşünerek yaptık; 75 seviyenin sonuna kadar ödeme yapmadan çözebilirsiniz.",
+      "id": "Setiap blok berupa gambar, jadi anak Anda belajar urutan, perulangan, dan kondisi secara alami sambil memecahkan teka-teki, gratis selamanya. Kami membuatnya sambil memikirkan anak kami sendiri, jadi ke-75 level bisa diselesaikan sampai akhir tanpa bayar.",
+      "vi": "Mọi khối lệnh đều là hình ảnh, nên con bạn tự nhiên làm quen với trình tự, vòng lặp và điều kiện khi giải câu đố, miễn phí trọn đời. Chúng tôi làm ứng dụng này khi nghĩ đến chính con mình, nên có thể giải hết 75 màn đến cuối mà không cần trả tiền.",
+      "th": "ทุกบล็อกเป็นรูปภาพ ลูกจึงเรียนรู้ลำดับ การวนซ้ำ และเงื่อนไขได้เองตามธรรมชาติขณะแก้ปริศนา เป็นแอปเขียนโค้ดที่ฟรีตลอดชีวิต เราทำแอปนี้โดยนึกถึงลูกของเราเอง จึงเล่นได้ครบทั้ง 75 ด่านจนจบโดยไม่ต้องจ่ายเงิน",
+      "ar": "كل كتلة صورة، فيتعلّم طفلك التسلسل والتكرار والشروط بشكل طبيعي وهو يحل الألغاز، في تطبيق برمجة مجاني مدى الحياة. صنعناه ونحن نفكّر في طفلنا، لذلك يمكن حل المستويات الـ75 كلها حتى النهاية دون دفع."
     }
   },
   "features": {

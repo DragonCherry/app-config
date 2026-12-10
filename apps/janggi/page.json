@@ -65,22 +65,22 @@
       "ar": "هل تتذكر الجانغي القديم؟ ما رأيك بجولة اليوم؟"
     },
     "intro": {
-      "ko": "궁성 대각선부터 빅장까지 전통 규칙 그대로, 컴퓨터와 다섯 단계로 평생 무료로 둬요.",
-      "en": "Korean chess with every traditional rule, from palace diagonals to bikjang, against the computer at five levels, free for life.",
-      "ja": "宮の斜め線からビッチャンまで伝統ルールそのままに、コンピュータと5段階で、ずっと無料で指せます。",
-      "zh_CN": "从九宫斜线到王见王，完全遵循传统规则，五个难度的电脑陪你下，永久免费。",
-      "zh_TW": "從九宮斜線到王見王（bikjang），完整傳統規則，可挑戰五種難度的電腦，終身免費。",
-      "es": "Con todas las reglas tradicionales, desde las diagonales del palacio hasta el bikjang, contra la máquina en cinco niveles, gratis de por vida.",
-      "fr": "Les échecs coréens avec toutes les règles traditionnelles, des diagonales du palais au bikjang, contre l’ordinateur en cinq niveaux, gratuit à vie.",
-      "de": "Koreanisches Schach mit allen traditionellen Regeln, von den Palastdiagonalen bis zum Bikjang, gegen den Computer in fünf Stufen, lebenslang kostenlos.",
-      "pt_BR": "Das linhas do palácio ao bikjang, com todas as regras tradicionais, contra o computador em cinco níveis, grátis para sempre.",
-      "ru": "От диагоналей дворца до бикчана, со всеми традиционными правилами, против компьютера на пяти уровнях, бесплатно навсегда.",
-      "it": "Gli scacchi coreani con tutte le regole tradizionali, dalle diagonali del palazzo al bikjang, contro il computer a cinque livelli, gratis per sempre.",
-      "tr": "Saray çizgilerinden bikjang'a kadar tüm geleneksel kurallarıyla Kore satrancı, beş seviyeli bilgisayara karşı, ömür boyu ücretsiz.",
-      "id": "Catur Korea dengan semua aturan tradisional, dari garis diagonal istana sampai bikjang, melawan komputer di lima level, gratis selamanya.",
-      "vi": "Cờ tướng Hàn Quốc với đầy đủ luật truyền thống, từ đường chéo trong cung đến bikjang, đấu với máy ở năm cấp độ, miễn phí trọn đời.",
-      "th": "กติกาดั้งเดิมครบ ตั้งแต่เส้นทแยงในวังจนถึงบิกจัง เล่นกับคอมพิวเตอร์ 5 ระดับ ฟรีตลอดชีวิต",
-      "ar": "الشطرنج الكوري بقواعده التقليدية كلها، من خطوط القصر إلى بيكجانغ، ضد الكمبيوتر بخمسة مستويات، مجانًا مدى الحياة."
+      "ko": "궁성 대각선부터 빅장까지 전통 규칙 그대로, 컴퓨터와 다섯 단계로 평생 무료로 둬요. 다섯 단계 모두 결제 없이 열려 있고, 판 사이에 전면 광고가 뜨지 않아요.",
+      "en": "Korean chess with every traditional rule, from palace diagonals to bikjang, against the computer at five levels, free for life. All five levels are open without paying, and no full-screen ads pop up between games.",
+      "ja": "宮の斜め線からビッチャンまで伝統ルールそのままに、コンピュータと5段階で、ずっと無料で指せます。5段階すべてが課金なしで使え、対局の合間に全画面広告は出ません。",
+      "zh_CN": "从九宫斜线到王见王，完全遵循传统规则，五个难度的电脑陪你下，永久免费。五个难度全部无需付费即可挑战，对局之间也不会弹出全屏广告。",
+      "zh_TW": "從九宮斜線到王見王（bikjang），完整傳統規則，可挑戰五種難度的電腦，終身免費。五種難度全部不用付費就能挑戰，對局之間也不會跳出全螢幕廣告。",
+      "es": "Con todas las reglas tradicionales, desde las diagonales del palacio hasta el bikjang, contra la máquina en cinco niveles, gratis de por vida. Los cinco niveles están disponibles sin pagar, y entre partidas no aparecen anuncios a pantalla completa.",
+      "fr": "Les échecs coréens avec toutes les règles traditionnelles, des diagonales du palais au bikjang, contre l’ordinateur en cinq niveaux, gratuit à vie. Les cinq niveaux sont accessibles sans payer, et aucune publicité plein écran ne s’affiche entre les parties.",
+      "de": "Koreanisches Schach mit allen traditionellen Regeln, von den Palastdiagonalen bis zum Bikjang, gegen den Computer in fünf Stufen, lebenslang kostenlos. Alle fünf Stufen sind ohne Bezahlen freigeschaltet, und zwischen den Partien erscheint keine Vollbildwerbung.",
+      "pt_BR": "Das linhas do palácio ao bikjang, com todas as regras tradicionais, contra o computador em cinco níveis, grátis para sempre. Os cinco níveis estão liberados sem pagar nada, e nenhum anúncio em tela cheia aparece entre as partidas.",
+      "ru": "От диагоналей дворца до бикчана, со всеми традиционными правилами, против компьютера на пяти уровнях, бесплатно навсегда. Все пять уровней открыты без оплаты, а между партиями не появляется полноэкранная реклама.",
+      "it": "Gli scacchi coreani con tutte le regole tradizionali, dalle diagonali del palazzo al bikjang, contro il computer a cinque livelli, gratis per sempre. Tutti e cinque i livelli sono disponibili senza pagare, e tra una partita e l'altra non compare pubblicità a schermo intero.",
+      "tr": "Saray çizgilerinden bikjang'a kadar tüm geleneksel kurallarıyla Kore satrancı, beş seviyeli bilgisayara karşı, ömür boyu ücretsiz. Beş seviyenin hepsi ödeme yapmadan açık ve oyunlar arasında tam ekran reklam çıkmaz.",
+      "id": "Catur Korea dengan semua aturan tradisional, dari garis diagonal istana sampai bikjang, melawan komputer di lima level, gratis selamanya. Kelima level terbuka tanpa bayar, dan iklan layar penuh tidak muncul di antara permainan.",
+      "vi": "Cờ tướng Hàn Quốc với đầy đủ luật truyền thống, từ đường chéo trong cung đến bikjang, đấu với máy ở năm cấp độ, miễn phí trọn đời. Cả năm cấp độ đều mở sẵn mà không cần trả tiền, và giữa các ván không hiện quảng cáo toàn màn hình.",
+      "th": "กติกาดั้งเดิมครบ ตั้งแต่เส้นทแยงในวังจนถึงบิกจัง เล่นกับคอมพิวเตอร์ 5 ระดับ ฟรีตลอดชีวิต ทั้ง 5 ระดับเปิดให้เล่นได้โดยไม่ต้องจ่ายเงิน และไม่มีการแสดงโฆษณาเต็มจอคั่นระหว่างกระดาน",
+      "ar": "الشطرنج الكوري بقواعده التقليدية كلها، من خطوط القصر إلى بيكجانغ، ضد الكمبيوتر بخمسة مستويات، مجانًا مدى الحياة. المستويات الخمسة كلها متاحة دون دفع، ولا تظهر إعلانات بملء الشاشة بين المباريات."
     }
   },
   "features": {
