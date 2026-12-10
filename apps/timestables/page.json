@@ -93,7 +93,7 @@
       "구구단 외우기: 단 전체를 한눈에 보여 줘요",
       "설정과 단별 학습 현황은 보호자 확인 뒤에",
       "진행 기록은 기기와 가족의 iCloud에만 저장",
-      "가입 없음, 오프라인 플레이"
+      "계정 필요 없음, 오프라인 플레이"
     ],
     "en": [
       "Two modes: 9×9 (tables 2 to 9) and 19×19 (tables 2 to 19) for advanced kids",
@@ -104,7 +104,7 @@
       "Learn the table: the whole table on one screen",
       "Settings and progress per table behind a parent check",
       "Progress stays on the device and your family’s own iCloud",
-      "No sign-up, plays offline"
+      "No account needed, plays offline"
     ],
     "ja": [
       "2つのモード：9×9（2〜9の段）と、得意な子のための19×19（2〜19の段）",
@@ -115,7 +115,7 @@
       "九九をおぼえる：段全体をひと目で表示",
       "設定と段ごとの学習の進み具合は保護者確認の先にあります",
       "進み具合は端末とご家族のiCloudにだけ保存",
-      "登録不要、オフラインでプレイ可能"
+      "アカウント不要、オフラインでプレイ可能"
     ],
     "zh_CN": [
       "两种模式：9×9（2 到 9 的乘法）和给进阶孩子的 19×19（2 到 19 的乘法）",
@@ -126,7 +126,7 @@
       "学乘法表：整张表一屏看全",
       "设置和各乘法表的学习进度都需要先通过家长验证",
       "学习进度只保存在设备和你家人自己的 iCloud 中",
-      "无需注册，离线可玩"
+      "无需账号，离线可玩"
     ],
     "zh_TW": [
       "兩種模式：9×9（2 到 9 的乘法）和給進階孩子的 19×19（2 到 19 的乘法）",
@@ -137,7 +137,7 @@
       "學乘法表：整張表一次看完",
       "設定和各乘法表的學習進度需先通過家長驗證",
       "進度只儲存在裝置與你家人自己的 iCloud",
-      "不需註冊，可離線遊玩"
+      "不需帳號，可離線遊玩"
     ],
     "es": [
       "Dos modos: 9×9 (tablas del 2 al 9) y 19×19 (tablas del 2 al 19) para niños avanzados",
@@ -148,7 +148,7 @@
       "Aprender la tabla: la tabla entera en una pantalla",
       "Los ajustes y el progreso por tabla están tras una verificación para padres",
       "El progreso se queda en el dispositivo y en el iCloud de tu propia familia",
-      "Sin registro, funciona sin conexión"
+      "Sin cuenta, funciona sin conexión"
     ],
     "fr": [
       "Deux modes : 9×9 (tables de 2 à 9) et 19×19 (tables de 2 à 19) pour les enfants avancés",
@@ -159,7 +159,7 @@
       "Apprendre la table : toute la table sur un seul écran",
       "Réglages et progression par table protégés par un contrôle parental",
       "La progression reste sur l’appareil et dans l’iCloud de votre famille",
-      "Sans inscription, jeu hors ligne"
+      "Sans compte, jeu hors ligne"
     ],
     "de": [
       "Zwei Modi: 9×9 (Reihen 2 bis 9) und 19×19 (Reihen 2 bis 19) für fortgeschrittene Kinder",
@@ -170,7 +170,7 @@
       "Reihe lernen: die ganze Reihe auf einem Bildschirm",
       "Einstellungen und Fortschritt pro Reihe liegen hinter einer Elternabfrage",
       "Der Fortschritt bleibt auf dem Gerät und in der eigenen iCloud deiner Familie",
-      "Keine Anmeldung, spielbar ohne Internet"
+      "Kein Account nötig, spielbar ohne Internet"
     ],
     "pt_BR": [
       "Dois modos: 9×9 (tabuadas do 2 ao 9) e 19×19 (tabuadas do 2 ao 19) para crianças avançadas",
@@ -181,7 +181,7 @@
       "Aprender a tabuada: a tabuada inteira numa tela",
       "Configurações e progresso por tabuada ficam atrás de uma verificação para pais",
       "O progresso fica no aparelho e no iCloud da sua própria família",
-      "Sem cadastro, funciona offline"
+      "Sem conta, funciona offline"
     ],
     "ru": [
       "Два режима: 9×9 (на 2–9) и 19×19 (на 2–19) для продвинутых детей",
@@ -192,7 +192,7 @@
       "«Учить таблицу»: вся таблица на одном экране",
       "Настройки и прогресс по каждому числу защищены родительским контролем",
       "Прогресс хранится на устройстве и в личном iCloud вашей семьи",
-      "Без регистрации, работает офлайн"
+      "Без аккаунта, работает офлайн"
     ],
     "it": [
       "Due modalità: 9×9 (tabelline dal 2 al 9) e 19×19 (dal 2 al 19) per i bambini più bravi",
@@ -203,7 +203,7 @@
       "Impara la tabellina: tutta la tabellina in una schermata",
       "Impostazioni e progressi per tabellina sono protetti da un controllo per genitori",
       "I progressi restano sul dispositivo e nell'iCloud della tua famiglia",
-      "Nessuna registrazione, funziona offline"
+      "Nessun account, funziona offline"
     ],
     "tr": [
       "İki mod: 9×9 (2'den 9'a kadar) ve ileri düzey çocuklar için 19×19 (2'den 19'a kadar)",
@@ -214,7 +214,7 @@
       "Tabloyu öğren: tablonun tamamı tek ekranda",
       "Ayarlar ve sayı başına ilerleme ebeveyn doğrulamasının arkasında",
       "İlerleme cihazda ve ailenizin kendi iCloud'unda kalır",
-      "Kayıt gerekmez, çevrimdışı oynanır"
+      "Hesap gerekmez, çevrimdışı oynanır"
     ],
     "id": [
       "Dua mode: 9×9 (perkalian 2 sampai 9) dan 19×19 (perkalian 2 sampai 19) untuk anak yang sudah mahir",
@@ -225,7 +225,7 @@
       "Hafalkan perkalian: seluruh tabel dalam satu layar",
       "Pengaturan dan kemajuan per perkalian ada di balik verifikasi orang tua",
       "Kemajuan hanya tersimpan di perangkat dan iCloud keluarga Anda sendiri",
-      "Tanpa pendaftaran, bisa dimainkan offline"
+      "Tanpa akun, bisa dimainkan offline"
     ],
     "vi": [
       "Hai chế độ: 9×9 (bảng 2 đến 9) và 19×19 (bảng 2 đến 19) cho bé đã giỏi",
@@ -236,7 +236,7 @@
       "Học thuộc bảng: cả bảng trên một màn hình",
       "Cài đặt và tiến độ từng bảng nằm sau bước xác nhận của phụ huynh",
       "Tiến trình chỉ lưu trên thiết bị và iCloud riêng của gia đình bạn",
-      "Không cần đăng ký, chơi không cần mạng"
+      "Không cần tài khoản, chơi không cần mạng"
     ],
     "th": [
       "สองโหมด: 9×9 (แม่ 2 ถึง 9) และ 19×19 (แม่ 2 ถึง 19) สำหรับเด็กที่เก่งแล้ว",
@@ -247,7 +247,7 @@
       "ท่องสูตรคูณ: ดูทั้งแม่ได้ในหน้าจอเดียว",
       "การตั้งค่าและความคืบหน้าของแต่ละแม่ อยู่หลังการยืนยันผู้ปกครอง",
       "ความคืบหน้าเก็บไว้ในอุปกรณ์และ iCloud ของครอบครัวคุณเท่านั้น",
-      "ไม่ต้องสมัครสมาชิก เล่นออฟไลน์ได้"
+      "ไม่ต้องมีบัญชี เล่นออฟไลน์ได้"
     ],
     "ar": [
       "وضعان: 9×9 (جداول 2 إلى 9) و19×19 (جداول 2 إلى 19) للأطفال المتقدمين",
@@ -258,7 +258,7 @@
       "احفظ الجدول: الجدول كاملًا في شاشة واحدة",
       "الإعدادات والتقدم في كل جدول خلف بوابة تحقق للوالدين",
       "يبقى التقدم على الجهاز وفي iCloud الخاص بعائلتك",
-      "دون تسجيل، يعمل دون اتصال بالإنترنت"
+      "دون حساب، يعمل دون اتصال بالإنترنت"
     ]
   },
   "note": {

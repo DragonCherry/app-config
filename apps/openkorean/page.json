@@ -93,7 +93,7 @@
       "레벨 테스트와 티어: 짧은 테스트로 내 수준을 찾고, 브론즈에서 다이아몬드까지 오르며 배지와 연속 기록을 모아요",
       "16개 언어: 앱 화면, 단어 뜻, 문법 설명을 학습자의 언어로 볼 수 있어요",
       "iCloud 동기화: 진도는 기기에 저장되고 내 iCloud로 동기화돼요",
-      "회원가입도 결제도 없이 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
+      "계정도 결제도 없이 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
     ],
     "en": [
       "One path, step by step: Hangul first, then levels 1 to 6 and a fluency stage, 140 units with clear can-do goals",
@@ -104,7 +104,7 @@
       "Level test and tiers: find your level with a short test, then climb from Bronze to Diamond with badges and streaks",
       "16 languages: the app, meanings and grammar explanations in your language",
       "iCloud sync: progress is saved on your device and synced with your own iCloud",
-      "No sign-up, no payment, free for life (a small banner may appear to help keep the app running)"
+      "No account needed, no payment, free for life (a small banner may appear to help keep the app running)"
     ],
     "ja": [
       "ひとつの道を一歩ずつ：ハングルから1〜6級、そして「流暢」ステージまで全140課。課ごとに「何ができるようになるか」の目標がはっきりしています",
@@ -115,7 +115,7 @@
       "レベルテストとティア：短いテストで実力を測り、ブロンズからダイヤモンドへ。バッジと連続記録も",
       "16言語に対応：アプリの表示、単語の意味、文法の説明をあなたの言語で",
       "iCloudで同期：学習データは端末に保存され、ご自身のiCloudで同期されます",
-      "登録も支払いも不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
+      "アカウントも支払いも不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
     ],
     "zh_CN": [
       "一条路线，循序渐进：先学韩文字母，再从1级到6级，最后进入流利阶段，共140课，每课都有清楚的能力目标",
@@ -126,7 +126,7 @@
       "水平测试与段位：用简短测试找到你的水平，从青铜一路升到钻石，还有徽章和连续打卡",
       "支持16种语言：App 界面、单词释义和语法讲解都能用你的语言查看",
       "iCloud 同步：学习进度保存在设备上，并通过你自己的 iCloud 同步",
-      "无需注册，无需付费，永久免费（为维持运营，可能会出现小小的横幅）"
+      "无需账号，无需付费，永久免费（为维持运营，可能会出现小小的横幅）"
     ],
     "zh_TW": [
       "一條路線，循序漸進：先學韓文字母，再從1級到6級，最後進入流利階段，共140課，每課都有清楚的能力目標",
@@ -137,7 +137,7 @@
       "程度測驗與段位：用簡短測驗找到你的程度，從青銅一路升到鑽石，還有徽章和連續紀錄",
       "支援16種語言：App 介面、單字解釋和文法說明都能用你的語言查看",
       "iCloud 同步：學習進度儲存在裝置上，並透過你自己的 iCloud 同步",
-      "不需註冊、不用付費，終身免費（為維持營運，可能會出現小型橫幅）"
+      "不需帳號、不用付費，終身免費（為維持營運，可能會出現小型橫幅）"
     ],
     "es": [
       "Un solo camino, paso a paso: primero el hangul, luego los niveles 1 a 6 y una etapa de fluidez, 140 unidades con objetivos claros",
@@ -148,7 +148,7 @@
       "Prueba de nivel y rangos: encuentra tu nivel con una prueba corta y sube de Bronce a Diamante con medallas y rachas",
       "16 idiomas: la app, los significados y las explicaciones de gramática en tu idioma",
       "Sincronización con iCloud: tu progreso se guarda en tu dispositivo y se sincroniza con tu propio iCloud",
-      "Sin registro, sin pagos, gratis de por vida (puede aparecer un pequeño banner para ayudar a mantener la app)"
+      "Sin cuenta, sin pagos, gratis de por vida (puede aparecer un pequeño banner para ayudar a mantener la app)"
     ],
     "fr": [
       "Un seul parcours, pas à pas : d'abord le hangeul, puis les niveaux 1 à 6 et une étape d'aisance, 140 unités aux objectifs clairs",
@@ -159,7 +159,7 @@
       "Test de niveau et rangs : trouvez votre niveau grâce à un court test, puis grimpez de Bronze à Diamant avec badges et séries",
       "16 langues : l'appli, le sens des mots et les explications de grammaire dans votre langue",
       "Synchronisation iCloud : votre progression est enregistrée sur votre appareil et synchronisée avec votre propre iCloud",
-      "Sans inscription, sans paiement, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’appli)"
+      "Sans compte, sans paiement, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’appli)"
     ],
     "de": [
       "Ein Weg, Schritt für Schritt: zuerst Hangul, dann die Stufen 1 bis 6 und eine Stufe für flüssiges Sprechen, 140 Lektionen mit klaren Zielen",
@@ -170,7 +170,7 @@
       "Einstufungstest und Ränge: Finde mit einem kurzen Test dein Niveau und steig von Bronze bis Diamant auf, mit Abzeichen und Serien",
       "16 Sprachen: App, Bedeutungen und Grammatikerklärungen in deiner Sprache",
       "iCloud-Synchronisierung: Dein Fortschritt wird auf deinem Gerät gespeichert und mit deiner eigenen iCloud synchronisiert",
-      "Keine Anmeldung, keine Zahlung, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
+      "Kein Account, keine Zahlung, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
     ],
     "pt_BR": [
       "Um só caminho, passo a passo: primeiro o hangul, depois os níveis 1 a 6 e uma etapa de fluência, 140 unidades com metas claras",
@@ -181,7 +181,7 @@
       "Teste de nível e ranks: descubra seu nível com um teste rápido e suba do Bronze ao Diamante com medalhas e sequências",
       "16 idiomas: o app, os significados e as explicações de gramática no seu idioma",
       "Sincronização com o iCloud: seu progresso fica salvo no aparelho e é sincronizado com o seu próprio iCloud",
-      "Sem cadastro, sem pagamento, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
+      "Sem conta, sem pagamento, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
     ],
     "ru": [
       "Один путь, шаг за шагом: сначала хангыль, затем уровни с 1-го по 6-й и этап свободной речи, 140 уроков с понятными целями",
@@ -192,7 +192,7 @@
       "Тест уровня и ранги: определите уровень коротким тестом и поднимайтесь от Бронзы до Алмаза, собирая значки и серии",
       "16 языков: приложение, значения слов и объяснения грамматики на вашем языке",
       "Синхронизация с iCloud: прогресс сохраняется на устройстве и синхронизируется через ваш собственный iCloud",
-      "Без регистрации и оплаты, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
+      "Без аккаунта и оплаты, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
     ],
     "it": [
       "Un solo percorso, passo dopo passo: prima l'hangul, poi i livelli da 1 a 6 e una fase di scioltezza, 140 unità con obiettivi chiari",
@@ -203,7 +203,7 @@
       "Test di livello e gradi: trova il tuo livello con un breve test e sali da Bronzo a Diamante con badge e serie",
       "16 lingue: l'app, i significati e le spiegazioni di grammatica nella tua lingua",
       "Sincronizzazione iCloud: i tuoi progressi sono salvati sul dispositivo e sincronizzati con il tuo iCloud",
-      "Nessuna registrazione, nessun pagamento, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
+      "Nessun account, nessun pagamento, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
     ],
     "tr": [
       "Tek yol, adım adım: önce Hangul, sonra 1'den 6'ya seviyeler ve akıcılık aşaması, net hedefleri olan 140 ünite",
@@ -214,7 +214,7 @@
       "Seviye testi ve kademeler: kısa bir testle seviyeni bul, rozetler ve serilerle Bronz'dan Elmas'a yüksel",
       "16 dil: uygulama, kelime anlamları ve gramer açıklamaları senin dilinde",
       "iCloud eşitleme: ilerlemen cihazında kaydedilir ve kendi iCloud hesabınla eşitlenir",
-      "Kayıt yok, ödeme yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
+      "Hesap yok, ödeme yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
     ],
     "id": [
       "Satu jalur, selangkah demi selangkah: Hangul dulu, lalu level 1 sampai 6 dan tahap lancar, 140 unit dengan target yang jelas",
@@ -225,7 +225,7 @@
       "Tes level dan peringkat: temukan levelmu lewat tes singkat, lalu naik dari Perunggu sampai Berlian dengan lencana dan streak",
       "16 bahasa: aplikasi, arti kata, dan penjelasan tata bahasa dalam bahasamu",
       "Sinkron iCloud: progresmu tersimpan di perangkat dan disinkronkan dengan iCloud milikmu sendiri",
-      "Tanpa pendaftaran, tanpa pembayaran, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
+      "Tanpa akun, tanpa pembayaran, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
     ],
     "vi": [
       "Một lộ trình, từng bước một: Hangul trước, rồi cấp 1 đến cấp 6 và giai đoạn thành thạo, 140 bài với mục tiêu rõ ràng",
@@ -236,7 +236,7 @@
       "Kiểm tra trình độ và cấp bậc: tìm trình độ bằng một bài kiểm tra ngắn, rồi leo từ Đồng lên Kim cương với huy hiệu và chuỗi ngày học",
       "16 ngôn ngữ: ứng dụng, nghĩa của từ và giải thích ngữ pháp bằng ngôn ngữ của bạn",
       "Đồng bộ iCloud: tiến độ được lưu trên thiết bị và đồng bộ qua iCloud của chính bạn",
-      "Không cần đăng ký, không cần thanh toán, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
+      "Không cần tài khoản, không cần thanh toán, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
     ],
     "th": [
       "เส้นทางเดียว ทีละขั้น: เริ่มจากฮันกึล แล้วไต่ระดับ 1 ถึง 6 และขั้นพูดคล่อง รวม 140 บทเรียนที่มีเป้าหมายชัดเจน",
@@ -247,7 +247,7 @@
       "แบบทดสอบวัดระดับและแรงก์: หาระดับของคุณด้วยแบบทดสอบสั้นๆ แล้วไต่จากบรอนซ์ถึงไดมอนด์ พร้อมเหรียญตราและสถิติต่อเนื่อง",
       "16 ภาษา: หน้าแอป ความหมายของคำ และคำอธิบายไวยากรณ์เป็นภาษาของคุณ",
       "ซิงค์ iCloud: ความคืบหน้าจะบันทึกไว้ในเครื่องและซิงค์ผ่าน iCloud ของคุณเอง",
-      "ไม่ต้องสมัครสมาชิก ไม่ต้องจ่ายเงิน ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
+      "ไม่ต้องมีบัญชี ไม่ต้องจ่ายเงิน ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
     ],
     "ar": [
       "مسار واحد، خطوة بخطوة: الهانغول أولًا، ثم المستويات من 1 إلى 6 ومرحلة الطلاقة، 140 وحدة بأهداف واضحة",
@@ -258,7 +258,7 @@
       "اختبار المستوى والرتب: اعرف مستواك باختبار قصير، ثم اصعد من البرونزي إلى الماسي مع الأوسمة والأيام المتتالية",
       "16 لغة: التطبيق ومعاني الكلمات وشروح القواعد بلغتك",
       "مزامنة iCloud: يُحفظ تقدّمك على جهازك ويُزامَن مع حساب iCloud الخاص بك",
-      "دون تسجيل أو دفع، ومجاني مدى الحياة (قد يظهر شريط إعلاني صغير للمساعدة في استمرار التطبيق)"
+      "دون حساب أو دفع، ومجاني مدى الحياة (قد يظهر شريط إعلاني صغير للمساعدة في استمرار التطبيق)"
     ]
   },
   "note": {
