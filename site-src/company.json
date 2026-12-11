@@ -363,7 +363,7 @@
         "th": "YouTube",
         "ar": "YouTube"
       },
-      "url": "https://www.youtube.com/channel/UC5YpfiXsCoeuLBpCH1pnZEg"
+      "url": "https://www.youtube.com/@KVApps"
     },
     {
       "name": {
@@ -384,7 +384,7 @@
         "th": "Instagram",
         "ar": "Instagram"
       },
-      "url": "https://www.instagram.com/konggremlin/"
+      "url": "https://www.instagram.com/kong.villain/"
     },
     {
       "name": {
@@ -405,49 +405,7 @@
         "th": "Naver Blog (ภาษาเกาหลี)",
         "ar": "مدونة Naver (بالكورية)"
       },
-      "url": "https://blog.naver.com/firedreamer"
-    },
-    {
-      "name": {
-        "ko": "네이버 클립",
-        "en": "Naver Clip (Korean)",
-        "ja": "Naver クリップ（韓国語）",
-        "zh_CN": "Naver Clip（韩语）",
-        "zh_TW": "Naver Clip（韓語）",
-        "es": "Naver Clip (en coreano)",
-        "fr": "Naver Clip (en coréen)",
-        "de": "Naver Clip (Koreanisch)",
-        "pt_BR": "Naver Clip (em coreano)",
-        "ru": "Naver Clip (на корейском)",
-        "it": "Naver Clip (in coreano)",
-        "tr": "Naver Clip (Korece)",
-        "id": "Naver Clip (bahasa Korea)",
-        "vi": "Naver Clip (tiếng Hàn)",
-        "th": "Naver Clip (ภาษาเกาหลี)",
-        "ar": "Naver Clip (بالكورية)"
-      },
-      "url": "https://clip.naver.com/@kongvillain"
-    },
-    {
-      "name": {
-        "ko": "워드프레스 (영문)",
-        "en": "WordPress",
-        "ja": "WordPress（英語）",
-        "zh_CN": "WordPress（英语）",
-        "zh_TW": "WordPress（英語）",
-        "es": "WordPress (en inglés)",
-        "fr": "WordPress (en anglais)",
-        "de": "WordPress (Englisch)",
-        "pt_BR": "WordPress (em inglês)",
-        "ru": "WordPress (на английском)",
-        "it": "WordPress (in inglese)",
-        "tr": "WordPress (İngilizce)",
-        "id": "WordPress (bahasa Inggris)",
-        "vi": "WordPress (tiếng Anh)",
-        "th": "WordPress (ภาษาอังกฤษ)",
-        "ar": "WordPress (بالإنجليزية)"
-      },
-      "url": "https://kongvillain.wordpress.com"
+      "url": "https://blog.naver.com/kongvillain"
     }
   ]
 }
