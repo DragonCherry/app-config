@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "appId": "sudoku",
-  "updatedAt": "2026-12-07T10:00:00Z",
+  "updatedAt": "2026-12-12T00:00:00Z",
   "minSupportedVersion": "0.1.0",
   "latestVersion": "0.1.0",
   "storeUrls": {},
   "features": {},
   "ads": {
-    "enabled": false,
-    "bannerEnabled": false,
+    "enabled": true,
+    "bannerEnabled": true,
     "interstitialEveryNGames": 0,
     "interstitialMinIntervalSec": 180,
     "rewardedEnabled": false,
