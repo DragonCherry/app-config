@@ -65,22 +65,22 @@
       "ar": "هل تظن أن الشطرنج صعب؟"
     },
     "intro": {
-      "ko": "갈 수 있는 칸이 보이고 힌트와 무르기도 있어서, 처음 두는 사람도 온 가족이 평생 무료로 즐겨요.",
-      "en": "Possible moves are shown, and hints and take-backs are there when you need them, so the whole family can play, even first-timers, free for life.",
-      "ja": "動かせるマスが見えて、ヒントも「待った」もあるから、初めての人も家族みんなでずっと無料で楽しめます。",
-      "zh_CN": "能走的格子一目了然，还有提示和悔棋，新手也能全家一起玩，永久免费。",
-      "zh_TW": "可走的位置一目了然，還有提示和悔棋，第一次下棋的人也能全家一起玩，終身免費。",
-      "es": "Se ven las casillas posibles y hay pistas y deshacer cuando los necesites, así que toda la familia, incluso quien juega por primera vez, disfruta gratis de por vida.",
-      "fr": "Les coups possibles sont indiqués, avec indices et annulation du coup en cas de besoin : toute la famille peut jouer, même les débutants, gratuit à vie.",
-      "de": "Mögliche Züge werden angezeigt, Tipps und Zurücknehmen gibt es bei Bedarf dazu: So kann die ganze Familie spielen, auch Anfänger, lebenslang kostenlos.",
-      "pt_BR": "As jogadas possíveis aparecem no tabuleiro, e há dicas e a opção de desfazer, então a família toda joga de graça para sempre, até quem nunca jogou.",
-      "ru": "Доступные ходы подсвечиваются, а подсказки и отмена хода всегда под рукой, поэтому играть можно всей семьёй, даже новичкам, и всё это бесплатно навсегда.",
-      "it": "Le mosse possibili sono evidenziate e, quando servono, ci sono suggerimenti e la possibilità di annullare la mossa, così tutta la famiglia può giocare gratis per sempre, anche chi inizia ora.",
-      "tr": "Yapılabilecek hamleler gösterilir, gerektiğinde ipucu ve geri alma da vardır; böylece ilk kez oynayanlar dahil tüm aile ömür boyu ücretsiz oynayabilir.",
-      "id": "Langkah yang bisa diambil ditampilkan, plus ada petunjuk dan batalkan langkah saat dibutuhkan, jadi seluruh keluarga, bahkan pemula, bisa bermain gratis selamanya.",
-      "vi": "Ứng dụng hiển thị các nước đi hợp lệ, lại có gợi ý và hoàn tác khi cần, nên cả gia đình, kể cả người mới chơi, đều có thể chơi miễn phí trọn đời.",
-      "th": "เห็นช่องที่เดินได้ มีคำใบ้และย้อนตาให้ ทั้งครอบครัวจึงเล่นได้ฟรีตลอดชีวิต แม้เป็นมือใหม่",
-      "ar": "ترى النقلات الممكنة، ومعك التلميحات والتراجع، فتلعب العائلة كلها حتى المبتدئون، مجانًا مدى الحياة."
+      "ko": "갈 수 있는 칸이 보이고 힌트와 무르기도 있어서, 처음 두는 사람도 온 가족이 평생 무료로 즐겨요. 끝까지 두어도 결제 유도도, 판 사이 전면 광고도 없어요.",
+      "en": "Possible moves are shown, and hints and take-backs are there when you need them, so the whole family can play, even first-timers, free for life. However far you play, there are no payment prompts and no full-screen ads between games.",
+      "ja": "動かせるマスが見えて、ヒントも「待った」もあるから、初めての人も家族みんなでずっと無料で楽しめます。最後まで指しても、課金の誘導も、対局の合間の全画面広告もありません。",
+      "zh_CN": "能走的格子一目了然，还有提示和悔棋，新手也能全家一起玩，永久免费。一直下到最后，也没有付费诱导，对局之间也没有全屏广告。",
+      "zh_TW": "可走的位置一目了然，還有提示和悔棋，第一次下棋的人也能全家一起玩，終身免費。一路下到最後，都沒有付費誘導，對局之間也沒有全螢幕廣告。",
+      "es": "Se ven las casillas posibles y hay pistas y deshacer cuando los necesites, así que toda la familia, incluso quien juega por primera vez, disfruta gratis de por vida. Por mucho que juegues, no hay invitaciones a pagar ni anuncios a pantalla completa entre partidas.",
+      "fr": "Les coups possibles sont indiqués, avec indices et annulation du coup en cas de besoin : toute la famille peut jouer, même les débutants, gratuit à vie. Jouez aussi longtemps que vous voulez : ni incitation à payer, ni publicité plein écran entre les parties.",
+      "de": "Mögliche Züge werden angezeigt, Tipps und Zurücknehmen gibt es bei Bedarf dazu: So kann die ganze Familie spielen, auch Anfänger, lebenslang kostenlos. Egal wie lange du spielst: keine Kaufaufforderungen und keine Vollbildwerbung zwischen den Partien.",
+      "pt_BR": "As jogadas possíveis aparecem no tabuleiro, e há dicas e a opção de desfazer, então a família toda joga de graça para sempre, até quem nunca jogou. Jogue o quanto quiser: não há pedidos de pagamento nem anúncios em tela cheia entre as partidas.",
+      "ru": "Доступные ходы подсвечиваются, а подсказки и отмена хода всегда под рукой, поэтому играть можно всей семьёй, даже новичкам, и всё это бесплатно навсегда. Сколько бы вы ни играли, здесь нет ни навязывания покупок, ни полноэкранной рекламы между партиями.",
+      "it": "Le mosse possibili sono evidenziate e, quando servono, ci sono suggerimenti e la possibilità di annullare la mossa, così tutta la famiglia può giocare gratis per sempre, anche chi inizia ora. Gioca quanto vuoi: niente inviti a pagare né pubblicità a schermo intero tra una partita e l'altra.",
+      "tr": "Yapılabilecek hamleler gösterilir, gerektiğinde ipucu ve geri alma da vardır; böylece ilk kez oynayanlar dahil tüm aile ömür boyu ücretsiz oynayabilir. Sonuna kadar oynasanız da ne ödemeye yönlendirme ne de oyunlar arasında tam ekran reklam var.",
+      "id": "Langkah yang bisa diambil ditampilkan, plus ada petunjuk dan batalkan langkah saat dibutuhkan, jadi seluruh keluarga, bahkan pemula, bisa bermain gratis selamanya. Main sampai tuntas pun, tidak ada dorongan membayar maupun iklan layar penuh di antara permainan.",
+      "vi": "Ứng dụng hiển thị các nước đi hợp lệ, lại có gợi ý và hoàn tác khi cần, nên cả gia đình, kể cả người mới chơi, đều có thể chơi miễn phí trọn đời. Dù chơi đến cuối cũng không có lời mời trả tiền, giữa các ván cũng không có quảng cáo toàn màn hình.",
+      "th": "เห็นช่องที่เดินได้ มีคำใบ้และย้อนตาให้ ทั้งครอบครัวจึงเล่นได้ฟรีตลอดชีวิต แม้เป็นมือใหม่ เล่นไปจนจบก็ไม่มีการชวนให้จ่ายเงิน และไม่มีการแสดงโฆษณาเต็มจอคั่นระหว่างเกม",
+      "ar": "ترى النقلات الممكنة، ومعك التلميحات والتراجع، فتلعب العائلة كلها حتى المبتدئون، مجانًا مدى الحياة. مهما لعبت، لا توجد مطالبات بالدفع، ولا تظهر إعلانات بملء الشاشة بين المباريات."
     }
   },
   "features": {

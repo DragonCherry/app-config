@@ -38,22 +38,22 @@
     "ar": "نصنع محتوى إعلاميًا وبرمجيات"
   },
   "intro": {
-    "ko": "어려운 경제·생활 정보를 쉽게 풀어내는 콘텐츠와, 누구나 공평하게 배울 수 있는 앱을 만듭니다.",
-    "en": "We make content that explains complex economic and everyday information simply, and apps that give everyone a fair chance to learn.",
-    "ja": "難しい経済・生活情報をやさしく解きほぐすコンテンツと、誰もが公平に学べるアプリを作っています。",
-    "zh_CN": "我们制作把复杂的经济和生活信息讲得通俗易懂的内容，也开发让每个人都能公平学习的应用。",
-    "zh_TW": "我們製作把複雜的經濟與生活資訊說得簡單易懂的內容，也開發讓每個人都能公平學習的 App。",
-    "es": "Creamos contenido que explica de forma sencilla información compleja sobre economía y vida cotidiana, y apps con las que todos tienen las mismas oportunidades de aprender.",
-    "fr": "Nous créons des contenus qui expliquent simplement des informations complexes sur l’économie et la vie quotidienne, et des applis qui donnent à chacun les mêmes chances d’apprendre.",
-    "de": "Wir machen Inhalte, die komplizierte Informationen zu Wirtschaft und Alltag einfach erklären, und Apps, mit denen alle die gleichen Lernchancen haben.",
-    "pt_BR": "Criamos conteúdo que explica de forma simples informações complicadas de economia e do dia a dia, e apps para que todos tenham as mesmas chances de aprender.",
-    "ru": "Мы делаем контент, который просто объясняет сложную экономическую и повседневную информацию, и приложения, где каждый может учиться на равных.",
-    "it": "Realizziamo contenuti che spiegano in modo semplice temi complessi di economia e vita quotidiana, e app con cui tutti possono imparare ad armi pari.",
-    "tr": "Karmaşık ekonomi ve günlük yaşam bilgilerini kolayca anlatan içerikler ve herkesin eşit şekilde öğrenebileceği uygulamalar yapıyoruz.",
-    "id": "Kami membuat konten yang menjelaskan informasi ekonomi dan kehidupan sehari-hari yang rumit dengan mudah, serta aplikasi yang memberi semua orang kesempatan belajar yang adil.",
-    "vi": "Chúng tôi làm nội dung giải thích dễ hiểu các thông tin kinh tế và đời sống phức tạp, cùng các ứng dụng giúp mọi người đều có cơ hội học tập công bằng.",
-    "th": "เราสร้างคอนเทนต์ที่อธิบายข้อมูลเศรษฐกิจและชีวิตประจำวันที่ซับซ้อนให้ง่ายขึ้น และแอปที่ทุกคนเรียนรู้ได้อย่างเท่าเทียม",
-    "ar": "نصنع محتوى يشرح المعلومات الاقتصادية والحياتية المعقدة بأسلوب بسيط، وتطبيقات تمنح الجميع فرصة عادلة للتعلّم."
+    "ko": "어려운 경제·생활 정보를 쉽게 풀어내는 콘텐츠와, 결제 유도 없이 내 아이부터 어른까지 배움을 나누는 앱을 만듭니다.",
+    "en": "We make content that explains complex economic and everyday information simply, and apps that share learning with everyone, from our own kids to adults, with no payment prompts.",
+    "ja": "難しい経済・生活情報をやさしく解きほぐすコンテンツと、課金を促すことなく、わが子から大人まで学びを分かち合えるアプリを作っています。",
+    "zh_CN": "我们制作把复杂的经济和生活信息讲得通俗易懂的内容，也开发不诱导付费、从自家孩子到大人都能一起学习的应用。",
+    "zh_TW": "我們製作把複雜的經濟與生活資訊說得簡單易懂的內容，也開發不誘導付費、從自家孩子到大人都能一起學習的 App。",
+    "es": "Creamos contenido que explica de forma sencilla información compleja sobre economía y vida cotidiana, y apps que comparten el aprendizaje con todos, desde nuestros propios hijos hasta los adultos, sin invitaciones a pagar.",
+    "fr": "Nous créons des contenus qui expliquent simplement des informations complexes sur l’économie et la vie quotidienne, et des applis qui partagent l’apprentissage avec tous, de nos propres enfants aux adultes, sans incitation à payer.",
+    "de": "Wir machen Inhalte, die komplizierte Informationen zu Wirtschaft und Alltag einfach erklären, und Apps, die das Lernen mit allen teilen, von unseren eigenen Kindern bis zu Erwachsenen, ohne Kaufaufforderungen.",
+    "pt_BR": "Criamos conteúdo que explica de forma simples informações complicadas de economia e do dia a dia, e apps que compartilham o aprendizado com todos, dos nossos próprios filhos aos adultos, sem pedidos de pagamento.",
+    "ru": "Мы делаем контент, который просто объясняет сложную экономическую и повседневную информацию, и приложения, которые делятся знаниями со всеми, от наших собственных детей до взрослых, без навязывания покупок.",
+    "it": "Realizziamo contenuti che spiegano in modo semplice temi complessi di economia e vita quotidiana, e app che condividono l'apprendimento con tutti, dai nostri figli agli adulti, senza inviti a pagare.",
+    "tr": "Karmaşık ekonomi ve günlük yaşam bilgilerini kolayca anlatan içerikler ve ödemeye yönlendirmeden, kendi çocuğumuzdan yetişkinlere kadar herkesle öğrenmeyi paylaşan uygulamalar yapıyoruz.",
+    "id": "Kami membuat konten yang menjelaskan informasi ekonomi dan kehidupan sehari-hari yang rumit dengan mudah, serta aplikasi yang berbagi ilmu dengan semua orang, dari anak kami sendiri hingga orang dewasa, tanpa dorongan untuk membayar.",
+    "vi": "Chúng tôi làm nội dung giải thích dễ hiểu các thông tin kinh tế và đời sống phức tạp, cùng các ứng dụng chia sẻ việc học với mọi người, từ chính con mình đến người lớn, mà không thúc ép trả tiền.",
+    "th": "เราสร้างคอนเทนต์ที่อธิบายข้อมูลเศรษฐกิจและชีวิตประจำวันที่ซับซ้อนให้ง่ายขึ้น และแอปที่แบ่งปันการเรียนรู้ให้ทุกคน ตั้งแต่ลูกของเราเองจนถึงผู้ใหญ่ โดยไม่ชักชวนให้จ่ายเงิน",
+    "ar": "نصنع محتوى يشرح المعلومات الاقتصادية والحياتية المعقدة بأسلوب بسيط، وتطبيقات تشارك التعلّم مع الجميع، من أطفالنا إلى الكبار، دون مطالبات بالدفع."
   },
   "workTitle": {
     "ko": "하는 일",
@@ -134,22 +134,22 @@
         "ar": "تطوير البرمجيات"
       },
       "body": {
-        "ko": "iPhone·iPad용 교육 앱과 보드게임을 만듭니다. 모든 앱은 평생 무료입니다.",
-        "en": "We make learning apps and board games for iPhone and iPad. All our apps are free for life.",
-        "ja": "iPhone・iPad向けの学習アプリとボードゲームを作っています。すべてのアプリはずっと無料です。",
-        "zh_CN": "我们开发适用于 iPhone 和 iPad 的学习应用与棋盘游戏。所有应用都永久免费。",
-        "zh_TW": "我們開發適用於 iPhone 和 iPad 的學習 App 與棋盤遊戲。所有 App 都永久免費。",
-        "es": "Creamos para iPhone y iPad apps educativas y juegos de mesa. Todas nuestras apps son gratis para siempre.",
-        "fr": "Nous créons pour iPhone et iPad des applis éducatives et des jeux de société. Toutes nos applis sont gratuites pour toujours.",
-        "de": "Wir entwickeln Lern-Apps und Brettspiele für iPhone und iPad. Alle unsere Apps sind für immer kostenlos.",
-        "pt_BR": "Criamos para iPhone e iPad apps educativos e jogos de tabuleiro. Todos os nossos apps são grátis para sempre.",
-        "ru": "Мы создаём обучающие приложения и настольные игры для iPhone и iPad. Все наши приложения бесплатны навсегда.",
-        "it": "Creiamo app didattiche e giochi da tavolo per iPhone e iPad. Tutte le nostre app sono gratis per sempre.",
-        "tr": "iPhone ve iPad için eğitim uygulamaları ve masa oyunları yapıyoruz. Tüm uygulamalarımız ömür boyu ücretsizdir.",
-        "id": "Kami membuat aplikasi belajar dan gim papan untuk iPhone dan iPad. Semua aplikasi kami gratis selamanya.",
-        "vi": "Chúng tôi làm ứng dụng học tập và trò chơi bàn cờ cho iPhone và iPad. Mọi ứng dụng đều miễn phí trọn đời.",
-        "th": "เราสร้างแอปเพื่อการเรียนรู้และบอร์ดเกมสำหรับ iPhone และ iPad แอปทั้งหมดฟรีตลอดชีวิต",
-        "ar": "نصنع تطبيقات تعليمية وألعاب لوحية لأجهزة iPhone وiPad. جميع تطبيقاتنا مجانية مدى الحياة."
+        "ko": "결제 유도 없이, 내 아이부터 어른까지 배움을 나누는 iPhone·iPad용 교육 앱과 보드게임을 만듭니다. 모든 앱은 평생 무료입니다.",
+        "en": "We make learning apps and board games for iPhone and iPad that share learning with everyone, from our own kids to adults, with no payment prompts. All our apps are free for life.",
+        "ja": "課金を促すことなく、わが子から大人まで学びを分かち合える、iPhone・iPad向けの学習アプリとボードゲームを作っています。すべてのアプリはずっと無料です。",
+        "zh_CN": "我们开发不诱导付费、从自家孩子到大人都能一起学习的 iPhone 和 iPad 学习应用与棋盘游戏。所有应用都永久免费。",
+        "zh_TW": "我們開發不誘導付費、從自家孩子到大人都能一起學習的 iPhone 和 iPad 學習 App 與棋盤遊戲。所有 App 都永久免費。",
+        "es": "Sin invitaciones a pagar, creamos para iPhone y iPad apps educativas y juegos de mesa que comparten el aprendizaje con todos, desde nuestros propios hijos hasta los adultos. Todas nuestras apps son gratis para siempre.",
+        "fr": "Sans incitation à payer, nous créons pour iPhone et iPad des applis éducatives et des jeux de société qui partagent l’apprentissage avec tous, de nos propres enfants aux adultes. Toutes nos applis sont gratuites pour toujours.",
+        "de": "Ohne Kaufaufforderungen entwickeln wir Lern-Apps und Brettspiele für iPhone und iPad, die das Lernen mit allen teilen, von unseren eigenen Kindern bis zu Erwachsenen. Alle unsere Apps sind für immer kostenlos.",
+        "pt_BR": "Sem pedidos de pagamento, criamos para iPhone e iPad apps educativos e jogos de tabuleiro que compartilham o aprendizado com todos, dos nossos próprios filhos aos adultos. Todos os nossos apps são grátis para sempre.",
+        "ru": "Без навязывания покупок мы создаём для iPhone и iPad обучающие приложения и настольные игры, которые делятся знаниями со всеми, от наших собственных детей до взрослых. Все наши приложения бесплатны навсегда.",
+        "it": "Senza inviti a pagare, creiamo app didattiche e giochi da tavolo per iPhone e iPad che condividono l'apprendimento con tutti, dai nostri figli agli adulti. Tutte le nostre app sono gratis per sempre.",
+        "tr": "Ödemeye yönlendirmeden, kendi çocuğumuzdan yetişkinlere kadar herkesle öğrenmeyi paylaşan iPhone ve iPad eğitim uygulamaları ve masa oyunları yapıyoruz. Tüm uygulamalarımız ömür boyu ücretsizdir.",
+        "id": "Tanpa dorongan untuk membayar, kami membuat aplikasi belajar dan gim papan untuk iPhone dan iPad yang berbagi ilmu dengan semua orang, dari anak kami sendiri hingga orang dewasa. Semua aplikasi kami gratis selamanya.",
+        "vi": "Không thúc ép trả tiền, chúng tôi làm ứng dụng học tập và trò chơi bàn cờ cho iPhone và iPad để chia sẻ việc học với mọi người, từ chính con mình đến người lớn. Mọi ứng dụng đều miễn phí trọn đời.",
+        "th": "เราสร้างแอปเพื่อการเรียนรู้และบอร์ดเกมสำหรับ iPhone และ iPad ที่แบ่งปันการเรียนรู้ให้ทุกคน ตั้งแต่ลูกของเราเองจนถึงผู้ใหญ่ โดยไม่ชักชวนให้จ่ายเงิน แอปทั้งหมดฟรีตลอดชีวิต",
+        "ar": "دون مطالبات بالدفع، نصنع تطبيقات تعليمية وألعابًا لوحية لأجهزة iPhone وiPad تشارك التعلّم مع الجميع، من أطفالنا إلى الكبار. جميع تطبيقاتنا مجانية مدى الحياة."
       }
     }
   ],
@@ -192,22 +192,22 @@
         "ar": "فرصة عادلة للتعلّم"
       },
       "body": {
-        "ko": "좋은 교육 앱을 무료로 드려, 누구에게나 같은 배움의 기회가 닿게 합니다.",
-        "en": "Good learning apps, free, so everyone has the same chance to learn.",
-        "ja": "すぐれた学習アプリを無料でお届けし、だれにでも同じ学びのチャンスを。",
-        "zh_CN": "好的学习应用免费提供，让每个人都有同样的学习机会。",
-        "zh_TW": "提供優質的免費學習 App，讓每個人都有同樣的學習機會。",
-        "es": "Buenas apps educativas, gratis, para que todos tengan la misma oportunidad de aprender.",
-        "fr": "De bonnes applis éducatives, gratuites, pour que chacun ait la même chance d’apprendre.",
-        "de": "Gute Lern-Apps, kostenlos, damit alle die gleiche Chance zu lernen haben.",
-        "pt_BR": "Bons apps educativos, de graça, para que todos tenham a mesma chance de aprender.",
-        "ru": "Хорошие обучающие приложения бесплатно, чтобы у каждого был одинаковый шанс учиться.",
-        "it": "Buone app educative, gratuite, perché tutti abbiano le stesse possibilità di imparare.",
-        "tr": "Nitelikli eğitim uygulamaları ücretsiz; böylece herkesin öğrenmek için aynı şansı olur.",
-        "id": "Aplikasi belajar yang bagus dan gratis, agar semua orang punya kesempatan belajar yang sama.",
-        "vi": "Ứng dụng học tập chất lượng, miễn phí, để ai cũng có cơ hội học như nhau.",
-        "th": "แอปการเรียนรู้ดีๆ ที่ใช้ได้ฟรี เพื่อให้ทุกคนมีโอกาสเรียนรู้เท่าเทียมกัน",
-        "ar": "تطبيقات تعليمية جيدة ومجانية، ليحصل الجميع على الفرصة نفسها للتعلّم."
+        "ko": "아이에게 쥐여 줄 교육 앱이 조금만 쓰면 결제를 요구하는 것을 보고, 모두에게 무료로 풀기로 했습니다. 좋은 교육 앱을 무료로 드려, 누구에게나 같은 배움의 기회가 닿게 합니다.",
+        "en": "We saw learning apps meant for children ask for payment after just a little use, so we decided to make ours free for everyone. We offer good learning apps for free, so everyone has the same chance to learn.",
+        "ja": "子どもに渡す学習アプリが、少し使うとすぐ課金を求めてくるのを見て、だれにでも無料で開放することにしました。すぐれた学習アプリを無料でお届けし、だれにでも同じ学びのチャンスを。",
+        "zh_CN": "看到给孩子用的学习应用用不了多久就要求付费，我们决定向所有人免费开放。好的学习应用免费提供，让每个人都有同样的学习机会。",
+        "zh_TW": "看到要交給孩子的學習 App 才用一下就要求付費，我們決定免費開放給所有人。提供優質的免費學習 App，讓每個人都有同樣的學習機會。",
+        "es": "Vimos que las apps educativas pensadas para niños pedían pagar tras usarlas solo un poco, y decidimos ofrecer las nuestras gratis a todos. Buenas apps educativas, gratis, para que todos tengan la misma oportunidad de aprender.",
+        "fr": "Voyant des applis éducatives destinées aux enfants réclamer un paiement après quelques minutes d’utilisation, nous avons décidé d’ouvrir les nôtres gratuitement à tous. De bonnes applis éducatives, gratuites, pour que chacun ait la même chance d’apprendre.",
+        "de": "Wir haben gesehen, wie Lern-Apps für Kinder schon nach kurzer Nutzung eine Zahlung verlangen, und beschlossen, unsere für alle kostenlos anzubieten. Gute Lern-Apps, kostenlos, damit alle die gleiche Chance zu lernen haben.",
+        "pt_BR": "Vimos apps educativos feitos para crianças pedirem pagamento depois de pouco uso e decidimos liberar os nossos de graça para todos. Bons apps educativos, de graça, para que todos tenham a mesma chance de aprender.",
+        "ru": "Мы видели, как обучающие приложения для детей требуют оплату уже после недолгого использования, и решили открыть свои бесплатно для всех. Хорошие обучающие приложения бесплатно, чтобы у каждого был одинаковый шанс учиться.",
+        "it": "Abbiamo visto app educative pensate per i bambini chiedere un pagamento dopo pochi minuti d'uso, e abbiamo deciso di offrire le nostre gratis a tutti. Buone app educative, gratuite, perché tutti abbiano le stesse possibilità di imparare.",
+        "tr": "Çocuklara verilecek eğitim uygulamalarının biraz kullanınca ödeme istediğini görünce, uygulamalarımızı herkese ücretsiz sunmaya karar verdik. Nitelikli eğitim uygulamaları ücretsiz; böylece herkesin öğrenmek için aynı şansı olur.",
+        "id": "Kami melihat aplikasi belajar untuk anak meminta pembayaran setelah dipakai sebentar saja, jadi kami memutuskan untuk membukanya gratis bagi semua orang. Aplikasi belajar yang bagus dan gratis, agar semua orang punya kesempatan belajar yang sama.",
+        "vi": "Thấy những ứng dụng học tập dành cho trẻ chỉ dùng một chút đã đòi trả tiền, chúng tôi quyết định mở miễn phí cho tất cả mọi người. Ứng dụng học tập chất lượng, miễn phí, để ai cũng có cơ hội học như nhau.",
+        "th": "เมื่อเห็นแอปการเรียนรู้ที่จะให้เด็กใช้ เรียกเก็บเงินหลังใช้ได้ไม่นาน เราจึงตัดสินใจเปิดให้ทุกคนใช้ฟรี แอปการเรียนรู้ดีๆ ที่ใช้ได้ฟรี เพื่อให้ทุกคนมีโอกาสเรียนรู้เท่าเทียมกัน",
+        "ar": "رأينا تطبيقات تعليمية مخصّصة للأطفال تطلب الدفع بعد استخدام قصير، فقررنا أن نتيح تطبيقاتنا للجميع مجانًا. تطبيقات تعليمية جيدة ومجانية، ليحصل الجميع على الفرصة نفسها للتعلّم."
       }
     },
     {
@@ -230,22 +230,22 @@
         "ar": "آمن"
       },
       "body": {
-        "ko": "아이에게 맡겨도 걱정 없도록 만듭니다.",
-        "en": "Made so you can hand it to a child without worry.",
-        "ja": "お子さまに安心して渡せるアプリをつくります。",
-        "zh_CN": "放心交给孩子使用，是我们做每一款应用的出发点。",
-        "zh_TW": "用心打造，讓你放心把它交給孩子。",
-        "es": "Hechas para que puedas dárselas a un niño sin preocuparte.",
-        "fr": "Conçues pour que vous puissiez les confier à un enfant sans souci.",
-        "de": "So gemacht, dass man sie Kindern ganz unbesorgt in die Hand geben kann.",
-        "pt_BR": "Feito para você entregar a uma criança sem preocupação.",
-        "ru": "Мы делаем приложения так, чтобы ребёнку их можно было доверить без тревоги.",
-        "it": "Pensate per poterle affidare a un bambino senza preoccupazioni.",
-        "tr": "Bir çocuğa içiniz rahat vereceğiniz şekilde tasarlandı.",
-        "id": "Dibuat agar Anda bisa memberikannya kepada anak tanpa khawatir.",
-        "vi": "Được làm ra để bạn yên tâm trao cho con.",
-        "th": "ทำขึ้นให้ส่งต่อให้เด็กใช้ได้อย่างสบายใจ",
-        "ar": "نصنعه لتسلّمه لطفلك وأنت مطمئن."
+        "ko": "내 아이에게 먼저 쥐여 줄 앱이라 생각하고 만듭니다. 계정 없이 쓰고 오프라인에서도 동작해, 아이에게 맡겨도 걱정 없도록 합니다.",
+        "en": "We build each app as if we were handing it to our own child first. No account needed, and it works offline, so you can hand it to a child without worry.",
+        "ja": "まずわが子に渡すアプリだと思って作っています。アカウント不要でオフラインでも動くので、お子さまに安心して渡せます。",
+        "zh_CN": "我们把每款应用都当作要先交给自家孩子的应用来做。无需账号，离线也能用，放心交给孩子。",
+        "zh_TW": "我們把每款 App 都當成要先交給自己孩子的 App 來打造。不需帳號、離線也能使用，讓你放心交給孩子。",
+        "es": "Creamos cada app pensando que primero se la daremos a nuestro propio hijo. No necesita cuenta y funciona sin conexión, para que puedas dársela a un niño sin preocuparte.",
+        "fr": "Nous concevons chaque appli comme si nous allions d’abord la confier à notre propre enfant. Aucun compte nécessaire et fonctionnement hors ligne, pour que vous puissiez la confier à un enfant sans souci.",
+        "de": "Wir entwickeln jede App so, als würden wir sie zuerst unserem eigenen Kind geben. Kein Account nötig, und sie funktioniert auch offline, damit man sie Kindern ganz unbesorgt in die Hand geben kann.",
+        "pt_BR": "Criamos cada app pensando que vamos entregá-lo primeiro ao nosso próprio filho. Não precisa de conta e funciona offline, para você entregar a uma criança sem preocupação.",
+        "ru": "Мы делаем каждое приложение так, будто первым дадим его своему ребёнку. Аккаунт не нужен, всё работает офлайн, поэтому ребёнку его можно доверить без тревоги.",
+        "it": "Realizziamo ogni app come se dovessimo darla prima di tutto a nostro figlio. Nessun account necessario e funziona offline, così puoi affidarla a un bambino senza preoccupazioni.",
+        "tr": "Her uygulamayı önce kendi çocuğumuza vereceğimizi düşünerek yapıyoruz. Hesap gerekmez ve çevrimdışı da çalışır; böylece bir çocuğa içiniz rahat verebilirsiniz.",
+        "id": "Kami membuat setiap aplikasi seolah akan kami berikan lebih dulu kepada anak kami sendiri. Tidak perlu akun dan tetap berjalan offline, sehingga Anda bisa memberikannya kepada anak tanpa khawatir.",
+        "vi": "Chúng tôi làm mỗi ứng dụng như thể sẽ trao cho chính con mình trước tiên. Không cần tài khoản, chạy được cả khi ngoại tuyến, để bạn yên tâm trao cho con.",
+        "th": "เราสร้างแอปโดยคิดว่าจะยื่นให้ลูกของเราเองใช้ก่อน ไม่ต้องใช้บัญชีและใช้งานแบบออฟไลน์ได้ จึงส่งต่อให้เด็กใช้ได้อย่างสบายใจ",
+        "ar": "نصنع كل تطبيق كأننا سنسلّمه لطفلنا أولًا. لا يحتاج إلى حساب ويعمل دون اتصال، لتسلّمه لطفلك وأنت مطمئن."
       }
     },
     {
@@ -268,22 +268,22 @@
         "ar": "بسيط"
       },
       "body": {
-        "ko": "꼭 필요한 것만 담아, 누구나 쉽게 씁니다.",
-        "en": "Only what is needed, so anyone can use it easily.",
-        "ja": "必要なものだけを備え、だれでも気軽に使えます。",
-        "zh_CN": "只保留真正需要的功能，人人都能轻松上手。",
-        "zh_TW": "只留下必要的功能，人人都能輕鬆上手。",
-        "es": "Solo lo necesario, para que cualquiera pueda usarlas con facilidad.",
-        "fr": "Seulement l’essentiel, pour que chacun s’en serve facilement.",
-        "de": "Nur das, was wirklich nötig ist, damit jeder sie leicht nutzen kann.",
-        "pt_BR": "Só o que é preciso, para que qualquer pessoa use com facilidade.",
-        "ru": "Только самое нужное, чтобы любой мог легко пользоваться.",
-        "it": "Solo ciò che serve, così tutti le usano con facilità.",
-        "tr": "Yalnızca gerekli olanlar var; herkes kolayca kullanabilir.",
-        "id": "Hanya yang benar-benar perlu, sehingga mudah dipakai siapa saja.",
-        "vi": "Chỉ có những gì cần thiết, để ai cũng dùng dễ dàng.",
-        "th": "มีเฉพาะสิ่งที่จำเป็น ให้ทุกคนใช้งานได้ง่าย",
-        "ar": "ما نحتاجه فقط، ليسهل على الجميع استخدامه."
+        "ko": "배우는 흐름을 끊는 결제 화면과 전면 광고는 넣지 않습니다. 꼭 필요한 것만 담아, 누구나 쉽게 씁니다.",
+        "en": "We leave out payment screens and full-screen ads that break the flow of learning. Only what is needed, so anyone can use it easily.",
+        "ja": "学びの流れをさえぎる課金画面や全画面広告は入れません。必要なものだけを備え、だれでも気軽に使えます。",
+        "zh_CN": "我们不放会打断学习节奏的付费页面和全屏广告。只保留真正需要的功能，人人都能轻松上手。",
+        "zh_TW": "我們不放會打斷學習節奏的付費畫面和全螢幕廣告。只留下必要的功能，人人都能輕鬆上手。",
+        "es": "No incluimos pantallas de pago ni anuncios a pantalla completa que corten el ritmo del aprendizaje. Solo lo necesario, para que cualquiera pueda usarlas con facilidad.",
+        "fr": "Nous n’ajoutons ni écrans de paiement ni publicités plein écran qui coupent l’élan de l’apprentissage. Seulement l’essentiel, pour que chacun s’en serve facilement.",
+        "de": "Wir verzichten auf Bezahlbildschirme und Vollbildwerbung, die den Lernfluss unterbrechen. Nur das, was wirklich nötig ist, damit jeder sie leicht nutzen kann.",
+        "pt_BR": "Não colocamos telas de pagamento nem anúncios em tela cheia que interrompem o aprendizado. Só o que é preciso, para que qualquer pessoa use com facilidade.",
+        "ru": "Мы не добавляем экраны оплаты и полноэкранную рекламу, которые прерывают учёбу. Только самое нужное, чтобы любой мог легко пользоваться.",
+        "it": "Non inseriamo schermate di pagamento né pubblicità a schermo intero che interrompono il ritmo dell'apprendimento. Solo ciò che serve, così tutti le usano con facilità.",
+        "tr": "Öğrenmenin akışını bölen ödeme ekranlarına ve tam ekran reklamlara yer vermiyoruz. Yalnızca gerekli olanlar var; herkes kolayca kullanabilir.",
+        "id": "Kami tidak memasang layar pembayaran maupun iklan layar penuh yang memutus alur belajar. Hanya yang benar-benar perlu, sehingga mudah dipakai siapa saja.",
+        "vi": "Chúng tôi không đặt màn hình thanh toán hay quảng cáo toàn màn hình làm đứt mạch học tập. Chỉ có những gì cần thiết, để ai cũng dùng dễ dàng.",
+        "th": "เราไม่ใส่หน้าจอชำระเงินและโฆษณาเต็มจอที่ขัดจังหวะการเรียนรู้ มีเฉพาะสิ่งที่จำเป็น ให้ทุกคนใช้งานได้ง่าย",
+        "ar": "لا نضع شاشات دفع ولا إعلانات بملء الشاشة تقطع سير التعلّم. ما نحتاجه فقط، ليسهل على الجميع استخدامه."
       }
     },
     {
@@ -306,22 +306,22 @@
         "ar": "مجاني مدى الحياة"
       },
       "body": {
-        "ko": "앱은 평생 무료입니다. 사용을 가로막는 광고는 넣지 않고, 운영에 필요한 최소한의 배너만 둡니다.",
-        "en": "Our apps stay free. We never use ads that get in your way, only the small banner needed to keep things running.",
-        "ja": "アプリはずっと無料です。使うのをじゃまする広告は入れず、運営に必要な小さなバナーだけを表示します。",
-        "zh_CN": "我们的应用会一直免费。我们绝不放会打扰你使用的广告，只保留维持运营所必需的小小横幅。",
-        "zh_TW": "我們的 App 會一直免費。我們絕不放會妨礙使用的廣告，只保留維持營運所需的小小橫幅廣告。",
-        "es": "Nuestras apps seguirán siendo gratuitas. Nunca incluimos anuncios que estorben, solo el pequeño banner necesario para mantenerlas en marcha.",
-        "fr": "Nos applis restent gratuites. Nous n’imposons jamais de publicités qui vous gênent, seulement la petite bannière nécessaire pour continuer à les faire vivre.",
-        "de": "Unsere Apps bleiben kostenlos. Wir setzen keine Werbung ein, die dich stört, sondern nur das kleine Banner, das nötig ist, um den Betrieb zu sichern.",
-        "pt_BR": "Nossos apps continuam gratuitos. Nunca usamos anúncios que atrapalham o uso, apenas o pequeno banner necessário para manter tudo funcionando.",
-        "ru": "Наши приложения останутся бесплатными. Мы никогда не показываем рекламу, которая мешает пользоваться, только небольшой баннер, необходимый для работы приложений.",
-        "it": "Le nostre app restano gratuite. Niente pubblicità invadente che ostacola l'uso: solo il piccolo banner necessario per andare avanti.",
-        "tr": "Uygulamalarımız ücretsiz kalacak. Kullanımınızın önüne geçen reklamlar koymuyoruz; yalnızca işleyişi sürdürmek için gereken küçük bir banner var.",
-        "id": "Aplikasi kami tetap gratis. Kami tidak memasang iklan yang mengganggu, hanya banner kecil yang diperlukan agar aplikasi tetap berjalan.",
-        "vi": "Ứng dụng của chúng tôi luôn miễn phí. Chúng tôi không dùng quảng cáo gây cản trở khi bạn sử dụng, chỉ có một biểu ngữ nhỏ cần thiết để duy trì hoạt động.",
-        "th": "แอปของเราใช้ได้ฟรีตลอดไป เราไม่ใส่โฆษณาที่มารบกวนการใช้งาน มีเพียงแบนเนอร์เล็กๆ เท่าที่จำเป็นต่อการดูแลแอปให้ดำเนินต่อไปได้",
-        "ar": "تبقى تطبيقاتنا مجانية. لا نضع إعلانات تجارية تعترض طريقك، بل إعلان بانر صغيرًا فقط يلزمنا لاستمرار العمل."
+        "ko": "무료로 시작하게 한 뒤 결제를 요구하지 않습니다. 앱은 평생 무료이고, 전면 광고 없이 운영에 필요한 최소한의 배너만 둡니다.",
+        "en": "We never let you start for free and then ask you to pay. Our apps are free for life, with no full-screen ads, only the small banner needed to keep things running.",
+        "ja": "無料で始めてもらってから課金を求めることはしません。アプリはずっと無料で、全画面広告は出さず、運営に必要な最小限のバナーだけを表示します。",
+        "zh_CN": "我们不会先让你免费开始，再要求你付费。应用永久免费，不放全屏广告，只保留维持运营所必需的最少横幅。",
+        "zh_TW": "我們不會先讓你免費開始，之後再要求付費。App 永久免費，不放全螢幕廣告，只保留維持營運所需的最少橫幅。",
+        "es": "No te dejamos empezar gratis para luego pedirte que pagues. Nuestras apps son gratis para siempre, sin anuncios a pantalla completa, solo con el banner mínimo necesario para mantenerlas en marcha.",
+        "fr": "Nous ne vous laissons pas commencer gratuitement pour vous demander de payer ensuite. Nos applis sont gratuites pour toujours, sans publicité plein écran, avec seulement la bannière minimale nécessaire pour les faire vivre.",
+        "de": "Wir lassen dich nicht kostenlos anfangen, um später eine Zahlung zu verlangen. Unsere Apps sind für immer kostenlos, ohne Vollbildwerbung, nur mit dem kleinstmöglichen Banner, das für den Betrieb nötig ist.",
+        "pt_BR": "Não deixamos você começar de graça para depois pedir pagamento. Nossos apps são grátis para sempre, sem anúncios em tela cheia, apenas com o banner mínimo necessário para manter tudo funcionando.",
+        "ru": "Мы не даём начать бесплатно, чтобы потом потребовать оплату. Наши приложения бесплатны навсегда, без полноэкранной рекламы, только с минимальным баннером, необходимым для их работы.",
+        "it": "Non ti facciamo iniziare gratis per poi chiederti di pagare. Le nostre app sono gratis per sempre, senza pubblicità a schermo intero: solo il banner minimo necessario per andare avanti.",
+        "tr": "Ücretsiz başlatıp sonra ödeme istemiyoruz. Uygulamalarımız ömür boyu ücretsiz; tam ekran reklam yok, yalnızca işleyişi sürdürmek için gereken en küçük banner var.",
+        "id": "Kami tidak membiarkan Anda mulai gratis lalu meminta bayaran. Aplikasi kami gratis selamanya; iklan layar penuh tidak kami pasang, hanya banner seminimal mungkin yang diperlukan agar aplikasi tetap berjalan.",
+        "vi": "Chúng tôi không để bạn bắt đầu miễn phí rồi sau đó đòi trả tiền. Ứng dụng miễn phí trọn đời, không có quảng cáo toàn màn hình, chỉ có biểu ngữ tối thiểu cần thiết để duy trì hoạt động.",
+        "th": "เราไม่ให้คุณเริ่มใช้ฟรีแล้วค่อยเรียกเก็บเงินทีหลัง แอปฟรีตลอดชีวิต ไม่มีการแสดงโฆษณาเต็มจอ มีเพียงแบนเนอร์เท่าที่จำเป็นต่อการดูแลแอปให้ดำเนินต่อไปได้",
+        "ar": "لا ندعك تبدأ مجانًا ثم نطلب منك الدفع. تطبيقاتنا مجانية مدى الحياة، ولا نعرض إعلانات بملء الشاشة، بل إعلان بانر صغيرًا فقط بالحد الأدنى اللازم لاستمرار العمل."
       }
     }
   ],
@@ -363,7 +363,7 @@
         "th": "YouTube",
         "ar": "YouTube"
       },
-      "url": "https://www.youtube.com/channel/UC5YpfiXsCoeuLBpCH1pnZEg"
+      "url": "https://www.youtube.com/@KVApps"
     },
     {
       "name": {
@@ -384,7 +384,7 @@
         "th": "Instagram",
         "ar": "Instagram"
       },
-      "url": "https://www.instagram.com/konggremlin/"
+      "url": "https://www.instagram.com/kong.villain/"
     },
     {
       "name": {
@@ -405,49 +405,7 @@
         "th": "Naver Blog (ภาษาเกาหลี)",
         "ar": "مدونة Naver (بالكورية)"
       },
-      "url": "https://blog.naver.com/firedreamer"
-    },
-    {
-      "name": {
-        "ko": "네이버 클립",
-        "en": "Naver Clip (Korean)",
-        "ja": "Naver クリップ（韓国語）",
-        "zh_CN": "Naver Clip（韩语）",
-        "zh_TW": "Naver Clip（韓語）",
-        "es": "Naver Clip (en coreano)",
-        "fr": "Naver Clip (en coréen)",
-        "de": "Naver Clip (Koreanisch)",
-        "pt_BR": "Naver Clip (em coreano)",
-        "ru": "Naver Clip (на корейском)",
-        "it": "Naver Clip (in coreano)",
-        "tr": "Naver Clip (Korece)",
-        "id": "Naver Clip (bahasa Korea)",
-        "vi": "Naver Clip (tiếng Hàn)",
-        "th": "Naver Clip (ภาษาเกาหลี)",
-        "ar": "Naver Clip (بالكورية)"
-      },
-      "url": "https://clip.naver.com/@kongvillain"
-    },
-    {
-      "name": {
-        "ko": "워드프레스 (영문)",
-        "en": "WordPress",
-        "ja": "WordPress（英語）",
-        "zh_CN": "WordPress（英语）",
-        "zh_TW": "WordPress（英語）",
-        "es": "WordPress (en inglés)",
-        "fr": "WordPress (en anglais)",
-        "de": "WordPress (Englisch)",
-        "pt_BR": "WordPress (em inglês)",
-        "ru": "WordPress (на английском)",
-        "it": "WordPress (in inglese)",
-        "tr": "WordPress (İngilizce)",
-        "id": "WordPress (bahasa Inggris)",
-        "vi": "WordPress (tiếng Anh)",
-        "th": "WordPress (ภาษาอังกฤษ)",
-        "ar": "WordPress (بالإنجليزية)"
-      },
-      "url": "https://kongvillain.wordpress.com"
+      "url": "https://blog.naver.com/kongvillain"
     }
   ]
 }

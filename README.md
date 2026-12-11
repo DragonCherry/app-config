@@ -75,7 +75,7 @@ URL per app: `https://kongvillain-config.pages.dev/apps/<appId>/config.json` (Ko
 
 ## Ads (배너 광고)
 
-Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve, audiocutplay (from its version after 0.2.0). Children's apps never. Full rules: KongKit `docs/ADS.md`.
+Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve, openkorean (no AdMob unit yet: `units` omitted, the schema needs a real id), audiocutplay (from its version after 0.2.0). Children's apps never. Full rules: KongKit `docs/ADS.md`.
 
 | Key | Meaning |
 |---|---|

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:00:00Z",
+  "updatedAt": "2026-12-09T12:00:00Z",
   "apps": [
     {
       "appId": "audiocutplay",
@@ -33,10 +33,40 @@
         "ru": "Опен Вока"
       },
       "tagline": {
-        "en": "English words that stick, rank by rank",
-        "ko": "등급을 올리며 오래 기억하는 영어 단어"
+        "en": "Words, grammar, expressions and listening, rank by rank",
+        "ko": "등급을 올리며 익히는 영어 단어·문법·표현·듣기"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=2"
+    },
+    {
+      "appId": "openkorean",
+      "bundleId": "com.kongvillain.openkorean",
+      "appStoreId": "",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "TOPIK Prep - Learn Korean",
+        "ko": "TOPIK 대비 - 한국어 배우기·한글",
+        "ja": "TOPIK対策 - 韓国語勉強・ハングル",
+        "zh_CN": "TOPIK备考 - 学韩语·韩文入门",
+        "zh_TW": "TOPIK備考 - 學韓文·韓語入門",
+        "es": "Curso TOPIK - Aprender coreano",
+        "fr": "Prépa TOPIK - Cours de coréen",
+        "de": "TOPIK-Kurs - Koreanisch lernen",
+        "pt_BR": "Curso TOPIK - Aprender coreano",
+        "ru": "Курс TOPIK - Корейский язык",
+        "it": "Corso TOPIK - Imparare coreano",
+        "tr": "TOPIK Hazırlık - Korece Öğren",
+        "id": "Latihan TOPIK - Belajar Korea",
+        "vi": "Luyện thi TOPIK - Tiếng Hàn",
+        "th": "ติว TOPIK - เรียนภาษาเกาหลี",
+        "ar": "تحضير TOPIK - تعلم الكورية"
+      },
+      "tagline": {
+        "en": "From Hangul to fluent Korean, step by step",
+        "ko": "한글부터 유창한 한국어까지 단계별로"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/openkorean.png?v=1"
     },
     {
       "appId": "kongjump",
@@ -156,8 +186,8 @@
     {
       "appId": "timestables",
       "bundleId": "com.kongvillain.timestables",
-      "appStoreId": "",
-      "released": false,
+      "appStoreId": "6844134026",
+      "released": true,
       "kidsSafe": true,
       "name": {
         "en": "Times Tables",
