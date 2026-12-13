@@ -8,12 +8,5 @@
   "features": {
     "hints": true
   },
-  "ads": {
-    "enabled": false,
-    "bannerEnabled": false,
-    "interstitialEveryNGames": 0,
-    "interstitialMinIntervalSec": 600,
-    "rewardedEnabled": false
-  },
   "notices": []
 }

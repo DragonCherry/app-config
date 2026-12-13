@@ -6,12 +6,5 @@
   "latestVersion": "0.1.0",
   "storeUrls": {},
   "features": {},
-  "ads": {
-    "enabled": false,
-    "bannerEnabled": false,
-    "interstitialEveryNGames": 0,
-    "interstitialMinIntervalSec": 600,
-    "rewardedEnabled": false
-  },
   "notices": []
 }

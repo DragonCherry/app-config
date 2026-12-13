@@ -59,6 +59,9 @@ for (const id of fs.readdirSync(appsDir)) {
     const cfg = readJson(f, id);
     if (cfg) {
       check(cfg, configSchema, id, configSchema);
+      // Apply the schema's ads requirement only outside the KongKit kids line.
+      if (!configSchema.if.properties.appId.enum.includes(cfg.appId))
+        check(cfg, configSchema.else, id, configSchema);
       const pageFile = path.join(appsDir, id, 'page.json');
       const kids = ['kidscoding', 'kongenglish'].includes(id) || (fs.existsSync(pageFile) && readJson(pageFile, `${id}/page.json`)?.kids === true);
       if (kids && cfg.ads && Object.entries(cfg.ads).some(([k, v]) => k === 'units' || k === 'screens' || v === true && k !== 'nonPersonalizedOnly'))

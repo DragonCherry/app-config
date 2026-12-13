@@ -3,7 +3,11 @@
   "$id": "https://dragoncherry.github.io/app-config/schema/config.schema.json",
   "title": "App remote config",
   "type": "object",
-  "required": ["schemaVersion", "appId", "updatedAt", "minSupportedVersion", "latestVersion", "features", "ads", "notices"],
+  "required": ["schemaVersion", "appId", "updatedAt", "minSupportedVersion", "latestVersion", "features", "notices"],
+  "if": {
+    "properties": { "appId": { "enum": ["kidscoding", "kongenglish", "timestables"] } }
+  },
+  "else": { "type": "object", "required": ["ads"] },
   "additionalProperties": false,
   "properties": {
     "schemaVersion": { "const": 1 },
@@ -26,7 +30,7 @@
     },
     "ads": {
       "type": "object",
-      "description": "Banner ads (KongKit docs/ADS.md). Off unless enabled and bannerEnabled are true. Kids apps: enabled stays false and nothing else is allowed.",
+      "description": "Banner ads (KongKit docs/ADS.md). Off unless enabled and bannerEnabled are true. Apps on the KongKit kids line can omit this block.",
       "additionalProperties": false,
       "required": ["enabled"],
       "properties": {
