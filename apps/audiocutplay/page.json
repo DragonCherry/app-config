@@ -1,6 +1,7 @@
 {
   "appId": "audiocutplay",
-  "order": 5,
+  "iosBundleId": "com.jy.audioplayer",
+  "order": 120,
   "listed": true,
   "status": "released",
   "appStoreId": "6840907747",
