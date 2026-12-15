@@ -6,6 +6,7 @@
 // Generated: site/index.html, site/support.html, site/apps/<appId>.html.
 // Stamped (hand-written body, common header/footer/blocks replaced): site/privacy.html, site/apps/<appId>/{faq,notices}.html
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -53,7 +54,7 @@ const ICON = {
 };
 
 // content hash of the shared web assets (cache busting, owner saw a stale stylesheet 2026-12-08)
-const ASSETV = (await import('node:crypto')).createHash('sha256').update(['site/site.css', 'site/site-chrome.css', 'site/site.js'].map((p) => fs.readFileSync(path.join(root, p))).join('')).digest('hex').slice(0, 10);
+const ASSETV = createHash('sha256').update(['site/site.css', 'site/site-chrome.css', 'site/site.js'].map((p) => fs.readFileSync(path.join(root, p))).join('')).digest('hex').slice(0, 10);
 const STATUS = { released: LABELS['status.released'], 'coming-soon': LABELS['status.coming-soon'], hold: LABELS['status.hold'] };
 
 const apps = [];
@@ -85,6 +86,9 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 apps.sort((a, b) => a.order - b.order);
 const listed = apps.filter((a) => a.listed);
+// Refresh cached icons in the company web view whenever the artwork changes.
+const iconVersions = new Map(apps.map(({ appId }) => [appId,
+  createHash('sha256').update(fs.readFileSync(path.join(root, 'site/assets/icons', appId + '.png'))).digest('hex').slice(0, 10)]));
 const byId = Object.fromEntries(apps.map((a) => [a.appId, a]));
 
 // e-mail only: two mailto links per language (owner 2026-12-07: bug report and idea are one entry);
@@ -126,6 +130,8 @@ function block(html, name, content, file) {
 }
 
 function stamp(html, rootRel, appId, file) {
+  html = html.replace(/(assets\/icons\/([\w-]+)\.png)(?:\?v=[a-f0-9]+)?/g,
+    (url, filePath, id) => iconVersions.has(id) ? filePath + '?v=' + iconVersions.get(id) : url);
   const c = chrome(rootRel, appId);
   const h = /<header class="site">[\s\S]*?<\/header>/;
   const f = /<footer class="site">[\s\S]*?<\/footer>/;
