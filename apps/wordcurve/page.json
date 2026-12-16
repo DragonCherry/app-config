@@ -28,87 +28,87 @@
     "ar": "Open Voca - تعلم الإنجليزية"
   },
   "tagline": {
-    "ko": "단어·문법·표현·듣기, 평생 무료로 끝까지.",
-    "en": "Words, grammar, expressions and listening, free for life.",
-    "ja": "単語・文法・表現・リスニングを、ずっと無料で最後まで。",
-    "zh_CN": "单词、语法、表达、听力，永久免费学到底。",
-    "zh_TW": "單字、文法、片語、聽力，終身免費學到底。",
-    "es": "Vocabulario, gramática, expresiones y listening, gratis de por vida.",
-    "fr": "Vocabulaire, grammaire, expressions et écoute, gratuit à vie.",
-    "de": "Vokabeln, Grammatik, Redewendungen und Hören, lebenslang kostenlos.",
-    "pt_BR": "Vocabulário, gramática, expressões e listening, grátis para sempre.",
-    "ru": "Слова, грамматика, выражения и аудирование: бесплатно и навсегда.",
-    "it": "Vocaboli, grammatica, espressioni e ascolto, gratis per sempre.",
-    "tr": "Kelime, gramer, kalıplar ve dinleme, ömür boyu ücretsiz.",
-    "id": "Kosakata, grammar, ungkapan, dan listening, gratis selamanya.",
-    "vi": "Từ vựng, ngữ pháp, cách diễn đạt và luyện nghe, miễn phí trọn đời.",
-    "th": "คำศัพท์ ไวยากรณ์ สำนวน และการฟัง ฟรีตลอดชีวิต",
-    "ar": "المفردات والقواعد والتعابير والاستماع، مجانًا مدى الحياة."
+    "ko": "하루 끝에 잠시 쉬어 가며 배우는 영어",
+    "en": "Unwind with a little English at the end of the day",
+    "ja": "一日の終わりに、ほっとひと息つきながら英語を",
+    "zh_CN": "忙了一天，放松一下，学点英语",
+    "zh_TW": "忙了一天，放鬆一下，學點英文",
+    "es": "Un respiro con un poco de inglés al final del día",
+    "fr": "Une pause en anglais en fin de journée",
+    "de": "Zum Ausklang des Tages mit etwas Englisch entspannen",
+    "pt_BR": "Uma pausa para relaxar e aprender inglês no fim do dia",
+    "ru": "Немного английского, чтобы отдохнуть в конце дня",
+    "it": "Una pausa con un po’ di inglese a fine giornata",
+    "tr": "Günün sonunda biraz İngilizceyle soluklan",
+    "id": "Bersantai sambil belajar bahasa Inggris di penghujung hari",
+    "vi": "Thư giãn cuối ngày cùng một chút tiếng Anh",
+    "th": "พักใจท้ายวันไปกับภาษาอังกฤษสักนิด",
+    "ar": "استراحة مع قليل من الإنجليزية في نهاية اليوم"
   },
   "hook": {
     "headline": {
-      "ko": "영어공부를 돈 내고 한다고?",
-      "en": "Paying to learn English? Really?",
-      "ja": "英語の勉強に、お金を払うんですか？",
-      "zh_CN": "学英语还要花钱？不会吧！",
-      "zh_TW": "學英文還要花錢？認真的嗎？",
-      "es": "¿Pagar por aprender inglés? ¿En serio?",
-      "fr": "Payer pour apprendre l’anglais ? Sérieusement ?",
-      "de": "Fürs Englischlernen bezahlen? Im Ernst?",
-      "pt_BR": "Pagar para estudar inglês? Sério mesmo?",
-      "ru": "Платить за изучение английского? Серьёзно?",
-      "it": "Pagare per studiare l'inglese? Sul serio?",
-      "tr": "İngilizce öğrenmek için para mı ödüyorsunuz? Cidden mi?",
-      "id": "Belajar bahasa Inggris kok bayar? Serius?",
-      "vi": "Học tiếng Anh mà còn phải trả tiền ư?",
-      "th": "เรียนอังกฤษต้องเสียเงินด้วยเหรอ?",
-      "ar": "تدفع المال لتتعلّم الإنجليزية؟ أحقًا؟"
+      "ko": "오늘은 한 단어만 봐도 괜찮아요.",
+      "en": "One word is enough for today.",
+      "ja": "今日は一語だけでも大丈夫。",
+      "zh_CN": "今天只看一个单词也没关系。",
+      "zh_TW": "今天只看一個單字也沒關係。",
+      "es": "Hoy basta con una palabra.",
+      "fr": "Un mot suffit pour aujourd’hui.",
+      "de": "Heute reicht auch ein Wort.",
+      "pt_BR": "Uma palavra já basta por hoje.",
+      "ru": "На сегодня хватит и одного слова.",
+      "it": "Per oggi basta anche una parola.",
+      "tr": "Bugün tek bir kelime de yeter.",
+      "id": "Satu kata saja cukup untuk hari ini.",
+      "vi": "Hôm nay chỉ một từ cũng đủ rồi.",
+      "th": "วันนี้แค่คำเดียวก็พอแล้ว",
+      "ar": "تكفي كلمة واحدة اليوم."
     },
     "intro": {
-      "ko": "오픈보카는 단어부터 문법, 표현, 듣기까지 한 번에 익히는 영어 학습 앱이에요. 아이가 자라 함께 쓸 영어 앱을 생각하며 만들어, 모의고사까지 결제 유도도 전면 광고도 없어요.",
-      "en": "Open Voca teaches vocabulary, grammar, expressions and listening, all in one app. We made it as an English app our child could grow into and use with us, so even the mock tests come with no payment prompts or full-screen ads.",
-      "ja": "Open Vocaは、英単語から英文法、英熟語、リスニングまでひとつで学べる英語学習アプリです。子どもが大きくなったら一緒に使える英語アプリを思って作ったから、模擬試験まで課金の誘導も全画面広告もありません。",
-      "zh_CN": "Open Voca 是一款从单词到语法、表达和听力一次学全的英语学习 App。我们想着孩子长大后能一起用的英语 App 来做，一直到模拟考试都没有付费诱导，也没有全屏广告。",
-      "zh_TW": "Open Voca 是一款從單字到文法、片語和聽力一次學齊的英文學習 App。我們想著孩子長大後能一起用的英文 App 來打造，連模擬考都沒有付費誘導，也沒有全螢幕廣告。",
-      "es": "Open Voca te enseña vocabulario, gramática, expresiones y comprensión auditiva en una sola app. La hicimos pensando en una app de inglés que nuestro hijo pudiera usar con nosotros al crecer, así que, hasta en los exámenes de práctica, no hay invitaciones a pagar ni anuncios a pantalla completa.",
-      "fr": "Open Voca vous fait travailler le vocabulaire, la grammaire, les expressions et la compréhension orale, le tout dans une seule appli. Nous l’avons pensée comme une appli d’anglais que notre enfant pourra utiliser avec nous en grandissant : jusqu’aux examens blancs, ni incitation à payer ni publicité plein écran.",
-      "de": "Open Voca trainiert Vokabeln, Grammatik, Redewendungen und Hörverstehen, alles in einer App. Wir haben sie als Englisch-App gemacht, die unser Kind später mit uns nutzen kann, deshalb gibt es bis hin zu den Probetests weder Kaufaufforderungen noch Vollbildwerbung.",
-      "pt_BR": "O Open Voca ensina vocabulário, gramática, expressões e listening, tudo em um só app. Fizemos pensando em um app de inglês que nosso filho possa usar com a gente quando crescer, por isso, até nos simulados, não há pedidos de pagamento nem anúncios em tela cheia.",
-      "ru": "Open Voca тренирует слова, грамматику, выражения и аудирование в одном приложении. Мы делали его как приложение по английскому, которым наш ребёнок, подрастая, сможет пользоваться вместе с нами, поэтому вплоть до пробных тестов здесь нет ни навязывания покупок, ни полноэкранной рекламы.",
-      "it": "Open Voca ti allena su vocaboli, grammatica, espressioni e ascolto, tutto in un'unica app. L'abbiamo creata pensando a un'app di inglese che nostro figlio, crescendo, possa usare con noi, così fino alle simulazioni d'esame non ci sono né inviti a pagare né pubblicità a schermo intero.",
-      "tr": "Open Voca ile kelime, gramer, kalıp ifadeler ve dinlemeyi tek bir uygulamada çalışırsın. Çocuğumuz büyüyünce birlikte kullanacağımız bir İngilizce uygulaması olarak düşünüp yaptık; deneme sınavlarına kadar ne ödemeye yönlendirme ne de tam ekran reklam var.",
-      "id": "Open Voca melatih kosakata, grammar, ungkapan, dan listening dalam satu aplikasi. Kami membuatnya sebagai aplikasi bahasa Inggris yang kelak bisa dipakai bersama anak kami saat ia besar, jadi sampai ke simulasi ujian pun tidak ada dorongan membayar maupun iklan layar penuh.",
-      "vi": "Open Voca giúp bạn học từ vựng, ngữ pháp, cách diễn đạt và luyện nghe trong cùng một ứng dụng. Chúng tôi làm ứng dụng tiếng Anh này khi nghĩ đến lúc con lớn lên sẽ cùng dùng, nên đến cả bài thi thử cũng không có lời mời trả tiền hay quảng cáo toàn màn hình.",
-      "th": "Open Voca ช่วยให้คุณฝึกคำศัพท์ ไวยากรณ์ สำนวน และการฟังได้ครบในแอปเดียว เราทำแอปนี้โดยนึกถึงแอปภาษาอังกฤษที่ลูกจะได้ใช้ด้วยกันเมื่อโตขึ้น จึงไม่มีการชวนให้จ่ายเงินหรือโฆษณาเต็มจอ ไปจนถึงข้อสอบเสมือนจริง",
-      "ar": "Open Voca يدرّبك على المفردات والقواعد والتعابير والاستماع، كلها في تطبيق واحد. صنعناه تطبيقًا للإنجليزية يستخدمه طفلنا معنا حين يكبر، لذلك لا توجد مطالبات بالدفع ولا تظهر إعلانات بملء الشاشة، حتى في الاختبارات التجريبية."
+      "ko": "오늘도 치열한 하루를 보낸 당신을 위해 오픈보카를 만들었어요. 잔잔한 음악이 흐르는 마을에서 잠시 숨을 돌려요. 한 단어를 익히고 쉬어도, 내일 다시 이어 가도 좋아요.",
+      "en": "We made Open Voca for those days when you’ve given it your all. Take a breath, listen to the gentle music in the village and leave the rest for tomorrow if you like.",
+      "ja": "今日も一日がんばったあなたのために、Open Vocaを作りました。穏やかな音楽が流れる村で、少しひと休み。続きは明日でも大丈夫です。",
+      "zh_CN": "Open Voca 是为忙碌了一天的你做的。听听村子里轻柔的音乐，歇一会儿。剩下的明天再学也可以。",
+      "zh_TW": "Open Voca 是為忙碌了一整天的你做的。聽聽村裡輕柔的音樂，歇一會兒。剩下的明天再學也可以。",
+      "es": "Creamos Open Voca para esos días en los que lo has dado todo. Tómate un respiro con la música suave del pueblo. Si quieres, puedes seguir mañana.",
+      "fr": "Nous avons créé Open Voca pour ces journées où vous avez tout donné. Soufflez un peu au son de la douce musique du village. La suite peut attendre demain.",
+      "de": "Wir haben Open Voca für Tage gemacht, an denen du alles gegeben hast. Atme bei der sanften Musik im Dorf kurz durch. Morgen ist auch noch Zeit für den Rest.",
+      "pt_BR": "Criamos o Open Voca para aqueles dias em que você deu tudo de si. Respire um pouco ao som da música suave da vila. Se quiser, continue amanhã.",
+      "ru": "Мы создали Open Voca для тех, кто сегодня выложился на все сто. Переведите дух под тихую музыку в деревне. Продолжить можно и завтра.",
+      "it": "Abbiamo creato Open Voca per quei giorni in cui hai dato tutto. Riprendi fiato con la musica tranquilla del villaggio. Se vuoi, puoi continuare domani.",
+      "tr": "Open Voca’yı elinden geleni yaptığın yorucu günleri düşünerek hazırladık. Köydeki sakin müzik eşliğinde biraz soluklan. İstersen yarın devam edebilirsin.",
+      "id": "Kami membuat Open Voca untukmu yang sudah berusaha keras seharian. Nikmati alunan musik lembut di desa sambil beristirahat sejenak. Sisanya bisa dilanjutkan besok.",
+      "vi": "Chúng tôi làm Open Voca dành cho bạn sau một ngày đã cố gắng hết mình. Hãy nghỉ một lát và lắng nghe tiếng nhạc dịu dàng trong làng. Phần còn lại cứ để ngày mai nhé.",
+      "th": "เราสร้าง Open Voca เพื่อคุณที่ทุ่มเทมาตลอดทั้งวัน ลองพักฟังเพลงเบา ๆ ในหมู่บ้านสักครู่ ที่เหลือค่อยกลับมาเรียนต่อพรุ่งนี้ก็ได้",
+      "ar": "صمّمنا Open Voca من أجلك بعد يوم بذلت فيه كل ما بوسعك. خذ نفسًا واستمع إلى موسيقى القرية الهادئة. يمكنك أن تترك الباقي للغد."
     }
   },
   "features": {
     "ko": [
-      "누르면 바로 문제: 내 수준에 맞는 문제가 끊김 없이 나와요",
-      "단어·문법·표현·듣기: 어휘 5,700여 개, 수준별 문법 113가지, 실제로 많이 쓰는 표현과 숙어, 원어민 발음 듣기 문제까지 골고루 나와요",
+      "내 속도로 익히는 영어: 내 수준에 맞는 문제를 풀고, 쉬었다가 이어 가요.",
+      "단어·문법·표현: 어휘 5,700여 개, 수준별 문법 113가지, 실제로 많이 쓰는 표현과 숙어까지 골고루 나와요.",
       "시험 수준에 맞춘 문법: 중학 내신부터 수능 어법, 토익, 캠브리지 시험 수준까지 단계별로 현재완료, 가정법, 도치, 분사구문 같은 문법을 연습해요",
       "직접 써 보고, 골라 보고: 객관식으로 고르거나 키보드로 직접 써 보고, 단어를 배열해 문장을 만들어 봐요",
       "틀린 문제는 다시: 풀 때마다 다른 문장으로 다시 풀어 볼 수 있어요",
-      "실력 평가와 등급: 실력 평가로 내 수준을 찾고, 브론즈에서 다이아몬드까지 실력이 오르는 게 눈에 보여요",
+      "마을과 실력 평가: 시작의 섬에서 설레는 평원, 희망의 마을, 기회의 도시, 도약의 수도까지. 실력 평가로 내 수준을 찾고 마을이 자라는 게 눈에 보여요",
       "16개 언어 뜻: 단어 뜻을 한국어를 비롯한 16개 언어로 볼 수 있어요",
       "iCloud 동기화: 진도는 기기에 저장되고 내 iCloud로 동기화돼요",
-      "계정도 결제도 없이 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
+      "계정도 결제도 없이 사업이 존속하는 한 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
     ],
     "en": [
-      "Tap and go: questions at your level, one after another, with no waiting",
-      "Words, grammar, expressions, listening: about 5,700 words, 113 grammar points by level, everyday expressions and idioms, and listening practice with native pronunciation",
+      "Go at your own pace. Try a question at your level, take a break and pick up where you left off.",
+      "About 5,700 words, 113 grammar points by level, and everyday expressions and idioms.",
       "Grammar at real exam level: present perfect, conditionals, inversion, participle clauses and more, step by step from school level up to TOEIC and Cambridge exam level",
       "Choose, type or build: pick the answer, type it yourself, or put words in order to build the sentence",
       "Missed questions come back: you can retry them, each time with a different sentence",
-      "Level test and ranks: find your level with the level test, then climb from Bronze to Diamond and watch your progress show",
+      "Villages and level test: from the Island of Beginnings through the Plains of Excitement, the Village of Hope and the City of Opportunity to the Capital of Leaps. Find your level and watch your village grow",
       "Meanings in 16 languages: see what each word means in English, Korean, Japanese, Spanish and 12 more languages",
       "iCloud sync: progress is saved on your device and synced with your own iCloud",
-      "No account needed, no payment, free for life (a small banner may appear to help keep the app running)"
+      "No account needed, no payment, free for life for as long as the business continues (a small banner may appear to help keep the app running)"
     ],
     "ja": [
-      "タップしてすぐスタート：あなたのレベルに合った問題が、待ち時間なしで次々に出てきます",
-      "英単語・英文法・熟語・リスニング：英単語約5,700語、レベル別の英文法113項目、よく使う表現やイディオム、ネイティブ音声のリスニング問題まで、バランスよく出題されます",
+      "自分のペースで、今のレベルに合った問題を。ひと休みしたら、続きから始められます。",
+      "英単語約5,700語、レベル別の英文法113項目、よく使う表現やイディオムまで、バランスよく出題されます。",
       "試験レベルの英文法：現在完了、仮定法、倒置、分詞構文など、実際の試験で問われる文法を段階的に練習。中学レベルから大学受験、TOEIC、ケンブリッジ英語検定のレベルまで対応しています",
       "選ぶ・書く・並べる：選択肢から選んだり、キーボードで自分で書いたり、単語を並べ替えて英文を組み立てたりできます",
       "間違えた問題はもう一度：毎回ちがう例文で、もう一度解けます",
@@ -118,8 +118,8 @@
       "アカウントも支払いも不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
     ],
     "zh_CN": [
-      "点一下就开始：符合你水平的题目一道接一道，不用等待",
-      "单词、语法、表达、听力：约 5,700 个单词、113 个分级语法点、日常常用的表达和习语，还有母语者发音的听力题，全面均衡地练习",
+      "按自己的节奏做适合自己水平的题，休息后再接着学。",
+      "约5,700个单词、113个分级语法点、日常常用的表达和习语，全面均衡地练习。",
       "对标真实考试的语法：现在完成时、虚拟语气、倒装、分词结构等考试常考的语法，循序渐进地练习，从初中水平到高考、雅思和剑桥英语考试的水平",
       "选一选、写一写、排一排：可以选择答案，也可以用键盘自己拼写，还可以把单词排好顺序组成句子",
       "错题会再出现：答错的题目可以重新做，每次都会换一个句子",
@@ -129,8 +129,8 @@
       "无需账号，无需付费，永久免费（为维持运营，可能会出现小小的横幅）"
     ],
     "zh_TW": [
-      "點一下就開始：符合你程度的題目一題接一題，不用等待",
-      "單字、文法、片語、聽力：約 5,700 個單字、113 個分級文法重點、日常常用的片語和慣用語，還有母語人士發音的聽力題，均衡練習",
+      "照自己的步調做適合自己程度的題目，休息後再接著學。",
+      "約5,700個單字、113個分級文法重點、日常常用的片語和慣用語，均衡練習。",
       "考試等級的文法：現在完成式、假設語氣、倒裝句、分詞構句等考試常考的文法，循序漸進地練習，從國中會考、學測到多益和劍橋英語檢定的程度",
       "選一選、寫一寫、排一排：可以選擇答案，也可以用鍵盤自己拼寫，還可以把單字排好順序組成句子",
       "答錯的題目會再出現：答錯的題目可以重新作答，每次都會換一個句子",
@@ -140,8 +140,8 @@
       "不需帳號、不用付費，終身免費（為維持營運，可能會出現小型橫幅）"
     ],
     "es": [
-      "Toca y empieza: preguntas de tu nivel, una tras otra, sin esperas",
-      "Vocabulario, gramática, expresiones y listening: unas 5.700 palabras, 113 puntos de gramática por niveles, expresiones y modismos de uso diario, y ejercicios de escucha con pronunciación nativa",
+      "Practica a tu ritmo con ejercicios de tu nivel. Descansa y retoma la práctica donde la dejaste.",
+      "Unas 5.700 palabras, 113 puntos de gramática por niveles, y expresiones y modismos de uso diario.",
       "Gramática de nivel examen: presente perfecto, condicionales, inversión, oraciones de participio y mucho más, paso a paso desde el nivel escolar hasta el de TOEIC, IELTS y los exámenes de Cambridge",
       "Elige, escribe o construye: elige la respuesta, escríbela tú mismo o pon las palabras en orden para formar la frase",
       "Los errores vuelven: puedes volver a intentar las preguntas falladas, cada vez con una frase distinta",
@@ -151,8 +151,8 @@
       "Sin cuenta, sin pagos, gratis de por vida (puede aparecer un pequeño banner para mantener la app)"
     ],
     "fr": [
-      "Touchez, c'est parti : des questions à votre niveau, l'une après l'autre, sans attendre",
-      "Vocabulaire, grammaire, expressions, écoute : environ 5 700 mots, 113 points de grammaire classés par niveau, des expressions et idiomes du quotidien, et des exercices d'écoute avec une prononciation native",
+      "À votre rythme, faites des exercices de votre niveau. Après une pause, reprenez là où vous en étiez.",
+      "Environ 5 700 mots, 113 points de grammaire classés par niveau, et des expressions et idiomes du quotidien.",
       "Une grammaire au niveau des vrais examens : present perfect, conditionnels, inversion, propositions participiales et bien plus, pas à pas, du collège et du bac jusqu'au niveau du TOEIC, de l'IELTS et des examens Cambridge",
       "Choisir, écrire ou construire : choisissez la bonne réponse, tapez-la vous-même ou remettez les mots dans l'ordre pour construire la phrase",
       "Vos erreurs reviennent : vous pouvez refaire les questions ratées, chaque fois avec une phrase différente",
@@ -162,8 +162,8 @@
       "Sans compte, sans paiement, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’app)"
     ],
     "de": [
-      "Tippen und loslegen: Fragen auf deinem Niveau, eine nach der anderen, ohne Wartezeit",
-      "Vokabeln, Grammatik, Redewendungen, Hören: rund 5.700 Wörter, 113 Grammatikthemen nach Niveau, Ausdrücke und Redewendungen aus dem Alltag und Hörübungen mit muttersprachlicher Aussprache",
+      "Übe in deinem Tempo mit Aufgaben auf deinem Niveau. Nach einer Pause machst du dort weiter, wo du aufgehört hast.",
+      "Rund 5.700 Wörter, 113 Grammatikthemen nach Niveau sowie Ausdrücke und Redewendungen aus dem Alltag.",
       "Grammatik auf Prüfungsniveau: Present Perfect, Bedingungssätze, Inversion, Partizipialsätze und mehr, Schritt für Schritt vom Schulniveau und Abitur bis zum Niveau von TOEIC, IELTS und den Cambridge-Prüfungen",
       "Auswählen, tippen oder bauen: Wähle die Antwort aus, tippe sie selbst ein oder bring die Wörter in die richtige Reihenfolge, um den Satz zu bauen",
       "Fehler kommen wieder: du kannst verpasste Fragen noch einmal üben, jedes Mal mit einem anderen Satz",
@@ -173,8 +173,8 @@
       "Kein Account, keine Zahlung, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
     ],
     "pt_BR": [
-      "Tocou, começou: perguntas no seu nível, uma atrás da outra, sem espera",
-      "Vocabulário, gramática, expressões e listening: cerca de 5.700 palavras, 113 pontos de gramática por nível, expressões e idioms do dia a dia, e exercícios de listening com pronúncia nativa",
+      "Faça exercícios do seu nível no seu ritmo. Depois de uma pausa, retome de onde parou.",
+      "Cerca de 5.700 palavras, 113 pontos de gramática por nível, e expressões e frases idiomáticas do dia a dia.",
       "Gramática no nível das provas: present perfect, condicionais, inversão, orações com particípio e muito mais, passo a passo, do ensino médio e do ENEM até o nível do TOEIC, do IELTS e dos exames de Cambridge",
       "Escolha, digite ou monte: escolha a resposta, digite você mesmo ou coloque as palavras na ordem certa para montar a frase",
       "Os erros voltam: você pode refazer as perguntas que errou, cada vez com uma frase diferente",
@@ -184,8 +184,8 @@
       "Sem conta, sem pagamento, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
     ],
     "ru": [
-      "Начните одним нажатием: вопросы под ваш уровень, один за другим, без ожидания",
-      "Слова, грамматика, выражения, аудирование: около 5 700 слов, 113 тем грамматики по уровням, повседневные выражения и идиомы, а также задания на аудирование с произношением носителей языка",
+      "Решайте задания своего уровня в удобном темпе. После перерыва можно продолжить с того места, где вы остановились.",
+      "Около 5 700 слов, 113 тем грамматики по уровням, повседневные выражения и идиомы.",
       "Грамматика уровня экзаменов: Present Perfect, условные предложения, инверсия, причастные обороты и многое другое, шаг за шагом от школьной программы и ЕГЭ до уровня IELTS, TOEIC и кембриджских экзаменов",
       "Выбирайте, пишите, собирайте: выберите ответ, напечатайте его сами или расставьте слова по порядку, чтобы собрать предложение",
       "Ошибки возвращаются: можно заново решить задания с ошибками, каждый раз с другим предложением",
@@ -195,8 +195,8 @@
       "Без аккаунта и оплаты, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
     ],
     "it": [
-      "Tocca e parti: domande al tuo livello, una dopo l'altra, senza attese",
-      "Vocaboli, grammatica, espressioni, ascolto: circa 5.700 parole, 113 argomenti di grammatica divisi per livello, espressioni e modi di dire di tutti i giorni, ed esercizi di ascolto con pronuncia madrelingua",
+      "Fai esercizi del tuo livello con i tuoi tempi. Dopo una pausa puoi riprendere da dove avevi lasciato.",
+      "Circa 5.700 parole, 113 argomenti di grammatica divisi per livello, ed espressioni e modi di dire di tutti i giorni.",
       "Grammatica a livello d'esame: present perfect, periodo ipotetico, inversione, frasi participiali e molto altro, passo dopo passo, dalla scuola e dalla maturità fino al livello di TOEIC, IELTS e degli esami Cambridge",
       "Scegli, scrivi o costruisci: scegli la risposta, scrivila tu oppure metti le parole in ordine per costruire la frase",
       "Gli errori tornano: puoi riprovare le domande sbagliate, ogni volta con una frase diversa",
@@ -206,8 +206,8 @@
       "Nessun account, nessun pagamento, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
     ],
     "tr": [
-      "Dokun ve başla: seviyene uygun sorular, beklemeden art arda gelir",
-      "Kelime, gramer, kalıplar, dinleme: yaklaşık 5.700 kelime, seviyelere ayrılmış 113 gramer konusu, günlük hayatta sık kullanılan kalıplar ve deyimler, ayrıca anadili İngilizce olan seslendirmeyle dinleme soruları",
+      "Seviyene uygun soruları kendi hızında çöz. Ara verdikten sonra kaldığın yerden devam et.",
+      "Yaklaşık 5.700 kelime, seviyelere ayrılmış 113 gramer konusu, günlük hayatta sık kullanılan kalıplar ve deyimler.",
       "Sınav seviyesinde gramer: present perfect, if clause'lar, devrik yapılar, participle yapıları ve daha fazlası, adım adım okul seviyesinden YDS, YÖKDİL, IELTS ve Cambridge sınavları seviyesine kadar",
       "Seç, yaz ya da kur: cevabı seç, kendin yaz ya da kelimeleri sıraya koyarak cümleyi kur",
       "Yanlışlar geri gelir: yanlış yaptığın soruları yeniden çözebilirsin, her seferinde farklı bir cümleyle",
@@ -217,8 +217,8 @@
       "Hesap yok, ödeme yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
     ],
     "id": [
-      "Sentuh dan mulai: soal sesuai levelmu muncul satu per satu, tanpa menunggu",
-      "Kosakata, grammar, ungkapan, listening: sekitar 5.700 kata, 113 materi grammar per level, ungkapan dan idiom sehari-hari, serta latihan listening dengan pengucapan penutur asli",
+      "Kerjakan soal sesuai kemampuanmu tanpa terburu-buru. Setelah beristirahat, lanjutkan dari bagian terakhir.",
+      "Sekitar 5.700 kata, 113 materi grammar per level, serta ungkapan dan idiom sehari-hari.",
       "Grammar setara ujian: present perfect, conditional, inversi, participle clause, dan banyak lagi, selangkah demi selangkah dari level sekolah hingga level TOEIC, IELTS, dan ujian Cambridge",
       "Pilih, ketik, atau susun: pilih jawabannya, ketik sendiri, atau susun kata-kata menjadi kalimat",
       "Soal yang salah akan kembali: kamu bisa mengerjakan ulang soal yang salah, setiap kali dengan kalimat yang berbeda",
@@ -228,8 +228,8 @@
       "Tanpa akun, tanpa pembayaran, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
     ],
     "vi": [
-      "Chạm là học: câu hỏi đúng trình độ của bạn nối tiếp nhau, không phải chờ",
-      "Từ vựng, ngữ pháp, cách diễn đạt, luyện nghe: khoảng 5.700 từ vựng, 113 chủ điểm ngữ pháp theo trình độ, các cách diễn đạt và thành ngữ thông dụng hằng ngày, cùng bài luyện nghe với giọng đọc bản ngữ",
+      "Làm bài vừa sức theo nhịp của mình. Nghỉ một lát rồi học tiếp từ chỗ đã dừng.",
+      "Khoảng 5.700 từ vựng, 113 chủ điểm ngữ pháp theo trình độ, cùng các cách diễn đạt và thành ngữ thông dụng hằng ngày.",
       "Ngữ pháp sát đề thi: thì hiện tại hoàn thành, câu điều kiện, đảo ngữ, mệnh đề phân từ và nhiều hơn nữa, luyện từng bước từ chương trình phổ thông, thi THPT đến trình độ IELTS, TOEIC và các kỳ thi Cambridge",
       "Chọn, gõ hoặc ghép câu: chọn đáp án, tự gõ câu trả lời, hoặc sắp xếp các từ để ghép thành câu",
       "Câu sai sẽ quay lại: bạn có thể làm lại những câu đã sai, mỗi lần với một câu khác",
@@ -239,8 +239,8 @@
       "Không cần tài khoản, không cần thanh toán, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
     ],
     "th": [
-      "แตะแล้วเริ่มเลย: โจทย์ที่ตรงกับระดับของคุณมาต่อกันทันที ไม่ต้องรอ",
-      "คำศัพท์ ไวยากรณ์ สำนวน การฟัง: คำศัพท์ราว 5,700 คำ ไวยากรณ์ 113 หัวข้อแบ่งตามระดับ สำนวนที่ใช้บ่อยในชีวิตประจำวัน และแบบฝึกฟังด้วยเสียงเจ้าของภาษา",
+      "ทำโจทย์ที่เหมาะกับระดับของคุณตามจังหวะของตัวเอง พักแล้วกลับมาทำต่อจากจุดเดิมได้",
+      "คำศัพท์ราว 5,700 คำ ไวยากรณ์ 113 หัวข้อแบ่งตามระดับ และสำนวนที่ใช้บ่อยในชีวิตประจำวัน",
       "ไวยากรณ์ระดับข้อสอบจริง: ฝึกไวยากรณ์ที่ออกสอบจริงทีละขั้น เช่น Present Perfect, ประโยคเงื่อนไข, Inversion, Participle Clause และอีกมากมาย ตั้งแต่ระดับโรงเรียนไปจนถึงระดับ TOEIC, IELTS และข้อสอบ Cambridge",
       "เลือก พิมพ์ หรือเรียงประโยค: เลือกคำตอบ พิมพ์เอง หรือเรียงคำให้เป็นประโยค",
       "ข้อที่ผิดจะกลับมา: ทำข้อที่ตอบผิดซ้ำได้ โดยแต่ละครั้งเป็นประโยคที่ต่างกัน",
@@ -250,8 +250,8 @@
       "ไม่ต้องมีบัญชี ไม่ต้องจ่ายเงิน ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
     ],
     "ar": [
-      "المس وابدأ: أسئلة تناسب مستواك، واحدًا تلو الآخر، دون انتظار",
-      "مفردات وقواعد وتعابير واستماع: نحو 5,700 كلمة، و113 درسًا في القواعد مرتبة حسب المستوى، وتعابير ومصطلحات يومية شائعة، وتمارين استماع بنطق أصلي",
+      "حلّ تمارين تناسب مستواك على مهل، ثم خذ استراحة وتابع من حيث توقفت.",
+      "نحو 5,700 كلمة، و113 درسًا في القواعد مرتبة حسب المستوى، وتعابير ومصطلحات يومية شائعة.",
       "قواعد بمستوى الاختبارات: المضارع التام، وجمل الشرط، والتقديم والتأخير، وجمل اسم الفاعل والمفعول، وغيرها، خطوة بخطوة من مستوى المدرسة حتى مستوى IELTS وTOEIC واختبارات كامبريدج",
       "اختر أو اكتب أو رتّب: اختر الإجابة، أو اكتبها بنفسك، أو رتّب الكلمات لتكوّن الجملة",
       "الأخطاء تعود: يمكنك إعادة حلّ الأسئلة التي أخطأت فيها، وفي كل مرة بجملة مختلفة",

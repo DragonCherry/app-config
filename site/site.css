@@ -106,13 +106,13 @@ html.app .app-icon { border-color: var(--kv-line); }
 
 /* company philosophy + channel links */
 .philosophy { margin: 0; }
-.philosophy > div { padding: 14px 0; border-top: 1px solid var(--kv-line); }
-.philosophy > div:first-child { border-top: 0; padding-top: 0; }
+.philosophy div { padding: 14px 0; border-top: 1px solid var(--kv-line); }
+.philosophy div:first-child { border-top: 0; padding-top: 0; }
 .philosophy dt { font-weight: 650; margin-bottom: 2px; }
 .philosophy dd { margin: 0; color: var(--kv-muted); }
 .philosophy dt, .philosophy dd { min-width: 0; overflow-wrap: anywhere; }
 /* what we do: philosophy look + a line icon */
-.work > div { display: flex; gap: 12px; align-items: flex-start; }
+.work div { display: flex; gap: 12px; align-items: flex-start; }
 .work .ico { width: 22px; height: 22px; margin-top: 2px; color: var(--kv-accent); }
 .work .work-text { flex: 1 1 auto; min-width: 0; }
 .channels { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
@@ -122,3 +122,80 @@ html.kids #channels { display: none; }
 
 /* company name above the headline (visible in the in-app 회사 소개 view too) */
 .intro .company-name { font-size: 15px; font-weight: 700; letter-spacing: 0.02em; color: var(--kv-accent); margin: 0 0 6px; }
+
+/* 2026-12-16 redesign: night-village direction without captures.
+   Deep navy + lantern warmth, editorial rows, compact emoji link rows. */
+:root { --night: #081830; --night-2: #10294d; --lantern: #ffd9a0; --warm: #7c4a12; --card: #fbfaf7; }
+@media (prefers-color-scheme: dark) { :root { --card: #171b22; --warm: #e8b877; } }
+html:not(.app) body { background: linear-gradient(180deg, #eef2f8 0, var(--bg) 420px); }
+@media (prefers-color-scheme: dark) { html:not(.app) body { background: linear-gradient(180deg, #0a1626 0, var(--bg) 420px); } }
+html:not(.app) .wrap { max-width: 960px; padding: 24px 24px 72px; }
+html:not(.app) h2 { font-size: clamp(22px, 3.4vw, 28px); letter-spacing: -0.02em; margin-bottom: 18px; }
+html:not(.app) a:focus-visible, html:not(.app) summary:focus-visible { outline: 3px solid var(--kv-accent); outline-offset: 3px; border-radius: 6px; }
+html:not(.app) .hero { position: relative; overflow: hidden; border-radius: 24px; padding: clamp(36px, 7vw, 72px) clamp(24px, 6vw, 64px);
+  color: #f4f7fc; background:
+    radial-gradient(2px 2px at 12% 22%, rgba(255,255,255,.9) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 32% 12%, rgba(255,255,255,.7) 50%, transparent 51%),
+    radial-gradient(2px 2px at 58% 18%, rgba(255,255,255,.85) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 78% 10%, rgba(255,255,255,.65) 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 88% 30%, rgba(255,217,160,.95) 50%, transparent 51%),
+    radial-gradient(420px 220px at 85% 115%, rgba(255,190,110,.38), transparent 65%),
+    radial-gradient(560px 300px at 8% 120%, rgba(70,130,200,.35), transparent 65%),
+    linear-gradient(165deg, var(--night-2), var(--night) 62%, #050f1f); }
+html:not(.app) .hero .company-name { color: var(--lantern); font-size: 16px; margin-bottom: 14px; }
+html:not(.app) .hero h1 { font-size: clamp(30px, 5.6vw, 46px); line-height: 1.22; max-width: 18em; margin-bottom: 16px; }
+html:not(.app) .hero p { color: #d7e2f2; font-size: clamp(16px, 2.4vw, 19px); max-width: 38em; margin: 0; }
+html:not(.app) .block { margin-top: 64px; padding-top: 0; border-top: 0; }
+html:not(.app) .philosophy div { padding: 18px 0; }
+html:not(.app) .philosophy .work-text { padding: 0; border-top: 0; }
+html:not(.app) .philosophy dt { font-size: 17px; }
+html:not(.app) .philosophy dd { font-size: 16px; max-width: 44em; }
+html:not(.app) .apps { gap: 16px; }
+html:not(.app) .apps a { background: var(--card); border-radius: 20px; padding: 22px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+html:not(.app) .apps a:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(8,24,48,.14); }
+html:not(.app) .apps strong { font-size: 17px; letter-spacing: -0.01em; }
+/* education / board-game split: card order is wordcurve, openkorean, kidscoding,
+   kongenglish, janggi, reversi, gomoku, sudoku, timestables, audiocutplay */
+html:not(.app) .app-group { font-size: 19px; margin: 30px 0 14px; }
+html:not(.app) .app-group:first-of-type { margin-top: 4px; }
+html:not(.app) .apps-edu li:nth-child(5), html:not(.app) .apps-edu li:nth-child(6),
+html:not(.app) .apps-edu li:nth-child(7), html:not(.app) .apps-edu li:nth-child(8) { display: none; }
+html:not(.app) .apps-board li:nth-child(1), html:not(.app) .apps-board li:nth-child(2),
+html:not(.app) .apps-board li:nth-child(3), html:not(.app) .apps-board li:nth-child(4),
+html:not(.app) .apps-board li:nth-child(9), html:not(.app) .apps-board li:nth-child(10) { display: none; }
+html:not(.app) .app-head { background: linear-gradient(150deg, var(--night-2), var(--night)); color: #f4f7fc;
+  border-radius: 24px; padding: clamp(24px, 5vw, 40px); }
+html:not(.app) .app-head .tagline, html:not(.app) .app-head .meta, html:not(.app) .app-head .status { color: #c9d8ee; }
+html:not(.app) .app-head .app-icon { border: 0; box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+html:not(.app) .hook { margin-top: 40px; }
+html:not(.app) .hook-line { font-size: clamp(26px, 4.6vw, 36px); }
+html:not(.app) .hook-intro { font-size: 18px; max-width: 42em; }
+html:not(.app) .features li { padding: 15px 2px; font-size: 16.5px; }
+html:not(.app) .store { margin-top: 26px; }
+html:not(.app) .help { background: var(--card); border: 1px solid var(--kv-line); border-radius: 20px; padding: clamp(22px, 4vw, 34px); }
+html:not(.app) .help h3 { margin-top: 28px; }
+html:not(.app) .links { gap: 10px; margin-top: 20px; }
+html:not(.app) .links a { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 8px 16px;
+  border: 1px solid var(--kv-line); border-radius: 99px; color: var(--kv-text); text-decoration: none; font-weight: 600; font-size: 15px; background: var(--bg); }
+html:not(.app) .links a:hover { border-color: var(--kv-accent); color: var(--kv-accent); }
+html:not(.app) .channels a { border-radius: 99px; padding: 10px 18px; background: var(--bg); }
+html:not(.app) .actions a { border-radius: 99px; padding: 10px 20px; background: var(--bg); }
+html:not(.app) .row-links { gap: 10px; }
+html:not(.app) .row-links a { display: inline-flex; align-items: center; min-height: 36px; padding: 5px 13px;
+  border: 1px solid var(--kv-line); border-radius: 99px; color: var(--kv-text); text-decoration: none; font-weight: 600; }
+html:not(.app) .row-links a:hover { border-color: var(--kv-accent); color: var(--kv-accent); }
+html:not(.app) .rows li { padding: 14px 0; }
+@keyframes kv-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+html:not(.app) .hero, html:not(.app) .app-head { animation: kv-rise .7s ease both; }
+html:not(.app) .block { animation: kv-rise .7s ease both; animation-timeline: view(); animation-range: entry 0% entry 32%; }
+@media (prefers-reduced-motion: reduce) {
+  html:not(.app) .hero, html:not(.app) .app-head, html:not(.app) .block { animation: none; }
+  html:not(.app) .apps a { transition: none; }
+  html:not(.app) .apps a:hover { transform: none; }
+}
+@media (max-width: 640px) {
+  html:not(.app) .wrap { padding: 16px 16px 56px; }
+  html:not(.app) .block { margin-top: 48px; }
+  html:not(.app) .hero { border-radius: 20px; }
+}
+
