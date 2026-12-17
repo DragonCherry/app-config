@@ -18,6 +18,7 @@ schema/notices.schema.json
 schema/notice-index.schema.json # launch notices (KKNotice), notices/<appId>/index.json
 notices/<appId>/ notices/common/ # KKNotice index.json + content.<lang>.txt / index.html, see "Launch notices"
 tools/notices-validate.mjs # node tools/notices-validate.mjs (module + CLI; also run by validate.mjs)
+tools/admin/ tools/notice.mjs # local KKNotice admin (127.0.0.1) + CLI, see "Notice admin"
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
 tools/build-site.mjs      # node tools/build-site.mjs — builds the company site (CI: --check)
 tools/deploy-cloudflare.mjs # mirrors apps/** + shared/** to Cloudflare Pages (CI on push to main; --verify [--github])
@@ -189,6 +190,48 @@ notices/common/...                     the same for notices every app shows (the
   skip silently. Outage / solo fallback when the world server fails is automatic (no JSON needed).
 - Check before pushing: `node tools/notices-validate.mjs` (also part of `node tools/validate.mjs` in CI). The validator
   is a plain module (`validate(doc, {folder, readFile, hasFile})`) an admin page can import.
+
+### Notice admin (local only) and CLI
+
+This repo is public, so there is no web page with write access. The admin is a local app on 127.0.0.1 that edits
+this working copy (best: a separate worktree on its own branch):
+
+```
+node tools/admin/server.mjs [--port 8787] [--root <working copy>] [--icons <KongKit addons/kongkit/icons/kawaii>] [--open]
+→ http://127.0.0.1:8787/
+```
+
+- Apps and their notices, create / edit / delete a notice (type, mode text|web, KST dates stored as UTC, version range,
+  platforms, show, dont_show_again, 1-2 buttons and actions, text per language with ko + en), the service switch per
+  app or common (on / off / degraded, message, block), and a live, approximate preview that follows KongKit's
+  `core/notice.gd`, `core/notice_feed.gd` and `ui/notice_popup.gd`: icon per type, the type's default buttons stacked
+  (first = primary), the 44 pt don't-show row above them, force_update / off + block as full screens without close or
+  box, degraded as the closable strip under the HUD row, web notices as the iOS web view or the Android popup.
+  `--icons` shows KongKit's own icon PNGs, read from a KongKit checkout at run time (not copied into this public repo).
+- Every save is checked with `tools/notices-validate.mjs` against the files it would leave; invalid data is refused and
+  nothing is written. Security: 127.0.0.1 only, Host checked, a per-run token in the page for every API call.
+- **Publish** = a new local branch (default `notices/<KST stamp>`) from HEAD with one commit of `notices/` only, plus its
+  diff. It never pushes; the main operator reviews the branch and pushes / merges it.
+- A service message written in the switch becomes a message-only outage notice `service-<state>-<KST stamp>`
+  (`maxAppVersion` 0.0.0, so it is never a launch popup by itself; the app shows it as the degraded strip or the
+  maintenance screen); switching back to `on` clears `message_id` and removes that notice.
+
+CLI with the same write path (for scripts and Slack): `node tools/notice.mjs --help`
+
+```
+node tools/notice.mjs list [app]
+node tools/notice.mjs add wordcurve --id winter-event-2026 --type feature --start "2026-12-24 09:00" --end "2027-01-05 09:00" \
+  --ko "겨울 이벤트\n본문" --en "Winter event\nBody" --button "ko=옷장 열기;en=Open wardrobe;action=screen:wardrobe" \
+  --button "label=KK_NOTICE_LATER;action=enter" [--platforms ios,android] [--min 1.0.3] [--dont-show today] [--dry-run]
+node tools/notice.mjs edit wordcurve winter-event-2026 --end "2027-01-10 09:00"
+node tools/notice.mjs remove wordcurve winter-event-2026
+node tools/notice.mjs service common off --ko "서버 점검\n30분 걸려요" --en "Maintenance\nAbout 30 min" [--block]
+node tools/notice.mjs service common on
+node tools/notice.mjs publish [--branch notices/xmas] [-m "..."]
+```
+
+Tests of the write path (schema-valid output, invalid input refused, server checks, publish never pushes):
+`node tools/admin/test.mjs` (also in CI).
 
 ## Credits and licences (출처·라이선스), per app
 
