@@ -253,4 +253,4 @@ add `site/apps/<appId>/notices.html` + `faq.html` (copy another app's, change `d
 
 ## Shared: more apps
 
-`shared/more-apps.json` lists our released apps for the in-app "More apps" page (settings). Only `released: true` apps are shown; the current app hides itself; kids apps show only `kidsSafe` apps and only behind the parental gate. Icons in `shared/icons/` (256 px PNG). Update this file when an app launches — no app update needed.
+`shared/more-apps.json` lists our released apps for the in-app "More apps" page (settings). Only `released: true` apps are shown; the current app hides itself; kids apps show only `kidsSafe` apps and only behind the parental gate. Icons in `shared/icons/` (256 px PNG; after replacing one, bump the `?v=` of its URL so apps download it again). Update this file when an app launches — no app update needed. `name` = the live App Store name up to its " - " subtitle, per language (a language without its own App Store localization falls back to `en`, so it is left out): every KongKit version draws each row at a fixed height, and a name that wraps to two lines (most full store names with subtitles do) overlaps the next row.
