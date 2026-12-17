@@ -337,6 +337,111 @@ test('server: token, Host and Origin checks; save valid, refuse invalid', async 
   } finally { server.close(); }
 });
 
+// ------------------------------------------------------------------------------------------- Kong World report review
+// A stand-in kong-world Worker on 127.0.0.1: records each request, answers /safety/* like the real operator routes.
+async function fakeWorld(answer) {
+  const { createServer } = await import('node:http');
+  const seen = [];
+  const world = createServer((req, res) => {
+    let body = '';
+    req.on('data', (c) => { body += c; });
+    req.on('end', () => {
+      seen.push({ method: req.method, url: req.url, key: req.headers['x-operator-key'], body: body ? JSON.parse(body) : null });
+      const [status, out] = answer(req.method, req.url, body ? JSON.parse(body) : null);
+      res.writeHead(status, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify(out));
+    });
+  });
+  await new Promise((r) => world.listen(0, '127.0.0.1', r));
+  return { world, seen, base: `http://127.0.0.1:${world.address().port}` };
+}
+async function adminWith(reports) {
+  const { server, token } = createAdminServer({ root: makeRepo(), token: 'r'.repeat(48), reports });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const call = (method, p, body, headers = {}) => fetch(base + p, { method, headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token, ...headers }, body: body && JSON.stringify(body) });
+  return { server, token, base, call };
+}
+
+test('reports: the page is served with the token; /api/reports needs it and forwards with the operator key, never shown', async () => {
+  const { reportsApi } = await import('./reports.mjs');
+  const KEY = 'operator-key-fixture-1234567890';
+  const w = await fakeWorld((method, url) => (url.startsWith('/safety/reports')
+    ? [200, { scopes: [{ scope: 'global', targets: [{ key: '00000000000000aa', open: 2 }] }] }]
+    : url.startsWith('/safety/target') ? [200, { scope: 'global', key: '00000000000000aa', reports: [], decisions: [] }]
+      : url.startsWith('/safety/log') ? [200, { room: true, lines: [{ mid: '3', text: 'hi' }] }] : [404, { error: 'not_found' }]));
+  const a = await adminWith(reportsApi({ base: w.base, key: KEY }));
+  try {
+    const page = await (await fetch(`${a.base}/reports`)).text();
+    assert.ok(page.includes(a.token) && !page.includes(KEY), 'token in the page, operator key not');
+    assert.ok((await (await fetch(`${a.base}/`)).text()).includes('href="/reports"'), 'menu entry on the notice admin');
+    assert.ok((await (await fetch(`${a.base}/reports.js`)).text()).includes('/api/reports/decide'));
+    assert.equal((await fetch(`${a.base}/api/reports`)).status, 403, 'no admin token');
+    assert.equal(w.seen.length, 0);
+    const cfg = await (await a.call('GET', '/api/reports/config')).json();
+    assert.deepEqual(cfg, { configured: true, world: w.base });
+    const res = await a.call('GET', '/api/reports?status=all');
+    const text = await res.text();
+    assert.equal(res.status, 200);
+    assert.equal(JSON.parse(text).scopes[0].targets[0].open, 2);
+    assert.ok(!text.includes(KEY));
+    assert.deepEqual([w.seen[0].url, w.seen[0].key], ['/safety/reports?status=all', KEY]);
+    await a.call('GET', '/api/reports/target?scope=global&key=00000000000000aa');
+    assert.equal(w.seen[1].url, '/safety/target?scope=global&key=00000000000000aa');
+    const log = await (await a.call('GET', '/api/reports/log?scope=global&world=public:ABCDEFGH&around=5&stage=1&uid=00000000000000aa&x=1')).json();
+    assert.deepEqual(log.lines, [{ mid: '3', text: 'hi' }]);
+    assert.equal(w.seen[2].url, '/safety/log?scope=global&world=public%3AABCDEFGH&around=5&stage=1&uid=00000000000000aa');
+    assert.equal((await a.call('GET', '/api/reports/target?scope=global')).status, 422, 'key required');
+  } finally { a.server.close(); w.world.close(); }
+});
+
+test('reports: decide sends only sanction / warn / dismiss with the allowed fields; Worker errors come back readable', async () => {
+  const { reportsApi } = await import('./reports.mjs');
+  const w = await fakeWorld((method, url, body) => (body?.key === 'none'
+    ? [400, { error: 'no_open_reports' }] : [200, { scope: 'global', decision: { id: 7, action: body?.action }, delivered: 1 }]));
+  const a = await adminWith(reportsApi({ base: w.base, key: 'k'.repeat(32) }));
+  try {
+    assert.equal((await a.call('POST', '/api/reports/decide', { scope: 'global', key: 'x', action: 'ban' })).status, 422);
+    assert.equal(w.seen.length, 0, 'refused before the Worker');
+    const ok = await (await a.call('POST', '/api/reports/decide', { scope: 'global', key: '00000000000000aa', action: 'sanction',
+      reason_code: 'spam', note: '  repeat  ', reports: [1, 'x', 2], until: 0, step: 6 })).json();
+    assert.equal(ok.decision.id, 7);
+    assert.deepEqual(w.seen[0].body, { scope: 'global', key: '00000000000000aa', action: 'sanction', reports: [1, 2], reason_code: 'spam', note: 'repeat' },
+      'the ladder step and duration are the Worker\'s, never the page\'s');
+    const twice = await a.call('POST', '/api/reports/decide', { scope: 'global', key: 'none', action: 'sanction' });
+    assert.equal(twice.status, 422);
+    assert.match((await twice.json()).errors[0], /no_open_reports/);
+  } finally { a.server.close(); w.world.close(); }
+});
+
+test('reports: without KONG_OPERATOR_KEY nothing is sent; a refused key and an unreachable Worker are explained', async () => {
+  const { reportsApi } = await import('./reports.mjs');
+  const w = await fakeWorld(() => [403, { op: 'denied' }]);
+  const none = await adminWith(reportsApi({ base: w.base, key: '' }));
+  const wrong = await adminWith(reportsApi({ base: w.base, key: 'wrong' }));
+  const gone = await adminWith(reportsApi({ base: 'http://127.0.0.1:9', key: 'k' }));
+  try {
+    assert.deepEqual(await (await none.call('GET', '/api/reports/config')).json(), { configured: false, world: w.base });
+    const off = await none.call('GET', '/api/reports');
+    assert.equal(off.status, 503);
+    assert.match((await off.json()).errors[0], /KONG_OPERATOR_KEY/);
+    assert.equal(w.seen.length, 0);
+    const refused = await wrong.call('GET', '/api/reports');
+    assert.equal(refused.status, 502);
+    assert.match((await refused.json()).errors[0], /refused the operator key/);
+    const down = await gone.call('GET', '/api/reports');
+    assert.equal(down.status, 502);
+    assert.match((await down.json()).errors[0], /unreachable/);
+  } finally { for (const x of [none, wrong, gone]) x.server.close(); w.world.close(); }
+});
+
+test('reports page script: every Worker value is escaped before it reaches the page', () => {
+  const src = fs.readFileSync(path.join(REPO, 'tools/admin/public/reports.js'), 'utf8');
+  for (const field of ['l.text', 'l.nick', 'r.verify.text', 'x.note', 'd.uid', 'r.world'])
+    assert.ok(src.includes(`esc(${field}`) || !src.includes('${' + field), `${field} escaped`);
+  assert.ok(!src.includes('innerHTML = d.') && !src.includes('KONG_OPERATOR_KEY ='), 'no raw values, no key');
+});
+
 test('preview follows KongKit: default buttons, order, box row, blocking, banner, web', async () => {
   const pv = await import('./public/preview.js');
   assert.deepEqual(pv.feedButtons({ type: 'update' }).map((b) => b.label_id), ['UPDATE', 'KK_NOTICE_LATER']);

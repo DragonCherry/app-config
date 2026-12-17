@@ -138,3 +138,30 @@ dialog { border: 0; border-radius: 12px; padding: 0; width: min(900px, 92vw); bo
 .kk-foot { flex: none; padding: calc(12 * var(--u)) calc(24 * var(--u)) calc(40 * var(--u)); display: flex; flex-direction: column; gap: calc(12 * var(--u)); }
 .kk-row { display: flex; gap: calc(12 * var(--u)); }
 .kk-row .kk-btn { flex: 1; }
+
+/* ------------------------------------------------------------------ Kong World report review (reports.html) */
+.navlink { color: #fff; text-decoration: none; border: 1px solid #ffffff40; border-radius: 8px; padding: 6px 12px; }
+.navlink.sel { background: #ffffff26; }
+.layout.reports { grid-template-columns: 300px minmax(520px, 1fr); }
+.group { font-size: 12px; font-weight: 700; color: var(--muted); margin: 10px 8px 4px; display: flex; gap: 6px; align-items: center; }
+.pad { padding: 0 8px; }
+.count.late { background: #fde4e4; color: var(--bad); font-weight: 600; }
+.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 8px; }
+.facts small { display: block; color: var(--muted); font-size: 11px; }
+.decide .row { margin: 8px 0; }
+.decide input { flex: 1; min-width: 200px; width: auto; }
+label.inline { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); }
+label.inline select { width: auto; }
+.pill.ok { background: #e2f5ea; color: var(--ok); } .pill.bad { background: #fde4e4; color: var(--bad); } .pill.muted { color: var(--muted); }
+.report.closed { opacity: .7; }
+.lines { margin: 8px 0; border-left: 3px solid var(--line); padding-left: 10px; display: flex; flex-direction: column; gap: 3px; }
+.lines.log { border-left-color: #c9d3ff; background: #f7f8ff; padding: 6px 10px; border-radius: 0 8px 8px 0; }
+.line { display: flex; gap: 8px; font-size: 13px; align-items: baseline; }
+.line .who { color: var(--muted); min-width: 110px; font-size: 12px; }
+.line .txt { flex: 1; word-break: break-word; }
+.line .when { color: var(--muted); font-size: 11px; white-space: nowrap; }
+.line.hit .txt { font-weight: 600; color: var(--bad); }
+.line.own .who { color: var(--accent); }
+table.hist { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: 13px; }
+table.hist th, table.hist td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+table.hist th { color: var(--muted); font-weight: 600; font-size: 12px; }

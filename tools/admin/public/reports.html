@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="admin-token" content="__ADMIN_TOKEN__">
+<meta name="robots" content="noindex">
+<title>신고 검토 · Kong World (local)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">신고 검토 <span class="tag">local</span></div>
+  <div class="repo" id="world">…</div>
+  <div class="top-actions">
+    <a class="navlink" href="/">공지 관리</a>
+    <a class="navlink sel" href="/reports">신고 검토</a>
+    <button id="btn-status" class="ghost">처리된 신고도 보기</button>
+    <button id="btn-reload" class="ghost">새로고침</button>
+  </div>
+</header>
+<div class="layout reports">
+  <nav class="apps" id="targets" aria-label="신고 대상"></nav>
+  <main class="work" id="detail"><p class="empty">Loading…</p></main>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="reports.js" type="module"></script>
+</body>
+</html>
