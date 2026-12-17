@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dragoncherry.github.io/app-config/schema/notice-index.schema.json",
+  "title": "Launch notices of one app (notices/<appId>/index.json) or of every app (notices/common/index.json)",
+  "description": "Read by KongKit KKNotice at launch (3 s timeout, cached, ETag) and on resume when the cache is 6 h old. Lists the active notices; each notice's content lives next to it: notices/<appId>/<id>/content.<lang>.txt (mode text: first line title, the rest plain-text body; en is the fallback) or notices/<appId>/<id>/index.html (mode web). Validate with node tools/notices-validate.mjs (also run by tools/validate.mjs in CI).",
+  "type": "object",
+  "required": ["schema", "appId", "notices"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": 1, "description": "Format version of this file. Apps ignore a file with another version (they keep their cached copy)." },
+    "appId": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "The folder name: an app id of apps/<appId>/, or \"common\" for notices every app shows." },
+    "updatedAt": { "type": "string", "format": "date-time", "description": "Optional: when this file was last edited (UTC), for people and the admin page." },
+    "service": {
+      "type": "object",
+      "description": "Remote switch of the online (Kong World) service. The stricter of the app's and common's wins (off > degraded > on).",
+      "additionalProperties": false,
+      "required": ["online"],
+      "properties": {
+        "online": { "enum": ["on", "off", "degraded"], "description": "on = normal. off = planned maintenance: every client goes solo and makes no connection attempt until on again; shows message_id (or the built-in maintenance text). degraded = stays online, shows an info banner (message_id's title, or the built-in line)." },
+        "message_id": { "type": "string", "description": "Optional: the id of a notice in this file whose text is shown for off / degraded (its dates and show policy are ignored for this)." },
+        "block": { "type": "boolean", "default": false, "description": "With off: a full-screen, non-dismissible maintenance screen (no way into the app). Use only for real emergencies." }
+      }
+    },
+    "notices": {
+      "type": "array",
+      "description": "Active notices, any order. The app shows the highest priority eligible ones, at most 2 per launch (force_update aside).",
+      "items": { "$ref": "#/$defs/notice" }
+    }
+  },
+  "$defs": {
+    "notice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Stable and unique in this file; never reused. Devices remember shown and dismissed ids, so a new id always shows again." },
+        "type": { "enum": ["outage", "feature", "update", "force_update", "info"], "description": "Sets the icon and behaviour. update = soft (Update + Later). force_update = full-screen, non-dismissible, Store button only, shown when the app version is below minSupportedVersion." },
+        "mode": { "enum": ["text", "web"], "default": "text", "description": "text = compact popup from content.<lang>.txt. web = the page <id>/index.html in the app's web view (iOS) or the browser (elsewhere). force_update is always the app's own screen." },
+        "priority": { "type": "integer", "default": 0, "description": "Higher first. Ties: force_update > outage > update > feature > info, then the newest startAt." },
+        "startAt": { "type": "string", "format": "date-time", "description": "UTC, e.g. 2026-12-24T00:00:00Z. Hidden before. Optional (= now)." },
+        "endAt": { "type": "string", "format": "date-time", "description": "UTC. Hidden from then on. Optional (= no end)." },
+        "platforms": { "type": "array", "items": { "enum": ["ios", "android"] }, "minItems": 1, "uniqueItems": true, "description": "Optional: only these platforms." },
+        "minAppVersion": { "$ref": "#/$defs/semver", "description": "Optional: only app versions >= this." },
+        "maxAppVersion": { "$ref": "#/$defs/semver", "description": "Optional: only app versions <= this." },
+        "minSupportedVersion": { "$ref": "#/$defs/semver", "description": "force_update only (required there): apps below this version are blocked until they update." },
+        "show": { "enum": ["once", "daily", "every_launch"], "default": "once", "description": "once = never again after it was shown; daily = again on a new day (KST); every_launch = at each launch." },
+        "dont_show_again": { "enum": ["forever", "today"], "default": "forever", "description": "The box on every dismissible notice: forever = 다시 보지 않기; today = 오늘 하루 보지 않기 (until the next KST midnight). Synced across the user's devices (iCloud)." },
+        "langs": { "type": "array", "items": { "$ref": "#/$defs/lang" }, "uniqueItems": true, "description": "mode text: the content.<lang>.txt files present; must include ko and en. Other languages fall back to en." },
+        "title": { "$ref": "#/$defs/localized", "description": "mode web (optional): the screen title per language (ko and en required when given)." },
+        "buttons": {
+          "type": "array", "minItems": 1, "maxItems": 2,
+          "description": "Optional, 1-2. Default: OK (enter); update: Update (store) + Later (enter); force_update: Update (store).",
+          "items": { "$ref": "#/$defs/button" }
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action"],
+      "properties": {
+        "label_id": { "type": "string", "pattern": "^[A-Z0-9_]+$", "description": "A string key the app translates (KongKit: KK_NOTICE_OK, KK_NOTICE_LATER, KK_NOTICE_MORE, KK_NOTICE_QUIT, UPDATE, CLOSE)." },
+        "text": { "$ref": "#/$defs/localized", "description": "Or the label per language (ko and en required)." },
+        "action": { "type": "string", "pattern": "^(enter|store|quit|url:https://.+|screen:(wardrobe|rankings|settings|village))$", "description": "enter = close and continue; url:<https URL> = open it (web view on iOS, browser elsewhere); store = this app's store page; screen:<id> = enter the app on that screen (wardrobe, rankings, settings, village); quit = Android closes the app, iOS shows a 'please close the app' screen (never exits). Blocking notices ignore enter." },
+        "then": { "enum": ["stay", "enter"], "default": "stay", "description": "url only: after opening, stay on the notice or enter the app." }
+      }
+    },
+    "semver": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "lang": { "type": "string", "pattern": "^[a-z]{2}(_[A-Z]{2})?$", "description": "ko, en, ja, zh_CN, zh_TW, es, fr, de, pt_BR, ru, it, tr, id, vi, th, ar, hi, bn, ur, ms, pl, uk, nl, sv, da, nb, fi" },
+    "localized": {
+      "type": "object",
+      "required": ["ko", "en"],
+      "propertyNames": { "pattern": "^[a-z]{2}(_[A-Z]{2})?$" },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  }
+}

@@ -11,6 +11,7 @@ jobs:
         with:
           node-version: 22
       - run: node tools/validate.mjs
+      - run: node tools/notices-validate.mjs --selftest
       - run: node tools/build-site.mjs --check
   # main = what GitHub Pages publishes; the same apps/** and shared/** files go to Cloudflare Pages
   # (docs/server-migration.md). Apps read Cloudflare first and fall back to GitHub Pages.

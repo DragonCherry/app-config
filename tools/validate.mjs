@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import * as notices from './notices-validate.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const configSchema = JSON.parse(fs.readFileSync(path.join(root, 'schema/config.schema.json'), 'utf8'));
@@ -109,5 +110,28 @@ for (const id of fs.readdirSync(appsDir)) {
     }
   }
 }
+// KKNotice launch notices: notices/<appId>/index.json and notices/common/index.json (tools/notices-validate.mjs,
+// schema/notice-index.schema.json), plus their content files; the legacy notices.json and storeUrls rules too.
+const launchIds = [];
+const nDir = path.join(root, 'notices');
+const readRel = (p) => { try { return fs.readFileSync(path.join(root, p), 'utf8'); } catch { return null; } };
+for (const id of fs.existsSync(nDir) ? fs.readdirSync(nDir) : []) {
+  const f = path.join(nDir, id, 'index.json');
+  if (!fs.existsSync(f)) continue;
+  if (id !== 'common' && !ids.has(id)) errors.push(`notices/${id}: no apps/${id}/config.json (folder must be an app id or "common")`);
+  const doc = readJson(f, `notices/${id}/index.json`);
+  if (!doc) continue;
+  const r = notices.validate(doc, { folder: id, readFile: readRel, hasFile: (p) => fs.existsSync(path.join(root, p)) });
+  for (const e of r.errors) errors.push(`notices/${id}/index.json: ${e}`);
+  for (const w of r.warnings) console.warn(`warn notices/${id}/index.json: ${w}`);
+  launchIds.push(id);
+}
+for (const id of fs.readdirSync(appsDir)) {
+  const nf = path.join(appsDir, id, 'notices.json');
+  if (fs.existsSync(nf)) for (const e of notices.validateLegacy(readJson(nf, `${id}/notices.json`), { folder: id }).errors) errors.push(`${id}/notices.json: ${e}`);
+  const cf = path.join(appsDir, id, 'config.json');
+  if (fs.existsSync(cf)) for (const e of notices.validateStoreUrls(readJson(cf, id)).errors) errors.push(`${id}/config.json: ${e}`);
+}
+for (const e of notices.selfTest()) errors.push(`notices-validate self test: ${e}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`ok: ${[...ids].join(', ')}; notices: ${[...noticeIds].join(', ')}; credits: ${[...creditIds].join(', ')}`);
+console.log(`ok: ${[...ids].join(', ')}; notices: ${[...noticeIds].join(', ')}; credits: ${[...creditIds].join(', ')}; launch notices: ${launchIds.join(', ')}`);

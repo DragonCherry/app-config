@@ -15,6 +15,9 @@ apps/
   <appId>/page.json       # that app's introduction on the company site, see "Company site"
 schema/config.schema.json # the format every config must follow
 schema/notices.schema.json
+schema/notice-index.schema.json # launch notices (KKNotice), notices/<appId>/index.json
+notices/<appId>/ notices/common/ # KKNotice index.json + content.<lang>.txt / index.html, see "Launch notices"
+tools/notices-validate.mjs # node tools/notices-validate.mjs (module + CLI; also run by validate.mjs)
 tools/validate.mjs        # node tools/validate.mjs — runs in CI on every push
 tools/build-site.mjs      # node tools/build-site.mjs — builds the company site (CI: --check)
 tools/deploy-cloudflare.mjs # mirrors apps/** + shared/** to Cloudflare Pages (CI on push to main; --verify [--github])
@@ -144,6 +147,48 @@ offline / loading texts: `site-src/strings.json` (`notices.*`), stamped into `kk
 Page query (set by the app): `lang`, `app=1` (native look: no web header/footer, links shown as plain text),
 `theme=light|dark`, `bg` / `card` / `text` / `accent` (hex without `#`), `kids=1` (no outside links, not even mail).
 Shared look and logic: `site/kk-page.css`, `site/kk-page.js` (no tracking, no cookies, no storage).
+
+## Launch notices (KongKit KKNotice): notices/
+
+The popups an app shows at launch (KongKit `KKNotice`, KongKit >= feature/kk-notice). Content lives only here; the
+apps bundle nothing but the outage / solo / maintenance fallback texts. Format: `schema/notice-index.schema.json`
+(every field documented). Mirrored to Cloudflare Pages like `apps/**`.
+
+```
+notices/<appId>/index.json             {"schema": 1, "appId", "service": {...}, "notices": [...]}  (empty list = nothing)
+notices/<appId>/<id>/content.<lang>.txt  mode "text": first line = title, the rest = plain-text body (ko + en required)
+notices/<appId>/<id>/index.html        mode "web": the page (in-app web view on iOS, the browser elsewhere)
+notices/common/...                     the same for notices every app shows (the app's own file wins on an id)
+```
+
+```json
+{
+  "schema": 1,
+  "appId": "wordcurve",
+  "service": { "online": "on" },
+  "notices": [
+    { "id": "winter-event-2026", "type": "feature", "mode": "text", "priority": 5,
+      "startAt": "2026-12-24T00:00:00Z", "endAt": "2027-01-05T00:00:00Z", "platforms": ["ios", "android"],
+      "minAppVersion": "1.0.3", "show": "once", "dont_show_again": "forever", "langs": ["ko", "en"],
+      "buttons": [{ "text": { "ko": "옷장 열기", "en": "Open wardrobe" }, "action": "screen:wardrobe" },
+                  { "label_id": "KK_NOTICE_LATER", "action": "enter" }] }
+  ]
+}
+```
+
+- `type`: `outage` | `feature` | `update` (soft: Update + Later) | `force_update` (full screen, no way past, needs
+  `minSupportedVersion`) | `info`. `priority`: higher first; at most 2 notices per launch.
+- `show`: `once` | `daily` (new KST day) | `every_launch`. `dont_show_again`: `forever` (다시 보지 않기) | `today`
+  (오늘 하루 보지 않기, until KST midnight); synced across the user's devices. A new `id` always shows again: never reuse ids.
+- `buttons` (1-2): `label_id` (an app string key, e.g. `KK_NOTICE_OK`, `KK_NOTICE_LATER`, `KK_NOTICE_MORE`, `UPDATE`)
+  or `text` per language; `action`: `enter` | `url:<https URL>` (+ `then`: `stay` | `enter`) | `store` |
+  `screen:wardrobe|rankings|settings|village` | `quit` (Android closes; iOS shows a "please close the app" screen).
+- `service.online`: `off` = maintenance (every client solo, no connection attempts; `block: true` = full-screen
+  maintenance screen), `degraded` = online with an info banner; `message_id` = the notice whose text to show.
+- The apps fetch at launch (3 s timeout, cached with ETag) and on resume when the copy is 6 h old; offline they
+  skip silently. Outage / solo fallback when the world server fails is automatic (no JSON needed).
+- Check before pushing: `node tools/notices-validate.mjs` (also part of `node tools/validate.mjs` in CI). The validator
+  is a plain module (`validate(doc, {folder, readFile, hasFile})`) an admin page can import.
 
 ## Credits and licences (출처·라이선스), per app
 
