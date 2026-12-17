@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kong Villain app credits & licenses (KongKit KKCreditsSheet, Settings → 출처·라이선스)",
+  "type": "object",
+  "required": ["schemaVersion", "appId", "updated", "groups"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "appId": {"type": "string", "minLength": 1},
+    "updated": {"type": "string", "format": "date-or-date-time"},
+    "groups": {"type": "array", "items": {"$ref": "#/$defs/group"}}
+  },
+  "$defs": {
+    "group": {
+      "type": "object",
+      "required": ["id", "title_key", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "enum": ["weather", "sky", "music", "fonts", "voice", "art", "content", "oss"]},
+        "title_key": {"type": "string", "pattern": "^KK_CREDITS_[A-Z]+$"},
+        "items": {"type": "array", "items": {"$ref": "#/$defs/item"}}
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "text": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+        "key": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+        "license": {"type": "string", "minLength": 1},
+        "license_id": {"type": "string", "enum": ["OFL-1.1", "OpenRAIL-M", "MIT-onnxruntime", "MIT-Phosphor", "MIT-Godot", "Godot-third-party", "BSD-3-d3-celestial", "CC-BY-4.0", "CC-BY-SA-4.0", "Apache-2.0"]},
+        "url": {"type": "string", "format": "uri"}
+      }
+    }
+  }
+}

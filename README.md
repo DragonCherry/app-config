@@ -11,6 +11,7 @@ apps/
   _template/config.json   # copy this for a new app
   <appId>/config.json     # one folder per app (folder name = appId)
   <appId>/notices.json    # that app's announcements (Settings → 공지사항), see "Notices and FAQ"
+  <appId>/credits.json    # that app's credits & licences (Settings → 출처·라이선스), see "Credits and licences"
   <appId>/page.json       # that app's introduction on the company site, see "Company site"
 schema/config.schema.json # the format every config must follow
 schema/notices.schema.json
@@ -143,6 +144,16 @@ offline / loading texts: `site-src/strings.json` (`notices.*`), stamped into `kk
 Page query (set by the app): `lang`, `app=1` (native look: no web header/footer, links shown as plain text),
 `theme=light|dark`, `bg` / `card` / `text` / `accent` (hex without `#`), `kids=1` (no outside links, not even mail).
 Shared look and logic: `site/kk-page.css`, `site/kk-page.js` (no tracking, no cookies, no storage).
+
+## Credits and licences (출처·라이선스), per app
+
+Every attribution and licence an app needs lives in `apps/<appId>/credits.json` (format:
+`schema/credits.schema.json`), shown by KongKit's KKCreditsSheet from the one Settings row 출처·라이선스. Groups in
+order: weather, sky, music, fonts, voice, art, content, oss. An item has a name and `text` per language (`en`
+required as the fallback) or `key` (a string the app already translates), plus optional `license`, `license_id`
+(full text bundled in KongKit's KKLicenses, readable offline) and `url` (opened in the system browser). The app ships
+the same file as `res://credits.json` (shown at once and offline); a newer `updated` here replaces it on the next
+open. Validate with `node tools/validate.mjs`.
 
 ## Add a new app
 

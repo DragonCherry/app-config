@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Validate every apps/<id>/config.json against schema/config.schema.json and every apps/<id>/notices.json against
-// schema/notices.schema.json (no dependencies).
+// schema/notices.schema.json, and apps/<id>/credits.json against schema/credits.schema.json (no dependencies).
 // Usage: node tools/validate.mjs   (exit 1 on any error)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const configSchema = JSON.parse(fs.readFileSync(path.join(root, 'schema/config.schema.json'), 'utf8'));
 const noticesSchema = JSON.parse(fs.readFileSync(path.join(root, 'schema/notices.schema.json'), 'utf8'));
+const creditsSchema = JSON.parse(fs.readFileSync(path.join(root, 'schema/credits.schema.json'), 'utf8'));
+const creditIds = new Set();
 const errors = [];
 
 function isDate(s) { return typeof s === 'string' && !Number.isNaN(Date.parse(s)) && /T/.test(s); }
@@ -93,6 +95,19 @@ for (const id of fs.readdirSync(appsDir)) {
       noticeIds.add(id);
     }
   }
+  const cf = path.join(appsDir, id, 'credits.json');
+  if (fs.existsSync(cf)) {
+    const doc = readJson(cf, `${id}/credits.json`);
+    if (doc) {
+      check(doc, creditsSchema, `${id}/credits.json`, creditsSchema);
+      if (doc.appId !== id) errors.push(`${id}/credits.json: appId "${doc.appId}" must equal the folder name`);
+      for (const g of doc.groups || []) for (const it of g.items || []) {
+        if (!it.text && !it.key && !it.license) errors.push(`${id}/credits.json: ${g.id} "${it.name}" needs text, key or license`);
+        if (it.text && !it.text.en) errors.push(`${id}/credits.json: ${g.id} "${it.name}" text needs an en fallback`);
+      }
+      creditIds.add(id);
+    }
+  }
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`ok: ${[...ids].join(', ')}; notices: ${[...noticeIds].join(', ')}`);
+console.log(`ok: ${[...ids].join(', ')}; notices: ${[...noticeIds].join(', ')}; credits: ${[...creditIds].join(', ')}`);
