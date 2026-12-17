@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="admin-token" content="__ADMIN_TOKEN__">
+<meta name="robots" content="noindex">
+<title>KKNotice admin (local)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">KKNotice admin <span class="tag">local</span></div>
+  <div class="repo" id="repo">…</div>
+  <div class="top-actions">
+    <button id="btn-validate" class="ghost">Validate all</button>
+    <button id="btn-publish" class="primary">Publish…</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="apps" id="apps" aria-label="Apps"></nav>
+  <main class="work" id="work">
+    <p class="empty">Loading…</p>
+  </main>
+  <aside class="preview" id="preview" aria-label="Preview"></aside>
+</div>
+<div class="toast" id="toast" hidden></div>
+<dialog id="publish-dialog">
+  <form method="dialog" class="dlg">
+    <h2>Publish: local branch + commit</h2>
+    <p class="hint">Creates a new branch from the current commit with the changes under <code>notices/</code> and shows the diff.
+      It never pushes: the main operator reviews the branch and pushes it.</p>
+    <div id="publish-changes" class="changes"></div>
+    <label>Branch <input id="publish-branch" placeholder="notices/YYYYMMDD-HHMM (default)"></label>
+    <label>Commit message <input id="publish-message" placeholder="Launch notices: &lt;apps&gt; (default)"></label>
+    <div id="publish-errors" class="errors"></div>
+    <pre id="publish-diff" class="diff" hidden></pre>
+    <div class="row end">
+      <button value="cancel" class="ghost">Close</button>
+      <button id="publish-go" class="primary" type="button">Create branch + commit</button>
+    </div>
+  </form>
+</dialog>
+<script src="app.js" type="module"></script>
+</body>
+</html>
