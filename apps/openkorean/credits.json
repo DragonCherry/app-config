@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "appId": "openkorean",
+  "updated": "2026-12-17T12:00:00Z",
+  "groups": [
+    {
+      "id": "weather",
+      "title_key": "KK_CREDITS_WEATHER",
+      "items": [
+        {
+          "name": "MET Norway (Norwegian Meteorological Institute)",
+          "text": {
+            "en": "The village weather uses MET Norway's Locationforecast data, adapted (the reading for the current hour of your area).",
+            "ko": "마을 날씨는 노르웨이 기상청(MET Norway) Locationforecast 데이터를 가공해 씁니다(사는 지역의 현재 시각 예보)."
+          },
+          "license": "CC BY 4.0",
+          "license_id": "CC-BY-4.0",
+          "url": "https://api.met.no/"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title_key": "KK_CREDITS_MUSIC",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Village background music made for this app with Suno (suno.com).",
+            "ko": "이 앱을 위해 Suno(suno.com)로 만든 마을 배경음악."
+          },
+          "url": "https://suno.com"
+        }
+      ]
+    },
+    {
+      "id": "fonts",
+      "title_key": "KK_CREDITS_FONTS",
+      "items": [
+        {
+          "name": "Noto Sans SC, Thai, Arabic (subsets)",
+          "text": {
+            "en": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors.",
+            "ko": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors."
+          },
+          "license": "SIL Open Font License 1.1",
+          "license_id": "OFL-1.1",
+          "url": "https://openfontlicense.org/"
+        },
+        {
+          "name": "Noto Naskh Arabic UI, Noto Sans Bengali (KongKit subsets)",
+          "text": {
+            "en": "Copyright The Noto Project Authors.",
+            "ko": "Copyright The Noto Project Authors."
+          },
+          "license": "SIL Open Font License 1.1",
+          "license_id": "OFL-1.1",
+          "url": "https://github.com/notofonts"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title_key": "KK_CREDITS_VOICE",
+      "items": [
+        {
+          "name": "Supertonic 3 (Supertone), modified",
+          "text": {
+            "en": "On-device voice: weights converted to float16 by Kong Villain, architecture unchanged. The voice is synthetic (AI).",
+            "ko": "기기 안에서 읽어 주는 음성: Kong Villain이 가중치를 float16으로 변환했고 구조는 바꾸지 않았습니다. 합성(AI) 음성입니다."
+          },
+          "license": "BigScience OpenRAIL-M",
+          "license_id": "OpenRAIL-M",
+          "url": "https://huggingface.co/Supertone/supertonic-3"
+        },
+        {
+          "name": "ONNX Runtime (Microsoft)",
+          "license": "MIT",
+          "license_id": "MIT-onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title_key": "KK_CREDITS_ART",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Characters, villages, icons and illustrations made for Kong Villain apps. Tier villages are illustrated adaptations of the photographs below.",
+            "ko": "콩빌런 앱을 위해 만든 캐릭터·마을·아이콘·그림. 티어 마을은 아래 사진을 참고해 새로 그린 그림입니다."
+          }
+        },
+        {
+          "name": "1. Historic Village of Naganeupseong 10",
+          "text": {
+            "en": "Ulrich Lange, Bochum, Germany, 2011 · CC BY 3.0"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Historic_Village_of_Naganeupseong_10.jpg",
+          "license": "CC BY 3.0"
+        },
+        {
+          "name": "2. Dosanseowon3",
+          "text": {
+            "en": "Uriah923, 2000 · Public domain by author"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Dosanseowon3.jpg"
+        },
+        {
+          "name": "3. 가회동 백인제 가옥 안채",
+          "text": {
+            "en": "Korea Heritage Service · KOGL Type 1"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:%EA%B0%80%ED%9A%8C%EB%8F%99_%EB%B0%B1%EC%9D%B8%EC%A0%9C_%EA%B0%80%EC%98%A5_%EC%95%88%EC%B1%84.jpg",
+          "license": "KOGL Type 1"
+        },
+        {
+          "name": "4. 0288 Seongyojang",
+          "text": {
+            "en": "Korea Tourism Organization, 2020 · KOGL Type 1"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:0288_Seongyojang.jpg",
+          "license": "KOGL Type 1"
+        },
+        {
+          "name": "5. 경복궁 근정전 전경 (2013-08)",
+          "text": {
+            "en": "Cultural Heritage Administration, 2013 · KOGL Type 1"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EA%B7%BC%EC%A0%95%EC%A0%84_%EC%A0%84%EA%B2%BD_%282013-08%29.jpg",
+          "license": "KOGL Type 1"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title_key": "KK_CREDITS_CONTENT",
+      "items": [
+        {
+          "name": "국립국어원 (National Institute of Korean Language)",
+          "text": {
+            "ko": "어휘·문법 등급: 국립국어원 「국제 통용 한국어 교육 표준 교육과정 적용 연구 (4단계)」(2017), 공공누리 제1유형. 빈도: 국립국어원 「현대 국어 사용 빈도 조사」(2002), 공공누리 제1유형.",
+            "en": "Word and grammar levels: National Institute of Korean Language, \"Applied research on the International Standard Curriculum for Korean (phase 4)\" (2017), KOGL Type 1. Frequency: National Institute of Korean Language, \"Survey of word frequency in modern Korean\" (2002), KOGL Type 1."
+          },
+          "license": "KOGL Type 1",
+          "url": "https://www.kogl.or.kr/info/license.do"
+        },
+        {
+          "name": "국립국어원 · 한국어 학습용 어휘 목록 (2003)",
+          "key": "CONTENT_CREDITS_2003",
+          "license": "KOGL Type 1",
+          "url": "https://www.kogl.or.kr/info/license.do"
+        },
+        {
+          "name": "TOPIK",
+          "key": "TOPIK_NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "oss",
+      "title_key": "KK_CREDITS_OSS",
+      "items": [
+        {
+          "name": "Godot Engine",
+          "text": {
+            "en": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur.",
+            "ko": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur."
+          },
+          "license": "MIT",
+          "license_id": "MIT-Godot",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Godot Engine third-party components (fonts, libraries)",
+          "license": "various",
+          "license_id": "Godot-third-party",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Sentry SDK for Godot",
+          "license": "MIT",
+          "url": "https://github.com/getsentry/sentry-godot"
+        }
+      ]
+    }
+  ]
+}
