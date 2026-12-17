@@ -2,8 +2,9 @@
   "appId": "openkorean",
   "order": 20,
   "listed": true,
-  "status": "coming-soon",
-  "appStoreId": "",
+  "group": "education",
+  "status": "released",
+  "appStoreId": "6846158018",
   "kids": false,
   "platforms": [
     "iPhone",

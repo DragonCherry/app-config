@@ -57,6 +57,7 @@ const ICON = {
 const ASSETV = createHash('sha256').update(['site/site.css', 'site/site-chrome.css', 'site/site.js'].map((p) => fs.readFileSync(path.join(root, p))).join('')).digest('hex').slice(0, 10);
 const STATUS = { released: LABELS['status.released'], 'coming-soon': LABELS['status.coming-soon'], hold: LABELS['status.hold'] };
 
+const GROUPS = ['education', 'board'];
 const apps = [];
 for (const id of fs.readdirSync(path.join(root, 'apps'))) {
   const f = path.join(root, 'apps', id, 'page.json');
@@ -79,6 +80,8 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
       try { need(a.hook?.[k], `${id}/page.json hook.${k}`); } catch (e) { errors.push(e.message); }
     }
   }
+  // company page section (owner 2026-12-18: each app once; it was a CSS nth-child split that broke when apps were added)
+  if (a.listed && !GROUPS.includes(a.group)) errors.push(`${id}/page.json: listed apps need group ${GROUPS.join(' or ')}`);
   if (!fs.existsSync(path.join(root, `site/assets/icons/${id}.png`))) errors.push(`missing site/assets/icons/${id}.png`);
   for (const s of a.screenshots || []) if (!fs.existsSync(path.join(root, 'site', s))) errors.push(`${id}: missing screenshot site/${s}`);
   apps.push(a);
@@ -218,7 +221,7 @@ function storeBlock(a, root = '../') {
 
 
 // index
-const cards = listed.map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${osStatus(a)}</span></span></a></li>`).join('\n');
+const cards = (group) => listed.filter((a) => a.group === group).map((a) => `    <li><a href="apps/${a.appId}.html"><img class="app-icon" src="assets/icons/${a.appId}.png" width="56" height="56" alt=""><span class="body"><strong>${t(a.name)}</strong><span class="tagline">${t(a.tagline)}</span><span class="status">${osStatus(a)}</span></span></a></li>`).join('\n');
 const philosophy = company.philosophy.map((p) => `    <div><dt>${t(p.title)}</dt><dd>${t(p.body)}</dd></div>`).join('\n');
 // what we do (media content, software): same clean list as the philosophy, with a line icon
 const work = company.work.map((w, i) => {
@@ -228,7 +231,7 @@ const work = company.work.map((w, i) => {
 const channels = company.channels.map((c) => `    <li><a class="external" href="${c.url}" rel="noopener">${t(c.name)}</a></li>`).join('\n');
 page('site/index.html', '', null, `${company.name.ko} · ${company.name.en}`,
   `${company.intro.ko} ${listed.map((a) => a.name.ko).join(', ')}. ${company.intro.en} ${listed.map((a) => a.name.en).join(', ')}.`,
-  fill(tpl('index'), { ...L, companyName: t(company.name), headline: t(company.headline), intro: t(company.intro), appCards: cards, contact: contact(null), workTitle: t(company.workTitle, 'workTitle'), work, philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
+  fill(tpl('index'), { ...L, companyName: t(company.name), headline: t(company.headline), intro: t(company.intro), appCardsEducation: cards('education'), appCardsBoard: cards('board'), contact: contact(null), workTitle: t(company.workTitle, 'workTitle'), work, philosophyTitle: t(company.philosophyTitle), philosophy, channelsTitle: t(company.channelsTitle), channels }));
 
 // support
 const rows = listed.map((a) => `    <li><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><a class="name" href="apps/${a.appId}.html">${t(a.name)}</a><span class="row-links"><a href="apps/${a.appId}/faq.html">${L['label.faq']}</a><a href="apps/${a.appId}.html#contact">${L['label.contact']}</a></span></li>`).join('\n');

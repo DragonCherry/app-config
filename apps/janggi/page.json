@@ -2,6 +2,7 @@
   "appId": "janggi",
   "order": 60,
   "listed": true,
+  "group": "board",
   "status": "coming-soon",
   "appStoreId": "6843582977",
   "kids": false,

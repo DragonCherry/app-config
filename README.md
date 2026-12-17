@@ -42,7 +42,9 @@ Static pages built from one set of templates: change the format once, rebuild, c
 - **Add an app page**: copy `apps/_template/page.json` to `apps/<appId>/page.json`, set `appId`, texts (all 16 languages),
   `order`, and put its 256 px icon at `site/assets/icons/<appId>.png`; add its row facts to `privacy.html`; build.
 - Fields: `listed` (false = page exists but is not on the index, footer or support page; used while on hold),
-  `status` (`coming-soon` | `released` | `hold`), `appStoreId` (the App Store link appears only when `released`),
+  `group` (`education` | `board`: the index section the app is listed in, once; required for listed apps),
+  `name` (the App Store name in each language; a language without its own App Store localization shows the
+  primary-locale name, as the store does), `status` (`coming-soon` | `released` | `hold`), `appStoreId` (the App Store link appears only when `released`),
   `kids` (parent wording for contact, "collects nothing" in the privacy table), `platforms`,
   `hook` (`headline` + `intro`: the page's lead under the title, one catchy line or question + one plain sentence;
   required for listed apps; true to the app, "free for life", never "ad-free"; kids apps speak to parents), `features`, `note`,

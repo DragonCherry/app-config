@@ -115,6 +115,9 @@ html.app .app-icon { border-color: var(--kv-line); }
 .work div { display: flex; gap: 12px; align-items: flex-start; }
 .work .ico { width: 22px; height: 22px; margin-top: 2px; color: var(--kv-accent); }
 .work .work-text { flex: 1 1 auto; min-width: 0; }
+/* the title never breaks inside a word (it was squeezed to "Me/dia/con/tent" on phones); phones stack title over text */
+.work .work-text dt { flex: none; overflow-wrap: normal; }
+@media (max-width: 640px) { .work .work-text { display: block; } }
 .channels { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .channels a { display: inline-block; padding: 9px 16px; border: 1px solid var(--kv-line); border-radius: 10px; color: inherit; text-decoration: none; font-weight: 600; font-size: 14px; }
 .channels a:hover { border-color: var(--kv-accent); }
@@ -154,15 +157,9 @@ html:not(.app) .apps { gap: 16px; }
 html:not(.app) .apps a { background: var(--card); border-radius: 20px; padding: 22px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
 html:not(.app) .apps a:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(8,24,48,.14); }
 html:not(.app) .apps strong { font-size: 17px; letter-spacing: -0.01em; }
-/* education / board-game split: card order is wordcurve, openkorean, kidscoding,
-   kongenglish, janggi, reversi, gomoku, sudoku, timestables, audiocutplay */
+/* education / board-game split: the build puts each app in one list (page.json "group") */
 html:not(.app) .app-group { font-size: 19px; margin: 30px 0 14px; }
 html:not(.app) .app-group:first-of-type { margin-top: 4px; }
-html:not(.app) .apps-edu li:nth-child(5), html:not(.app) .apps-edu li:nth-child(6),
-html:not(.app) .apps-edu li:nth-child(7), html:not(.app) .apps-edu li:nth-child(8) { display: none; }
-html:not(.app) .apps-board li:nth-child(1), html:not(.app) .apps-board li:nth-child(2),
-html:not(.app) .apps-board li:nth-child(3), html:not(.app) .apps-board li:nth-child(4),
-html:not(.app) .apps-board li:nth-child(9), html:not(.app) .apps-board li:nth-child(10) { display: none; }
 html:not(.app) .app-head { background: linear-gradient(150deg, var(--night-2), var(--night)); color: #f4f7fc;
   border-radius: 24px; padding: clamp(24px, 5vw, 40px); }
 html:not(.app) .app-head .tagline, html:not(.app) .app-head .meta, html:not(.app) .app-head .status { color: #c9d8ee; }

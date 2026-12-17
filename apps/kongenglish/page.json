@@ -2,8 +2,9 @@
   "appId": "kongenglish",
   "order": 40,
   "listed": true,
-  "status": "coming-soon",
-  "appStoreId": "",
+  "group": "education",
+  "status": "released",
+  "appStoreId": "6844622585",
   "kids": true,
   "platforms": [
     "iPhone",

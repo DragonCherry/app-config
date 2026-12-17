@@ -2,6 +2,7 @@
   "appId": "_template",
   "order": 100,
   "listed": false,
+  "group": "education",
   "status": "coming-soon",
   "appStoreId": "",
   "kids": false,
