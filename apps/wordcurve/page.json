@@ -93,7 +93,7 @@
       "마을과 실력 평가: 시작의 섬에서 설레는 평원, 희망의 마을, 기회의 도시, 도약의 수도까지. 실력 평가로 내 수준을 찾고 마을이 자라는 게 눈에 보여요",
       "16개 언어 뜻: 단어 뜻을 한국어를 비롯한 16개 언어로 볼 수 있어요",
       "iCloud 동기화: 진도는 기기에 저장되고 내 iCloud로 동기화돼요",
-      "계정도 결제도 없이 사업이 존속하는 한 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
+      "계정 없이 사업이 존속하는 한 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
     ],
     "en": [
       "Go at your own pace. Try a question at your level, take a break and pick up where you left off.",
@@ -104,7 +104,7 @@
       "Villages and level test: from the Island of Beginnings through the Plains of Excitement, the Village of Hope and the City of Opportunity to the Capital of Leaps. Find your level and watch your village grow",
       "Meanings in 16 languages: see what each word means in English, Korean, Japanese, Spanish and 12 more languages",
       "iCloud sync: progress is saved on your device and synced with your own iCloud",
-      "No account needed, no payment, free for life for as long as the business continues (a small banner may appear to help keep the app running)"
+      "No account needed, free for life for as long as the business continues (a small banner may appear to help keep the app running)"
     ],
     "ja": [
       "自分のペースで、今のレベルに合った問題を。ひと休みしたら、続きから始められます。",
@@ -115,7 +115,7 @@
       "ランクテストとランク：ランクテストで今の実力を知り、ブロンズからダイヤモンドまで、上達が目に見えてわかります",
       "16言語で意味を表示：単語の意味を日本語をはじめ16の言語で確認できます",
       "iCloudで同期：学習データは端末に保存され、ご自身のiCloudで同期されます",
-      "アカウントも支払いも不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
+      "アカウント不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
     ],
     "zh_CN": [
       "按自己的节奏做适合自己水平的题，休息后再接着学。",
@@ -126,7 +126,7 @@
       "段位测试与段位：通过段位测试找到你的起点，从青铜一路升到钻石，进步看得见",
       "16 种语言释义：单词释义可用简体中文等 16 种语言查看",
       "iCloud 同步：学习进度保存在设备上，并通过你自己的 iCloud 同步",
-      "无需账号，无需付费，永久免费（为维持运营，可能会出现小小的横幅）"
+      "无需账号，永久免费（为维持运营，可能会出现小小的横幅）"
     ],
     "zh_TW": [
       "照自己的步調做適合自己程度的題目，休息後再接著學。",
@@ -137,7 +137,7 @@
       "段位測驗與段位：用段位測驗找到你的起點，從青銅一路升到鑽石，進步看得見",
       "16 種語言解釋：單字的意思可以用繁體中文等 16 種語言查看",
       "iCloud 同步：學習進度儲存在裝置上，並透過你自己的 iCloud 同步",
-      "不需帳號、不用付費，終身免費（為維持營運，可能會出現小型橫幅）"
+      "不需帳號，終身免費（為維持營運，可能會出現小型橫幅）"
     ],
     "es": [
       "Practica a tu ritmo con ejercicios de tu nivel. Descansa y retoma la práctica donde la dejaste.",
@@ -148,7 +148,7 @@
       "Prueba de nivel y rangos: descubre tu nivel con la prueba inicial y sube de Bronce a Diamante viendo cómo avanzas",
       "Significados en 16 idiomas: consulta el significado de cada palabra en español, inglés, coreano, japonés y 12 idiomas más",
       "Sincronización con iCloud: tu progreso se guarda en tu dispositivo y se sincroniza con tu propio iCloud",
-      "Sin cuenta, sin pagos, gratis de por vida (puede aparecer un pequeño banner para mantener la app)"
+      "Sin cuenta, gratis de por vida (puede aparecer un pequeño banner para mantener la app)"
     ],
     "fr": [
       "À votre rythme, faites des exercices de votre niveau. Après une pause, reprenez là où vous en étiez.",
@@ -159,7 +159,7 @@
       "Test de niveau et rangs : trouvez votre niveau grâce au test, puis grimpez de Bronze à Diamant en voyant vos progrès",
       "Des définitions en 16 langues : voyez le sens de chaque mot en français, en anglais, en coréen, en japonais et dans 12 autres langues",
       "Synchronisation iCloud : votre progression est enregistrée sur votre appareil et synchronisée avec votre propre iCloud",
-      "Sans compte, sans paiement, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’app)"
+      "Sans compte, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’app)"
     ],
     "de": [
       "Übe in deinem Tempo mit Aufgaben auf deinem Niveau. Nach einer Pause machst du dort weiter, wo du aufgehört hast.",
@@ -170,7 +170,7 @@
       "Einstufungstest und Ränge: Finde mit dem Einstufungstest dein Niveau und steig von Bronze bis Diamant auf",
       "Bedeutungen in 16 Sprachen: Sieh die Bedeutung jedes Wortes auf Deutsch, Englisch, Koreanisch, Japanisch und in 12 weiteren Sprachen",
       "iCloud-Synchronisierung: Dein Fortschritt wird auf deinem Gerät gespeichert und mit deiner eigenen iCloud synchronisiert",
-      "Kein Account, keine Zahlung, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
+      "Kein Account, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
     ],
     "pt_BR": [
       "Faça exercícios do seu nível no seu ritmo. Depois de uma pausa, retome de onde parou.",
@@ -181,7 +181,7 @@
       "Teste de nível e ranks: descubra seu nível com o teste e suba do Bronze ao Diamante vendo sua evolução",
       "Significados em 16 idiomas: veja o significado de cada palavra em português, inglês, coreano, japonês e mais 12 idiomas",
       "Sincronização com o iCloud: seu progresso fica salvo no aparelho e é sincronizado com o seu próprio iCloud",
-      "Sem conta, sem pagamento, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
+      "Sem conta, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
     ],
     "ru": [
       "Решайте задания своего уровня в удобном темпе. После перерыва можно продолжить с того места, где вы остановились.",
@@ -192,7 +192,7 @@
       "Тест уровня и ранги: определите свой уровень с помощью теста и поднимайтесь от Бронзы до Алмаза, наблюдая за своим прогрессом",
       "Значения на 16 языках: смотрите значение каждого слова на русском, английском, корейском, японском и ещё 12 языках",
       "Синхронизация с iCloud: прогресс сохраняется на устройстве и синхронизируется через ваш собственный iCloud",
-      "Без аккаунта и оплаты, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
+      "Без аккаунта, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
     ],
     "it": [
       "Fai esercizi del tuo livello con i tuoi tempi. Dopo una pausa puoi riprendere da dove avevi lasciato.",
@@ -203,7 +203,7 @@
       "Test di livello e gradi: scopri il tuo livello con il test e sali da Bronzo a Diamante vedendo i tuoi progressi",
       "Significati in 16 lingue: vedi il significato di ogni parola in italiano, inglese, coreano, giapponese e altre 12 lingue",
       "Sincronizzazione iCloud: i tuoi progressi sono salvati sul dispositivo e sincronizzati con il tuo iCloud",
-      "Nessun account, nessun pagamento, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
+      "Nessun account, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
     ],
     "tr": [
       "Seviyene uygun soruları kendi hızında çöz. Ara verdikten sonra kaldığın yerden devam et.",
@@ -214,7 +214,7 @@
       "Seviye testi ve kademeler: seviye testiyle seviyeni bul, Bronz'dan Elmas'a yüksel ve ilerlemeni gör",
       "16 dilde anlamlar: her kelimenin anlamını Türkçe, İngilizce, Korece, Japonca ve 12 dilde daha görebilirsin",
       "iCloud eşitleme: ilerlemen cihazında kaydedilir ve kendi iCloud hesabınla senkronize edilir",
-      "Hesap yok, ödeme yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
+      "Hesap yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
     ],
     "id": [
       "Kerjakan soal sesuai kemampuanmu tanpa terburu-buru. Setelah beristirahat, lanjutkan dari bagian terakhir.",
@@ -225,7 +225,7 @@
       "Tes level dan peringkat: temukan levelmu lewat tes level, lalu naik dari Perunggu sampai Berlian dan lihat kemajuanmu",
       "Arti dalam 16 bahasa: lihat arti setiap kata dalam bahasa Indonesia, Inggris, Korea, Jepang, dan 12 bahasa lainnya",
       "Sinkron iCloud: progresmu tersimpan di perangkat dan disinkronkan dengan iCloud milikmu sendiri",
-      "Tanpa akun, tanpa pembayaran, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
+      "Tanpa akun, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
     ],
     "vi": [
       "Làm bài vừa sức theo nhịp của mình. Nghỉ một lát rồi học tiếp từ chỗ đã dừng.",
@@ -236,7 +236,7 @@
       "Kiểm tra trình độ và cấp bậc: tìm trình độ của bạn bằng bài kiểm tra, rồi leo từ Đồng lên Kim cương và thấy rõ sự tiến bộ",
       "Nghĩa bằng 16 ngôn ngữ: xem nghĩa của từng từ bằng tiếng Việt, tiếng Anh, tiếng Hàn, tiếng Nhật và 12 ngôn ngữ khác",
       "Đồng bộ iCloud: tiến độ được lưu trên thiết bị và đồng bộ qua iCloud của chính bạn",
-      "Không cần tài khoản, không cần thanh toán, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
+      "Không cần tài khoản, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
     ],
     "th": [
       "ทำโจทย์ที่เหมาะกับระดับของคุณตามจังหวะของตัวเอง พักแล้วกลับมาทำต่อจากจุดเดิมได้",
@@ -247,7 +247,7 @@
       "แบบทดสอบวัดระดับและแรงก์: หาระดับของคุณด้วยแบบทดสอบ แล้วไต่จากบรอนซ์ไปจนถึงไดมอนด์ เห็นพัฒนาการของตัวเองได้ชัดเจน",
       "ความหมาย 16 ภาษา: ดูความหมายของแต่ละคำได้เป็นภาษาไทย อังกฤษ เกาหลี ญี่ปุ่น และอีก 12 ภาษา",
       "ซิงค์ iCloud: ความคืบหน้าจะบันทึกไว้ในเครื่องและซิงค์ผ่าน iCloud ของคุณเอง",
-      "ไม่ต้องมีบัญชี ไม่ต้องจ่ายเงิน ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
+      "ไม่ต้องมีบัญชี ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
     ],
     "ar": [
       "حلّ تمارين تناسب مستواك على مهل، ثم خذ استراحة وتابع من حيث توقفت.",
@@ -258,7 +258,7 @@
       "اختبار المستوى والرتب: اعرف مستواك من خلال اختبار المستوى، ثم اصعد من البرونزي إلى الماسي وشاهد تقدّمك",
       "المعاني بـ16 لغة: اطّلع على معنى كل كلمة بالعربية والإنجليزية والكورية واليابانية و12 لغة أخرى",
       "مزامنة iCloud: يُحفظ تقدّمك على جهازك ويُزامَن مع حساب iCloud الخاص بك",
-      "دون حساب أو دفع، ومجاني مدى الحياة (قد يظهر شريط إعلاني صغير للمساعدة في استمرار التطبيق)"
+      "دون حساب، ومجاني مدى الحياة (قد يظهر شريط إعلاني صغير للمساعدة في استمرار التطبيق)"
     ]
   },
   "note": {
