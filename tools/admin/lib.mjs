@@ -355,8 +355,8 @@ export function deleteNotice(root, appId, id, opts = {}) {
 
 /**
  * The online switch of an app or of common. s = { online: on|off|degraded, block?, message_id?, message? }.
- * message = { ko: {title, body}, en: {...}, ... } creates a new outage notice "service-<online>-<KST stamp>" and points
- * message_id at it. message_id undefined keeps the current one (off <-> degraded), '' clears it. Going back to on
+ * message = { ko: {title, body}, en: {...}, ... } creates a new message-only outage notice "service-<online>-<KST stamp>"
+ * (maxAppVersion 0.0.0: never a launch popup by itself) and points message_id at it. message_id undefined keeps the current one (off <-> degraded), '' clears it. Going back to on
  * clears message_id and removes the notice the switch created earlier (ids starting with "service-") unless keepOld.
  */
 export function setService(root, appId, s = {}, opts = {}) {
@@ -381,8 +381,11 @@ export function setService(root, appId, s = {}, opts = {}) {
     } else if (hasMessage) {
       let id = `service-${online}-${kstStamp()}`;
       for (let k = 2; doc.notices.some((n) => n?.id === id) || fs.existsSync(path.join(root, 'notices', appId, id)); k++) id = `service-${online}-${kstStamp()}-${k}`;
+      // message-only: maxAppVersion 0.0.0 keeps it out of the launch popups (KKNoticeFeed.eligible), so the app shows
+      // it only through the switch (KKNotice.set_service: degraded = the banner strip, off = the maintenance popup or,
+      // with block, the full-screen panel), never twice
       const { notice, files } = buildNotice(appId, {
-        id, type: 'outage', mode: 'text', priority: 10, show: 'once', dont_show_again: 'today', texts: s.message,
+        id, type: 'outage', mode: 'text', maxAppVersion: '0.0.0', show: 'once', dont_show_again: 'today', texts: s.message,
       }, ctx.errors);
       if (ctx.errors.length) return;
       dropAuto();

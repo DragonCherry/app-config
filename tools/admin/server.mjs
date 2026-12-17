@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Local admin for the KongKit KKNotice launch notices (notices/<appId>/index.json) and the online switch.
-//   node tools/admin/server.mjs [--port 8787] [--root <app-config working copy>] [--open]
+//   node tools/admin/server.mjs [--port 8787] [--root <app-config working copy>] [--icons <kawaii icon dir>] [--open]
 // Then open http://127.0.0.1:8787/ . It edits the files of this working copy only; "Publish" makes a local branch +
 // commit and shows its diff. Nothing is ever pushed: the main operator reviews and pushes (app-config is public).
 // Safety: listens on 127.0.0.1 only, accepts only Host 127.0.0.1 / localhost (DNS rebinding), and every /api call needs
@@ -15,11 +15,17 @@ import * as lib from './lib.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const STATIC = { '/': ['index.html', 'text/html; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
-  '/style.css': ['style.css', 'text/css; charset=utf-8'] };
+  '/preview.js': ['preview.js', 'text/javascript; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'] };
+const ICON = /^\/icons\/([a-z0-9_]+)\.png$/;
 const MAX_BODY = 4 * 1024 * 1024;
 
-export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.randomBytes(24).toString('hex') } = {}) {
+/**
+ * icons: optional folder of KongKit's icon PNGs (addons/kongkit/icons/kawaii) for the preview, read at run time only
+ * (the owner's art is not copied into this public repo); without it the preview draws plain discs.
+ */
+export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.randomBytes(24).toString('hex'), icons = null } = {}) {
   root = lib.openRepo(root);
+  if (icons && !fs.existsSync(path.join(icons, 'info.png'))) throw new Error(`--icons ${icons}: no info.png there (use addons/kongkit/icons/kawaii)`);
   const send = (res, code, body, type = 'application/json; charset=utf-8') => {
     res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'no-referrer', 'X-Frame-Options': 'DENY' });
@@ -48,7 +54,7 @@ export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.rand
   };
 
   const api = {
-    'GET /api/state': () => ({ root, git: lib.gitState(root), apps: lib.listApps(root),
+    'GET /api/state': () => ({ root, git: lib.gitState(root), apps: lib.listApps(root), icons: !!icons,
       enums: { types: lib.TYPES, modes: lib.MODES, show: lib.SHOW, dontShow: lib.DONT_SHOW, screens: lib.SCREENS, service: lib.SERVICE, langs: lib.LANGS, labelIds: lib.LABEL_IDS } }),
     'GET /api/app': (q) => appDetail(q.get('app')),
     'POST /api/check': (_, b) => {
@@ -75,6 +81,11 @@ export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.rand
         if (file === 'index.html') body = body.replace('__ADMIN_TOKEN__', token);
         return send(res, 200, body, type);
       }
+      const icon = req.method === 'GET' && icons ? ICON.exec(url.pathname) : null;
+      if (icon) {
+        const f = path.join(icons, `${icon[1]}.png`);
+        return fs.existsSync(f) ? send(res, 200, fs.readFileSync(f), 'image/png') : send(res, 404, { ok: false, errors: ['no such icon'] });
+      }
       const handler = api[`${req.method} ${url.pathname}`];
       if (!handler) return send(res, 404, { ok: false, errors: ['not found'] });
       const given = String(req.headers['x-admin-token'] ?? '');
@@ -94,11 +105,11 @@ function arg(argv, name, fallback) { const i = argv.indexOf(name); return i >= 0
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const argv = process.argv.slice(2);
   if (argv.includes('-h') || argv.includes('--help')) {
-    console.log('node tools/admin/server.mjs [--port 8787] [--root <app-config working copy>] [--open]');
+    console.log('node tools/admin/server.mjs [--port 8787] [--root <app-config working copy>] [--icons <KongKit addons/kongkit/icons/kawaii>] [--open]');
     process.exit(0);
   }
   const port = Number(arg(argv, '--port', process.env.PORT || 8787));
-  const { server, root } = createAdminServer({ root: arg(argv, '--root', lib.DEFAULT_ROOT) });
+  const { server, root } = createAdminServer({ root: arg(argv, '--root', lib.DEFAULT_ROOT), icons: arg(argv, '--icons', process.env.KK_ICONS || null) });
   server.listen(port, '127.0.0.1', () => {
     const url = `http://127.0.0.1:${server.address().port}/`;
     const g = lib.gitState(root);

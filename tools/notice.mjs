@@ -12,8 +12,9 @@ const USAGE = `Usage: node tools/notice.mjs <command> [options]
   edit <app> <id> [notice options]    only the given options change
   remove <app> <id>                   delete the notice and its folder
   service <app|common> on|off|degraded [--ko "Title\\nBody" --en "Title\\nBody" | --message-id <id>|""] [--block] [--keep-old]
-                                      off/degraded with --ko/--en creates an outage notice service-<state>-<KST stamp> as
-                                      the message; on clears the message and removes that notice (unless --keep-old)
+                                      off/degraded with --ko/--en creates a message-only outage notice
+                                      service-<state>-<KST stamp> (maxAppVersion 0.0.0: never a launch popup itself);
+                                      on clears the message and removes that notice (unless --keep-old)
   validate                            check every notices/*/index.json
   publish [--branch <name>] [-m <message>]   new local branch + commit of notices/, prints the diff; never pushes
 Notice options:

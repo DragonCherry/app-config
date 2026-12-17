@@ -3,7 +3,10 @@ const TOKEN = document.querySelector('meta[name="admin-token"]').content;
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const S = { enums: null, apps: [], git: null, root: '', app: null, detail: null, edit: null, check: null, pvLang: 'ko', pvTheme: 'light', pvWhat: 'notice', svc: null };
+import { noticeScreen, serviceScreen } from './preview.js';
+
+const S = { enums: null, apps: [], git: null, root: '', app: null, detail: null, edit: null, check: null, pvLang: 'ko', pvTheme: 'app',
+  pvPlatform: 'ios', pvWhat: 'notice', svc: null, icons: false };
 
 async function api(method, url, body) {
   const res = await fetch(url, { method, headers: { 'X-Admin-Token': TOKEN, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
@@ -36,7 +39,7 @@ function fmtKst(iso) {
 // ------------------------------------------------------------------------------------------------------------- loading
 async function loadState() {
   const st = await api('GET', '/api/state');
-  Object.assign(S, { enums: st.enums, apps: st.apps, git: st.git, root: st.root });
+  Object.assign(S, { enums: st.enums, apps: st.apps, git: st.git, root: st.root, icons: !!st.icons });
   renderTop(); renderApps();
 }
 
@@ -119,7 +122,7 @@ function renderService() {
           ${cur.message_id ? `<option value="keep" ${s.source === 'keep' ? 'selected' : ''}>keep current: ${esc(cur.message_id)}</option>` : ''}
           <option value="none" ${s.source === 'none' ? 'selected' : ''}>none (the app's built-in text)</option>
           ${ids.filter((i) => i !== cur.message_id).map((i) => `<option value="id:${esc(i)}" ${s.source === `id:${i}` ? 'selected' : ''}>existing notice: ${esc(i)}</option>`).join('')}
-          <option value="new" ${s.source === 'new' ? 'selected' : ''}>new message (creates an outage notice)…</option>
+          <option value="new" ${s.source === 'new' ? 'selected' : ''}>new message (a message-only outage notice)…</option>
         </select></label>
       ${s.source === 'new' ? ['ko', 'en'].map((l) => `
         <label>${l} title <input data-svc="message.${l}.title" value="${esc(s.message[l].title)}" placeholder="${l === 'ko' ? '서버 점검 안내' : 'Server maintenance'}"></label>
@@ -264,70 +267,12 @@ function setPath(obj, p, v) {
 }
 
 // ------------------------------------------------------------------------------------------------------------- preview
-const LABELS = {
-  KK_NOTICE_OK: { ko: '확인', en: 'OK' }, KK_NOTICE_LATER: { ko: '나중에', en: 'Later' }, KK_NOTICE_MORE: { ko: '자세히 보기', en: 'Learn more' },
-  KK_NOTICE_QUIT: { ko: '종료', en: 'Quit' }, UPDATE: { ko: '업데이트', en: 'Update' }, CLOSE: { ko: '닫기', en: 'Close' },
-};
-const TYPE_LOOK = {
-  outage: { c: '#e5484d', ic: '!', ko: '서비스 안내', en: 'SERVICE NOTICE' }, feature: { c: '#7c5cff', ic: '★', ko: '새 소식', en: "WHAT'S NEW" },
-  update: { c: '#2f80ed', ic: '↑', ko: '업데이트', en: 'UPDATE' }, force_update: { c: '#2f80ed', ic: '↑', ko: '업데이트 필요', en: 'UPDATE REQUIRED' },
-  info: { c: '#18a058', ic: 'i', ko: '안내', en: 'NOTICE' },
-};
-const DSA = { forever: { ko: '다시 보지 않기', en: "Don't show again" }, today: { ko: '오늘 하루 보지 않기', en: "Don't show today" } };
-const tr = (o, l) => o?.[l] ?? o?.en ?? o?.ko ?? '';
-function defaultButtons(type) {
-  if (type === 'update') return [{ label_id: 'UPDATE', action: 'store' }, { label_id: 'KK_NOTICE_LATER', action: 'enter' }];
-  if (type === 'force_update') return [{ label_id: 'UPDATE', action: 'store' }];
-  return [{ label_id: 'KK_NOTICE_OK', action: 'enter' }];
-}
-const btnLabel = (b, l) => (b.text ? tr(b.text, l) : tr(LABELS[b.label_id], l) || b.label_id || '?');
-const actHint = (b) => (b.action?.startsWith('url:') ? `→ ${b.action.slice(4)}${b.then ? ` (then ${b.then})` : ''}` : `→ ${b.action}`);
-
-function previewNotice(n, l) {
-  const look = TYPE_LOOK[n.type] || TYPE_LOOK.info;
-  const buttons = n.buttons?.length ? n.buttons : defaultButtons(n.type);
-  // the main (accent) button: the one that does something other than enter, else the first
-  const mainIdx = Math.max(0, buttons.findIndex((b) => b.action !== 'enter'));
-  if (n.type === 'force_update') {
-    const t = n.texts?.[l] ?? n.texts?.en;
-    const title = t?.title || (l === 'ko' ? '업데이트가 필요해요' : 'Update required');
-    const body = t?.title ? t.body : (l === 'ko' ? '계속 이용하려면 최신 버전으로 업데이트해 주세요.' : 'Please update to the latest version to keep playing.');
-    return `<div class="full"><div class="ic" style="background:${look.c}">${look.ic}</div><div class="ttl">${esc(title)}</div><div class="bdy">${esc(body)}</div>
-      ${buttons.map((b) => `<div class="b">${esc(btnLabel(b, l))}</div>`).join('')}<div class="hint">blocks versions below ${esc(n.minSupportedVersion || '?')}</div></div>`;
-  }
-  const btns = `<div class="btns">${buttons.map((b, i) => `<div><span class="b ${i === mainIdx ? 'main' : ''}" style="${i === mainIdx ? `--pv-accent:${look.c}` : ''}">${esc(btnLabel(b, l))}</span><span class="act">${esc(actHint(b))}</span></div>`).join('')}</div>`;
-  const dsa = `<div class="dsa"><span></span>${esc(tr(DSA[n.dont_show_again || 'forever'], l))}</div>`;
-  if (n.mode === 'web') {
-    const html = n.html || '<p style="font:14px sans-serif;color:#888;padding:20px">(the current index.html is kept)</p>';
-    return `<div class="web"><div class="bar"><span>${esc(tr(n.title, l) || ' ')}</span><span>✕</span></div>
-      <iframe sandbox="" referrerpolicy="no-referrer" srcdoc="${esc(html)}"></iframe>
-      <div class="wb">${buttons.map((b, i) => `<span class="b ${i === mainIdx ? 'main' : ''}">${esc(btnLabel(b, l))}</span>`).join('')}</div></div>`;
-  }
-  const t = n.texts?.[l]?.title ? n.texts[l] : n.texts?.en?.title ? n.texts.en : n.texts?.ko ?? {};
-  return `<div class="app-bg"><i></i><i></i><i></i><i></i></div><div class="scrim"><div class="nc">
-    <div class="ic" style="background:${look.c}">${look.ic}</div>
-    <div class="kind" style="color:${look.c}">${esc(tr(look, l))}</div>
-    <div class="ttl">${esc(t.title || '(title)')}</div>
-    <div class="bdy">${esc(t.body || '')}</div>
-    ${btns}${dsa}</div></div>`;
-}
-
-function previewService(s, l) {
-  const d = S.detail;
-  let title = '', body = '';
-  if (s.source === 'new') ({ title, body } = s.message[l]?.title ? s.message[l] : s.message.en);
-  else {
-    const id = s.source === 'keep' ? d.service?.message_id : s.source.startsWith('id:') ? s.source.slice(3) : '';
-    const n = d.notices.find((x) => x.stored.id === id)?.input;
-    if (n) ({ title, body } = n.texts?.[l] ?? n.texts?.en ?? { title: tr(n.title, l), body: '' });
-  }
-  if (s.online === 'on') return '<div class="app-bg"><i></i><i></i><i></i><i></i></div>';
-  if (s.online === 'degraded') return `<div class="app-bg"><i></i><i></i><i></i><i></i></div><div class="banner"><b>i</b>${esc(title || (l === 'ko' ? '일부 기능이 느릴 수 있어요.' : 'Some features may be slow.'))}</div>`;
-  const t = title || (l === 'ko' ? '서버 점검 중이에요' : 'Server maintenance');
-  const b = body || (l === 'ko' ? '점검이 끝날 때까지 혼자 하기로 즐길 수 있어요.' : 'You can keep playing solo until it is over.');
-  if (s.block) return `<div class="full"><div class="ic" style="background:#e5484d">!</div><div class="ttl">${esc(t)}</div><div class="bdy">${esc(b)}</div><div class="hint">no way into the app</div></div>`;
-  return `<div class="app-bg"><i></i><i></i><i></i><i></i></div><div class="scrim"><div class="nc"><div class="ic" style="background:#e5484d">!</div>
-    <div class="ttl">${esc(t)}</div><div class="bdy">${esc(b)}</div><div class="btns"><div><span class="b main" style="--pv-accent:#e5484d">${l === 'ko' ? '혼자 하기' : 'Play solo'}</span></div></div></div></div>`;
+// The screens themselves: preview.js (follows KongKit's notice.gd / notice_feed.gd / notice_popup.gd).
+function serviceMessage() {
+  const s = S.svc, d = S.detail;
+  if (s.source === 'new') return { mode: 'text', texts: s.message };
+  const id = s.source === 'keep' ? d.service?.message_id : s.source.startsWith('id:') ? s.source.slice(3) : '';
+  return d.notices.find((x) => x.stored.id === id)?.input ?? null;
 }
 
 function renderPreview() {
@@ -335,24 +280,27 @@ function renderPreview() {
   if (!S.detail) { el.innerHTML = '<p class="empty">Preview</p>'; return; }
   const what = S.edit && S.pvWhat === 'notice' ? 'notice' : 'service';
   const n = S.edit ? currentInput() : null;
-  const langs = what === 'notice' && n?.mode === 'text' ? Object.keys(S.edit.input.texts) : ['ko', 'en'];
+  const langs = ['ko', 'en', ...(what === 'notice' && n?.mode === 'text' ? Object.keys(S.edit.input.texts).filter((x) => !['ko', 'en'].includes(x)) : [])];
   if (!langs.includes(S.pvLang)) S.pvLang = 'ko';
   const l = S.pvLang;
-  const body = what === 'notice' ? previewNotice(n, l) : previewService(S.svc, l);
+  const opts = { icons: S.icons, platform: S.pvPlatform };
+  const body = what === 'notice' ? noticeScreen(n, l, opts) : serviceScreen(S.svc, serviceMessage(), l, opts);
+  const web = what === 'notice' && n.mode === 'web';
   const meta = what === 'notice' ? `
     <b>${esc(n.type)}</b> · ${esc(n.mode)} · priority ${esc(n.priority || 0)}<br>
     ${n.startKst ? esc(n.startKst) : 'now'} → ${n.endKst ? esc(n.endKst) : 'no end'} KST<br>
     ${esc(n.platforms?.length ? n.platforms.join(', ') : 'all platforms')} · app ${esc(n.minAppVersion || 'any')}–${esc(n.maxAppVersion || 'any')}<br>
-    show <b>${esc(n.show)}</b> · ${esc(tr(DSA[n.dont_show_again], 'ko'))} (${esc(n.dont_show_again)})<br>
-    <span class="hint">Approximate rendering of the in-app KKNotice card; other languages fall back to en.</span>`
-    : `<b>service: ${esc(S.svc.online)}</b>${S.svc.block ? ' · block' : ''}<br><span class="hint">Approximate: degraded = banner, off = maintenance (solo), off + block = full screen.</span>`;
+    show <b>${esc(n.show)}</b> · dont_show_again <b>${esc(n.dont_show_again)}</b><br>
+    <span class="hint">${n.type === 'force_update' ? 'Blocking: full screen, no close, no box, Store button only. ' : 'Buttons stacked: the first is the primary one. '}${web ? 'iOS: in-app web view + footer; Android: a popup with 자세히 보기 + the first button. ' : ''}Approximate; hover a button for its action.</span>`
+    : `<b>service: ${esc(S.svc.online)}</b>${S.svc.block ? ' · block' : ''}<br><span class="hint">degraded = closable strip under the HUD row · off = maintenance popup (오늘 하루 보지 않기), solo play · off + block = full screen, no way in.</span>`;
   el.innerHTML = `
     <div class="pv-tools">Preview
       ${S.edit ? `<select data-pv="what"><option value="notice" ${what === 'notice' ? 'selected' : ''}>notice</option><option value="service" ${what === 'service' ? 'selected' : ''}>service switch</option></select>` : '<b>service switch</b>'}
       <select data-pv="lang">${langs.map((x) => `<option ${x === l ? 'selected' : ''}>${x}</option>`).join('')}</select>
-      <select data-pv="theme"><option ${S.pvTheme === 'light' ? 'selected' : ''}>light</option><option ${S.pvTheme === 'dark' ? 'selected' : ''}>dark</option></select>
+      <select data-pv="platform">${['ios', 'android'].map((x) => `<option ${x === S.pvPlatform ? 'selected' : ''}>${x}</option>`).join('')}</select>
+      <select data-pv="theme"><option value="app" ${S.pvTheme === 'app' ? 'selected' : ''}>app theme</option><option value="fallback" ${S.pvTheme === 'fallback' ? 'selected' : ''}>KongKit fallback</option></select>
     </div>
-    <div class="phone ${S.pvTheme}">${body}</div>
+    <div class="phone kk-${S.pvTheme}">${body}</div>
     <div class="pv-meta">${meta}</div>`;
 }
 
@@ -407,7 +355,10 @@ document.addEventListener('change', (ev) => onField(ev.target, ev.type));
 function onField(el, type) {
   if (el.dataset.pv) {
     if (type !== 'change') return;
-    if (el.dataset.pv === 'lang') S.pvLang = el.value; else if (el.dataset.pv === 'theme') S.pvTheme = el.value; else S.pvWhat = el.value;
+    if (el.dataset.pv === 'lang') S.pvLang = el.value;
+    else if (el.dataset.pv === 'theme') S.pvTheme = el.value;
+    else if (el.dataset.pv === 'platform') S.pvPlatform = el.value;
+    else S.pvWhat = el.value;
     return renderPreview();
   }
   if (el.name === 'svc-online') { S.svc.online = el.value; if (el.value !== 'off') S.svc.block = false; S.pvWhat = 'service'; renderWork(); renderPreview(); return; }

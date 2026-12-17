@@ -236,6 +236,7 @@ test('service switch: off with a message, degraded keeps it, on cleans up', () =
   assert.match(r.createdId, /^service-off-\d{8}-\d{4}$/);
   assert.deepEqual(doc.service, { online: 'off', message_id: r.createdId, block: true });
   assert.equal(doc.notices[0].type, 'outage');
+  assert.equal(doc.notices[0].maxAppVersion, '0.0.0', 'message-only: never a launch popup by itself');
   lib.setService(root, 'common', { online: 'degraded' });
   doc = assertValidOnDisk(root, 'common');
   assert.deepEqual(doc.service, { online: 'degraded', message_id: r.createdId });
@@ -334,6 +335,51 @@ test('server: token, Host and Origin checks; save valid, refuse invalid', async 
     });
     assert.equal(rebind, 421);
   } finally { server.close(); }
+});
+
+test('preview follows KongKit: default buttons, order, box row, blocking, banner, web', async () => {
+  const pv = await import('./public/preview.js');
+  assert.deepEqual(pv.feedButtons({ type: 'update' }).map((b) => b.label_id), ['UPDATE', 'KK_NOTICE_LATER']);
+  assert.deepEqual(pv.feedButtons({ type: 'force_update' }).map((b) => b.label_id), ['UPDATE']);
+  assert.deepEqual(pv.feedButtons({ type: 'info' }).map((b) => b.label_id), ['KK_NOTICE_OK']);
+  assert.deepEqual(pv.feedButtons({ type: 'update' }, true).map((b) => b.action), ['store'], 'blocking drops enter');
+  assert.equal(pv.ICONS.feature, 'idea');
+  const text = { ko: { title: '제목', body: '본문' }, en: { title: 'Title', body: 'Body' } };
+  const upd = pv.noticeScreen({ type: 'update', mode: 'text', dont_show_again: 'today', texts: text }, 'ko');
+  assert.ok(upd.indexOf('kk-hide') < upd.indexOf('kk-btn primary'), 'box row above the buttons');
+  assert.ok(upd.indexOf('>업데이트<') < upd.indexOf('>나중에<'), 'primary first');
+  assert.match(upd, /오늘 하루 보지 않기/);
+  assert.match(upd, /kk-dim/);
+  const fu = pv.noticeScreen({ type: 'force_update', minSupportedVersion: '1.2.0', texts: {} }, 'ko');
+  assert.match(fu, /kk-panel/);
+  assert.doesNotMatch(fu, /kk-hide|kk-x|kk-dim|g-close|close\.png/, 'no box, no close, no dim');
+  assert.match(fu, /업데이트가 필요합니다/);
+  assert.equal((fu.match(/kk-btn/g) || []).length, 1);
+  const deg = pv.serviceScreen({ online: 'degraded' }, null, 'ko');
+  assert.match(deg, /kk-banner[\s\S]*접속이 불안정할 수 있어요/);
+  assert.doesNotMatch(deg, /kk-card|kk-dim/, 'a strip, not a popup');
+  const off = pv.serviceScreen({ online: 'off' }, null, 'ko');
+  assert.match(off, /kk-card[\s\S]*서버 점검 중이에요[\s\S]*오늘 하루 보지 않기/);
+  assert.match(pv.serviceScreen({ online: 'off', block: true }, null, 'ko'), /kk-panel/);
+  const webA = pv.noticeScreen({ type: 'info', mode: 'web', title: { ko: '소식', en: 'News' } }, 'ko', { platform: 'android' });
+  assert.ok(webA.indexOf('자세히 보기') < webA.indexOf('>확인<'));
+  assert.match(pv.noticeScreen({ type: 'info', mode: 'web', title: { ko: '소식', en: 'News' } }, 'ko', { platform: 'ios' }), /<iframe sandbox=""/);
+});
+
+test('server: --icons folder served by safe name only', async () => {
+  const root = makeRepo();
+  const icons = path.join(root, 'icons');
+  fs.mkdirSync(icons);
+  fs.writeFileSync(path.join(icons, 'info.png'), 'png');
+  const { server } = createAdminServer({ root, icons });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    assert.equal((await fetch(`${base}/icons/info.png`)).status, 200);
+    assert.equal((await fetch(`${base}/icons/timer.png`)).status, 404);
+    assert.equal((await fetch(`${base}/icons/..%2Fnotices%2Fdemo%2Findex.json`)).status, 404);
+  } finally { server.close(); }
+  assert.throws(() => createAdminServer({ root, icons: root }), /no info\.png/);
 });
 
 test('CLI: add, list, edit, service, refuse invalid', () => {

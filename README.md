@@ -197,18 +197,24 @@ This repo is public, so there is no web page with write access. The admin is a l
 this working copy (best: a separate worktree on its own branch):
 
 ```
-node tools/admin/server.mjs [--port 8787] [--root <working copy>] [--open]   → http://127.0.0.1:8787/
+node tools/admin/server.mjs [--port 8787] [--root <working copy>] [--icons <KongKit addons/kongkit/icons/kawaii>] [--open]
+→ http://127.0.0.1:8787/
 ```
 
 - Apps and their notices, create / edit / delete a notice (type, mode text|web, KST dates stored as UTC, version range,
   platforms, show, dont_show_again, 1-2 buttons and actions, text per language with ko + en), the service switch per
-  app or common (on / off / degraded, message, block), and a live, approximate preview of the in-app card.
+  app or common (on / off / degraded, message, block), and a live, approximate preview that follows KongKit's
+  `core/notice.gd`, `core/notice_feed.gd` and `ui/notice_popup.gd`: icon per type, the type's default buttons stacked
+  (first = primary), the 44 pt don't-show row above them, force_update / off + block as full screens without close or
+  box, degraded as the closable strip under the HUD row, web notices as the iOS web view or the Android popup.
+  `--icons` shows KongKit's own icon PNGs, read from a KongKit checkout at run time (not copied into this public repo).
 - Every save is checked with `tools/notices-validate.mjs` against the files it would leave; invalid data is refused and
   nothing is written. Security: 127.0.0.1 only, Host checked, a per-run token in the page for every API call.
 - **Publish** = a new local branch (default `notices/<KST stamp>`) from HEAD with one commit of `notices/` only, plus its
   diff. It never pushes; the main operator reviews the branch and pushes / merges it.
-- A service message written in the switch becomes an outage notice `service-<state>-<KST stamp>` (shown once as a popup
-  too); switching back to `on` clears `message_id` and removes that notice.
+- A service message written in the switch becomes a message-only outage notice `service-<state>-<KST stamp>`
+  (`maxAppVersion` 0.0.0, so it is never a launch popup by itself; the app shows it as the degraded strip or the
+  maintenance screen); switching back to `on` clears `message_id` and removes that notice.
 
 CLI with the same write path (for scripts and Slack): `node tools/notice.mjs --help`
 
