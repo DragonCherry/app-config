@@ -1,64 +1,188 @@
 {
   "schemaVersion": 1,
   "appId": "wordcurve",
-  "updated": "2026-12-17",
+  "updated": "2026-12-17T12:00:00Z",
   "groups": [
-    {"id": "weather", "title_key": "KK_CREDITS_WEATHER", "items": [
-      {"name": "MET Norway (Norwegian Meteorological Institute)",
-       "text": {"en": "The village weather uses MET Norway's Locationforecast data, adapted (the reading for the current hour of your area).", "ko": "마을 날씨는 노르웨이 기상청(MET Norway) Locationforecast 데이터를 가공해 씁니다(사는 지역의 현재 시각 예보)."},
-       "license": "CC BY 4.0", "license_id": "CC-BY-4.0", "url": "https://api.met.no/"}
-    ]},
-    {"id": "sky", "title_key": "KK_CREDITS_SKY", "items": [
-      {"name": "d3-celestial (Olaf Frohn)",
-       "text": {"en": "Star positions and constellation lines.", "ko": "별의 위치와 별자리 선."},
-       "license": "BSD 3-Clause", "license_id": "BSD-3-d3-celestial", "url": "https://github.com/ofrohn/d3-celestial"},
-      {"name": "NASA Scientific Visualization Studio — Deep Star Maps 2020 (Ernie Wright)",
-       "text": {"en": "Milky Way map, from ESA/Gaia/DPAC data (Gaia DR2).", "ko": "은하수 지도(ESA/Gaia/DPAC의 Gaia DR2 자료 기반)."},
-       "url": "https://svs.gsfc.nasa.gov/4851/"},
-      {"name": "NASA JPL Solar System Dynamics",
-       "text": {"en": "Approximate positions of the planets.", "ko": "행성의 대략적인 위치."},
-       "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html"}
-    ]},
-    {"id": "music", "title_key": "KK_CREDITS_MUSIC", "items": [
-      {"name": "Kong Villain",
-       "text": {"en": "Village background music made for this app.", "ko": "이 앱을 위해 만든 마을 배경음악."}}
-    ]},
-    {"id": "fonts", "title_key": "KK_CREDITS_FONTS", "items": [
-      {"name": "Noto Sans SC, Thai, Arabic, Devanagari, Bengali (subsets)",
-       "text": {"en": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors.", "ko": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors."},
-       "license": "SIL Open Font License 1.1", "license_id": "OFL-1.1", "url": "https://openfontlicense.org/"},
-      {"name": "Noto Naskh Arabic UI, Noto Sans Bengali (KongKit subsets)",
-       "text": {"en": "Copyright The Noto Project Authors.", "ko": "Copyright The Noto Project Authors."},
-       "license": "SIL Open Font License 1.1", "license_id": "OFL-1.1", "url": "https://github.com/notofonts"}
-    ]},
-    {"id": "voice", "title_key": "KK_CREDITS_VOICE", "items": [
-      {"name": "Kokoro-82M (hexgrad)",
-       "text": {"en": "Word and sentence recordings were generated with this model on our own computer.", "ko": "단어·문장 음성은 이 모델로 직접 만들었습니다."},
-       "license": "Apache 2.0", "license_id": "Apache-2.0", "url": "https://huggingface.co/hexgrad/Kokoro-82M"},
-      {"name": "Supertonic 3 (Supertone), modified",
-       "text": {"en": "On-device voice: weights converted to float16 by Kong Villain, architecture unchanged.", "ko": "기기 안 음성 엔진: Kong Villain이 가중치를 float16으로 변환(구조는 그대로)."},
-       "license": "BigScience OpenRAIL-M", "license_id": "OpenRAIL-M", "url": "https://huggingface.co/Supertone/supertonic-3"},
-      {"name": "ONNX Runtime (Microsoft)",
-       "license": "MIT", "license_id": "MIT-onnxruntime", "url": "https://github.com/microsoft/onnxruntime"}
-    ]},
-    {"id": "art", "title_key": "KK_CREDITS_ART", "items": [
-      {"name": "Kong Villain",
-       "text": {"en": "Characters, villages, icons and illustrations made for Kong Villain apps.", "ko": "캐릭터·마을·아이콘·그림은 콩빌런 앱을 위해 만들었습니다."}}
-    ]},
-    {"id": "content", "title_key": "KK_CREDITS_CONTENT", "items": [
-      {"name": "NGSL · NAWL · TSL · BSL", "key": "CONTENT_CREDITS",
-       "license": "CC BY-SA 4.0", "license_id": "CC-BY-SA-4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
-      {"name": "CEFR · TOEIC · TOEFL iBT · IELTS · Cambridge English Scale", "key": "BENCH_CREDITS"},
-      {"name": "TOEIC · TOEFL · IELTS · TEPS", "key": "EXAM_TM_NOTICE"}
-    ]},
-    {"id": "oss", "title_key": "KK_CREDITS_OSS", "items": [
-      {"name": "Godot Engine",
-       "text": {"en": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur.", "ko": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur."},
-       "license": "MIT", "license_id": "MIT-Godot", "url": "https://godotengine.org/license/"},
-      {"name": "Godot Engine third-party components (fonts, libraries)",
-       "license": "various", "license_id": "Godot-third-party", "url": "https://godotengine.org/license/"},
-      {"name": "Sentry SDK for Godot",
-       "license": "MIT", "url": "https://github.com/getsentry/sentry-godot"}
-    ]}
+    {
+      "id": "weather",
+      "title_key": "KK_CREDITS_WEATHER",
+      "items": [
+        {
+          "name": "MET Norway (Norwegian Meteorological Institute)",
+          "text": {
+            "en": "The village weather uses MET Norway's Locationforecast data, adapted (the reading for the current hour of your area).",
+            "ko": "마을 날씨는 노르웨이 기상청(MET Norway) Locationforecast 데이터를 가공해 씁니다(사는 지역의 현재 시각 예보)."
+          },
+          "license": "CC BY 4.0",
+          "license_id": "CC-BY-4.0",
+          "url": "https://api.met.no/"
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "title_key": "KK_CREDITS_SKY",
+      "items": [
+        {
+          "name": "d3-celestial (Olaf Frohn)",
+          "text": {
+            "en": "Star positions and constellation lines.",
+            "ko": "별의 위치와 별자리 선."
+          },
+          "license": "BSD 3-Clause",
+          "license_id": "BSD-3-d3-celestial",
+          "url": "https://github.com/ofrohn/d3-celestial"
+        },
+        {
+          "name": "NASA Scientific Visualization Studio — Deep Star Maps 2020 (Ernie Wright)",
+          "text": {
+            "en": "Milky Way map, from ESA/Gaia/DPAC data (Gaia DR2).",
+            "ko": "은하수 지도(ESA/Gaia/DPAC의 Gaia DR2 자료 기반)."
+          },
+          "url": "https://svs.gsfc.nasa.gov/4851/"
+        },
+        {
+          "name": "NASA JPL Solar System Dynamics",
+          "text": {
+            "en": "Approximate positions of the planets.",
+            "ko": "행성의 대략적인 위치."
+          },
+          "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title_key": "KK_CREDITS_MUSIC",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Village background music made for this app with Suno (suno.com).",
+            "ko": "이 앱을 위해 Suno(suno.com)로 만든 마을 배경음악."
+          },
+          "url": "https://suno.com"
+        }
+      ]
+    },
+    {
+      "id": "fonts",
+      "title_key": "KK_CREDITS_FONTS",
+      "items": [
+        {
+          "name": "Noto Sans SC, Thai, Arabic, Devanagari, Bengali (subsets)",
+          "text": {
+            "en": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors.",
+            "ko": "Copyright 2014-2021 Adobe (Reserved Font Name \"Source\"); Copyright 2022 The Noto Project Authors."
+          },
+          "license": "SIL Open Font License 1.1",
+          "license_id": "OFL-1.1",
+          "url": "https://openfontlicense.org/"
+        },
+        {
+          "name": "Noto Naskh Arabic UI, Noto Sans Bengali (KongKit subsets)",
+          "text": {
+            "en": "Copyright The Noto Project Authors.",
+            "ko": "Copyright The Noto Project Authors."
+          },
+          "license": "SIL Open Font License 1.1",
+          "license_id": "OFL-1.1",
+          "url": "https://github.com/notofonts"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title_key": "KK_CREDITS_VOICE",
+      "items": [
+        {
+          "name": "Kokoro-82M (hexgrad)",
+          "text": {
+            "en": "Word and sentence recordings were generated with this model on our own computer.",
+            "ko": "단어·문장 음성은 이 모델로 직접 만들었습니다."
+          },
+          "license": "Apache 2.0",
+          "license_id": "Apache-2.0",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+        },
+        {
+          "name": "Supertonic 3 (Supertone), modified",
+          "text": {
+            "en": "On-device voice: weights converted to float16 by Kong Villain, architecture unchanged.",
+            "ko": "기기 안 음성 엔진: Kong Villain이 가중치를 float16으로 변환(구조는 그대로)."
+          },
+          "license": "BigScience OpenRAIL-M",
+          "license_id": "OpenRAIL-M",
+          "url": "https://huggingface.co/Supertone/supertonic-3"
+        },
+        {
+          "name": "ONNX Runtime (Microsoft)",
+          "license": "MIT",
+          "license_id": "MIT-onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title_key": "KK_CREDITS_ART",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Characters, villages, icons and illustrations made for Kong Villain apps.",
+            "ko": "캐릭터·마을·아이콘·그림은 콩빌런 앱을 위해 만들었습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title_key": "KK_CREDITS_CONTENT",
+      "items": [
+        {
+          "name": "NGSL · NAWL · TSL · BSL",
+          "key": "CONTENT_CREDITS",
+          "license": "CC BY-SA 4.0",
+          "license_id": "CC-BY-SA-4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "name": "CEFR · TOEIC · TOEFL iBT · IELTS · Cambridge English Scale",
+          "key": "BENCH_CREDITS"
+        },
+        {
+          "name": "TOEIC · TOEFL · IELTS · TEPS",
+          "key": "EXAM_TM_NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "oss",
+      "title_key": "KK_CREDITS_OSS",
+      "items": [
+        {
+          "name": "Godot Engine",
+          "text": {
+            "en": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur.",
+            "ko": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur."
+          },
+          "license": "MIT",
+          "license_id": "MIT-Godot",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Godot Engine third-party components (fonts, libraries)",
+          "license": "various",
+          "license_id": "Godot-third-party",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Sentry SDK for Godot",
+          "license": "MIT",
+          "url": "https://github.com/getsentry/sentry-godot"
+        }
+      ]
+    }
   ]
 }
