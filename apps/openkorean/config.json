@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appId": "openkorean",
-  "updatedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-17T12:00:00Z",
   "minSupportedVersion": "0.1.0",
   "latestVersion": "0.1.0",
   "storeUrls": {},
@@ -14,7 +14,7 @@
     "rewardedEnabled": false,
     "nonPersonalizedOnly": true,
     "testPreview": false,
-    "maxAdContentRating": "MA"
+    "maxAdContentRating": "G"
   },
   "notices": []
 }
