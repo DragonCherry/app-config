@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Mirrors the apps' JSON files to Cloudflare Pages (project kongvillain-config), next to GitHub Pages.
 // Only stateless, public files go there (docs/server-migration.md): apps/** (config.json, notices.json, page.json)
-// and shared/** (more-apps.json + its icons). Same paths as in this repo, at the root of the Cloudflare site:
+// and shared/** (more-apps.json + its icons), notices/** (KKNotice index.json, content.<lang>.txt, index.html). Same paths as in this repo, at the root of the Cloudflare site:
 //   https://dragoncherry.github.io/app-config/apps/<appId>/config.json    (GitHub Pages, stays up)
 //   https://kongvillain-config.pages.dev/apps/<appId>/config.json         (Cloudflare Pages, apps try it first)
 // No Pages Functions / Worker, no Web Analytics: nothing on our side stores visitor data.
@@ -22,7 +22,7 @@ const PROJECT = 'kongvillain-config';
 const CF_BASE = `https://${PROJECT}.pages.dev/`;
 const GH_BASE = 'https://dragoncherry.github.io/app-config/';
 const WRANGLER = 'wrangler@4.165.0';
-const MIRRORED = ['apps', 'shared'];
+const MIRRORED = ['apps', 'shared', 'notices'];
 // Like GitHub Pages: open CORS, JSON as UTF-8; shorter cache (GitHub: 600 s) so edits reach apps sooner.
 const HEADERS = `/*
   Access-Control-Allow-Origin: *
