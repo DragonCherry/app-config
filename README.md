@@ -210,6 +210,11 @@ node tools/admin/server.mjs [--port 8787] [--root <working copy>] [--icons <Kong
   `--icons` shows KongKit's own icon PNGs, read from a KongKit checkout at run time (not copied into this public repo).
 - Every save is checked with `tools/notices-validate.mjs` against the files it would leave; invalid data is refused and
   nothing is written. Security: 127.0.0.1 only, Host checked, a per-run token in the page for every API call.
+- **신고 검토** (`/reports`, Kong World chat reports, App Store 1.2): open reports per player and product, each with
+  reason, the reporter's context, the server's 24 h log check, report count and decision history; buttons 제재 (next
+  ladder step, chosen by the Worker), 경고, 문제없음. It forwards to the kong-world Worker's `/safety/*` operator routes
+  and needs `KONG_OPERATOR_KEY` in the environment (`KONG_WORLD_URL` or `--world` for a local or dev Worker). The key
+  stays in the server process; the page only has the per-run token. Nothing from the review is stored in this repo.
 - **Publish** = a new local branch (default `notices/<KST stamp>`) from HEAD with one commit of `notices/` only, plus its
   diff. It never pushes; the main operator reviews the branch and pushes / merges it.
 - A service message written in the switch becomes a message-only outage notice `service-<state>-<KST stamp>`
