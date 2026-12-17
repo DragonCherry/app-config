@@ -68,6 +68,9 @@ App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.
 `…/site/privacy.html` (one policy for all apps, 16 languages), marketing `…/site/apps/<appId>.html`.
 `privacy.html` is one common policy for all apps. Keep it in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
 devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md). Kids apps collect nothing (its own section).
+Healing Voca and TOPIK Prep also have 6A (learning statistics) and 6B (shared village: nickname, look and position,
+chat, hashed player ID; 24 h chat log; reports, restrictions, blocks); keep 6B in step with the Kong World Worker
+(WordCurve `tools/kong-world`, safety in `safety.mjs`) and KongKit `village/world/safety/PROTOCOL.md`.
 
 URL per app: `https://kongvillain-config.pages.dev/apps/<appId>/config.json` (KongKit >= 0.12.6 / 0.11.4 first),
 `https://dragoncherry.github.io/app-config/apps/<appId>/config.json` (fallback; older builds read only this).

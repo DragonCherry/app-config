@@ -28,7 +28,7 @@
 
 <section class="lang" id="en" data-lang="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: December 12, 2026</p>
+<p class="muted">Effective date: December 18, 2026</p>
 
 <p>This policy covers the iOS apps published by KongVillain (developer name on the App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>TOPIK Prep</strong>, <strong>Healing Voca (Open Voca)</strong> and <strong>Kong Villain Jump</strong> (“the apps”). Kids Coding, Kids Voca and Times Tables are our children’s apps.</p>
@@ -40,6 +40,7 @@
   <li><strong>The children’s apps (Kids Coding, Kids Voca, Times Tables) collect no personal data and no device or user identifiers</strong>. They send only anonymous diagnostics (error and crash reports, install and daily-use counts) through our own server to Sentry; these cannot be linked to a child, a device or a family and are never used for tracking or advertising (section 7).</li>
   <li>In Chess 3D, Janggi, Gomoku, Reversi and Kong Villain Jump, the only data that leaves your device automatically to us is crash, error and app-session diagnostics together with a random per-device identifier (section 5), used only to fix bugs and to count how many devices use each app version. It is not linked to your identity and not used for tracking.</li>
   <li>Healing Voca and TOPIK Prep send the same diagnostics (section 5) and, to improve the apps, learning statistics: your answers and how you use their screens and features, with a random learner ID that the app makes itself (section 6A).</li>
+  <li>In Healing Voca and TOPIK Prep you can play with other players in a shared village after you agree to the village rules. Your nickname, your character, its position, your chat lines and a player ID are then sent to our server; chat lines are kept for 24 hours so that reports can be reviewed (section 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi and Healing Voca include Google’s advertising software for banner ads. While ads are switched off it collects and sends nothing; when they are on, Google receives the data described in section 6. The ads are not personalized. TOPIK Prep contains no advertising software.</li>
   <li>We do not track you across other companies’ apps or websites, do not sell data, and do not build profiles.</li>
 </ul>
@@ -95,6 +96,24 @@
   <li>The app version, the platform (iOS) and the word list or lesson content version.</li>
 </ul>
 
+<h2 class="part" id="village">Healing Voca and TOPIK Prep: shared village</h2>
+
+<h2>6B. Playing together in the village: chat and safety</h2>
+<p>In <strong>Healing Voca</strong> and <strong>TOPIK Prep</strong> you can play in the village alone (“Play solo”) or with other players in a shared village, called a world here (“Play together”: a “Shared village” or a private room). Shared villages run on our own server (Kong World, a Cloudflare Worker with Cloudflare Durable Objects that we run). Before you join a shared village or chat for the first time, the app shows the “Village rules”, and you have to agree to them. If you do not agree, you stay in your own solo village and nothing in this section is sent.</p>
+<p>While you are in a shared village, the app sends to our server:</p>
+<ul>
+  <li>your nickname;</li>
+  <li>how your character looks and where it is in the village;</li>
+  <li>the short chat lines you send;</li>
+  <li>a player ID: our server derives it from the app’s ranking account with a one-way hash, so it contains no name, email address or device identifier.</li>
+</ul>
+<p><strong>Filter.</strong> Offensive words are filtered on your device and again on our server. A line that is blocked is not sent, and offensive words in other players’ lines are shown as ●●. You can turn chat off entirely in Settings (“Show chat”).</p>
+<p><strong>Chat log (24 hours).</strong> Only so that reports can be reviewed, our server keeps each world’s chat lines for 24 hours: the message number and time, the stage, the player ID, the nickname, the text and whether it was masked. The lines are deleted automatically after 24 hours.</p>
+<p><strong>Reports.</strong> You can report another player for offensive language, harassment, spam or another reason. A report stores the IDs of the reporting and the reported player, the reported player’s nickname, the reason, the world and stage, the reported line and the lines around it that the reporting device sent, and the matching line from our server’s chat log. We review reports within 24 hours. The content of a report is deleted 90 days after our decision; the decision record (a warning or a restriction, and when) is kept so that repeat offences can be handled.</p>
+<p><strong>Restrictions.</strong> The possible actions are a warning, then chat restrictions of 1, 3, 7 and 30 days, then a permanent restriction. While restricted, a player can send only fixed emoji. If several different players report the same player within a short time, that player is automatically limited to emoji until we review the reports. To deliver a restriction, our server keeps the world each player was last in for 7 days.</p>
+<p><strong>Blocking.</strong> The players you block (“Blocked players” in Settings) are stored on your device. Our server applies a block only for the current connection.</p>
+<p>None of this is used for advertising or tracking, and none of it is sold. It is linked only to the player ID in the app.</p>
+
 <h2 class="part" id="kids">Children’s apps: no personal data, anonymous diagnostics only</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables and children</h2>
@@ -121,7 +140,7 @@
 
 <section class="lang" id="ko" data-lang="ko" lang="ko">
 <h1>개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 12일</p>
+<p class="muted">시행일: 2026년 12월 18일</p>
 
 <p>이 방침은 콩빌런(App Store 개발자 이름: CHAERI LEE)가 출시한 iOS 앱 <strong>체스 3D</strong>, <strong>장기</strong>, <strong>오목</strong>, <strong>리버시</strong>, <strong>키즈코딩</strong>, <strong>키즈보카</strong>, <strong>구구단</strong>, <strong>TOPIK 대비</strong>, <strong>힐링보카(구 오픈보카)</strong>, <strong>콩빌런 점프</strong>(이하 “앱”)에 적용됩니다. 키즈코딩, 키즈보카, 구구단은 어린이 앱입니다.</p>
 
@@ -132,6 +151,7 @@
   <li><strong>어린이 앱(키즈코딩, 키즈보카, 구구단)은 개인정보와 기기·사용자 식별자를 수집하지 않습니다</strong>. 저희 서버를 거쳐 Sentry로 익명 진단 정보(오류·멈춤 보고, 설치·일일 사용 횟수)만 보내며, 이 정보는 아이·기기·가족과 연결할 수 없고 추적이나 광고에 쓰지 않습니다(7항).</li>
   <li>체스 3D, 장기, 오목, 리버시, 콩빌런 점프에서 기기에서 저희 쪽으로 자동 전송되는 데이터는 오류(충돌)·앱 사용 세션 진단 정보와 기기별 무작위 식별자(5항)뿐이며, 버그를 고치고 앱 버전별 사용 기기 수를 세는 데만 씁니다. 사용자 신원과 연결되지 않고 추적에 쓰이지 않습니다.</li>
   <li>힐링보카와 TOPIK 대비는 같은 진단 정보(5항)와 함께, 앱을 개선하기 위해 학습 통계(푼 문제와 답, 화면·기능 이용 방식)를 앱이 직접 만든 무작위 학습자 ID와 함께 보냅니다(6A항).</li>
+  <li>힐링보카와 TOPIK 대비에서는 마을 이용 규칙에 동의한 뒤 다른 플레이어와 함께하는 마을에서 놀 수 있습니다. 이때 닉네임, 캐릭터와 그 위치, 채팅, 플레이어 ID가 저희 서버로 전송되며, 채팅은 신고를 검토하기 위해 24시간 동안 보관됩니다(6B항).</li>
   <li>체스 3D, 장기, 오목, 리버시, 힐링보카에는 배너 광고용 Google 광고 소프트웨어가 들어 있습니다. 광고가 꺼져 있는 동안에는 아무것도 수집·전송하지 않으며, 켜지면 6항의 정보가 Google에 전달됩니다. 광고는 맞춤형이 아닙니다. TOPIK 대비에는 광고 소프트웨어가 들어 있지 않습니다.</li>
   <li>다른 회사의 앱·웹사이트에 걸쳐 사용자를 추적하지 않고, 데이터를 판매하지 않으며, 프로필을 만들지 않습니다.</li>
 </ul>
@@ -187,6 +207,24 @@
   <li>앱 버전, 플랫폼(iOS), 단어 목록 또는 학습 콘텐츠 버전.</li>
 </ul>
 
+<h2 class="part" id="village-ko">힐링보카와 TOPIK 대비: 함께하는 마을</h2>
+
+<h2>6B. 마을에서 함께 하기: 채팅과 안전</h2>
+<p><strong>힐링보카</strong>와 <strong>TOPIK 대비</strong>에서는 마을에서 혼자(“혼자 하기”) 놀거나, 다른 플레이어와 함께하는 마을(이하 “월드”)에서(“함께 하기”: “모두의 마을” 또는 비공개방) 놀 수 있습니다. 함께하는 마을은 저희 서버(Kong World, 저희가 운영하는 Cloudflare Worker와 Cloudflare Durable Objects)에서 운영됩니다. 함께하는 마을에 처음 들어가거나 처음 채팅하기 전에 앱이 “마을 이용 규칙”을 보여 주며, 여기에 동의해야 합니다. 동의하지 않으면 혼자 하는 마을에 머물고, 이 항목의 정보는 전송되지 않습니다.</p>
+<p>함께하는 마을에 있는 동안 앱은 저희 서버로 다음을 보냅니다.</p>
+<ul>
+  <li>닉네임</li>
+  <li>캐릭터의 모습과 마을 안의 위치</li>
+  <li>보낸 짧은 채팅</li>
+  <li>플레이어 ID: 저희 서버가 앱의 랭킹 계정에서 단방향 해시로 만드는 값으로, 이름·이메일 주소·기기 식별자가 들어 있지 않습니다.</li>
+</ul>
+<p><strong>필터.</strong> 불쾌한 말은 기기에서 한 번, 저희 서버에서 다시 한 번 걸러집니다. 걸린 메시지는 전송되지 않으며, 다른 플레이어의 메시지에 있는 불쾌한 말은 ●●로 표시됩니다. 설정의 “채팅 보기”로 채팅을 완전히 끌 수 있습니다.</p>
+<p><strong>채팅 기록(24시간).</strong> 신고를 검토하기 위해서만, 저희 서버는 월드마다 채팅을 24시간 동안 보관합니다. 보관하는 정보는 메시지 번호와 시각, 마을 단계, 플레이어 ID, 닉네임, 내용, 가려졌는지 여부입니다. 24시간이 지나면 자동으로 삭제됩니다.</p>
+<p><strong>신고.</strong> 불쾌한 말, 괴롭힘, 스팸, 기타 이유로 다른 플레이어를 신고할 수 있습니다. 신고에는 신고한 플레이어와 신고된 플레이어의 ID, 신고된 플레이어의 닉네임, 이유, 월드와 마을 단계, 신고된 메시지와 신고한 기기가 보낸 앞뒤 메시지, 저희 서버 채팅 기록의 해당 메시지가 저장됩니다. 신고는 24시간 안에 검토합니다. 신고 내용은 처리 결정 90일 뒤 삭제하며, 반복 위반에 대응하기 위해 결정 기록(경고 또는 제한과 그 시각)은 보관합니다.</p>
+<p><strong>제한.</strong> 조치는 경고, 그다음 1일·3일·7일·30일 채팅 제한, 그다음 영구 제한입니다. 제한 중에는 정해진 이모지만 보낼 수 있습니다. 짧은 시간 안에 서로 다른 여러 플레이어가 같은 플레이어를 신고하면, 검토가 끝날 때까지 그 플레이어는 자동으로 이모지만 보낼 수 있게 됩니다. 제한을 전달하기 위해 저희 서버는 플레이어가 마지막으로 있던 월드를 7일 동안 보관합니다.</p>
+<p><strong>차단.</strong> 차단한 플레이어(설정의 “차단한 플레이어”)는 기기에 저장됩니다. 저희 서버는 차단을 현재 연결에서만 적용합니다.</p>
+<p>이 정보는 광고나 추적에 쓰지 않고 판매하지 않습니다. 앱 안의 플레이어 ID에만 연결됩니다.</p>
+
 <h2 class="part" id="kids-ko">어린이 앱: 개인정보 없음, 익명 진단 정보만</h2>
 
 <h2>7. 키즈코딩, 키즈보카, 구구단과 어린이</h2>
@@ -212,7 +250,7 @@
 </section>
 <section class="lang" id="ja" data-lang="ja" lang="ja">
 <h1>プライバシーポリシー</h1>
-<p class="muted">施行日：2026年12月12日</p>
+<p class="muted">施行日：2026年12月18日</p>
 
 <p>本ポリシーは、KongVillain（App Storeでのデベロッパ名：CHAERI LEE）が提供する次のiOSアプリ（以下「本アプリ」）に適用されます。
 <strong>Chess 3D</strong>、<strong>Janggi</strong>、<strong>Gomoku</strong>、<strong>Reversi</strong>、<strong>Kids Coding</strong>、<strong>Kids Voca</strong>、<strong>Times Tables</strong>、<strong>TOPIK対策</strong>、<strong>ヒーリングボカ / Healing Voca (Open Voca)</strong>、<strong>Kong Villain Jump</strong>。Kids Coding、Kids Voca、Times Tablesは、お子さま向けのアプリです。</p>
@@ -224,6 +262,7 @@
   <li><strong>お子さま向けアプリ（Kids Coding、Kids Voca、Times Tables）は、個人情報も端末やユーザーの識別子も収集しません</strong>。送信するのは匿名の診断情報（エラー・クラッシュレポート、インストール数と1日ごとの利用回数）だけで、当方のサーバーを経由してSentryに届きます。お子さま・端末・ご家族と結び付けることはできず、トラッキングや広告には使用しません（第7項）。</li>
   <li>Chess 3D、Janggi、Gomoku、Reversi、Kong Villain Jumpで、端末から当方へ自動的に送信されるデータは、クラッシュ・エラー・アプリセッションの診断情報と、端末ごとのランダムな識別子（第5項）のみです。これらは、不具合の修正と、アプリのバージョンごとの利用端末数の集計のためだけに使用します。お客様個人を特定する情報とは結び付けず、トラッキングにも使用しません。</li>
   <li>Healing VocaとTOPIK対策は、同じ診断情報（第5項）に加えて、アプリを改善するための学習統計（回答と、画面や機能の使い方）を、アプリ自身が作るランダムな学習者IDとともに送信します（第6A項）。</li>
+  <li>Healing VocaとTOPIK対策では、村のルールに同意すると、ほかのプレイヤーと共有の村で遊べます。その際、ニックネーム、キャラクターとその位置、チャット、プレイヤーIDが当社のサーバーに送信され、チャットは通報を確認するために24時間保存されます（第6B項）。</li>
   <li>Chess 3D、Janggi、Gomoku、Reversi、Healing Vocaには、バナー広告用のGoogleの広告ソフトウェアが組み込まれています。広告がオフの間は、データの収集も送信も行いません。広告がオンの間は、第6項に記載のデータがGoogleに送られます。広告はパーソナライズされません。TOPIK対策には、広告ソフトウェアは含まれていません。</li>
   <li>他社のアプリやウェブサイトをまたいでお客様をトラッキングすることはなく、データを販売することも、プロファイルを作成することもありません。</li>
 </ul>
@@ -279,6 +318,24 @@
   <li>アプリのバージョン、プラットフォーム（iOS）、単語リストまたはレッスン内容のバージョン。</li>
 </ul>
 
+<h2 class="part" id="village-ja">Healing VocaとTOPIK対策：共有の村</h2>
+
+<h2>6B. 村でみんなで遊ぶ：チャットと安全</h2>
+<p><strong>Healing Voca</strong>と<strong>TOPIK対策</strong>では、村でひとりで遊ぶ（「ひとりで遊ぶ」）ことも、ほかのプレイヤーと共有の村（以下「ワールド」）で遊ぶ（「みんなで遊ぶ」：「みんなの村」または非公開ルーム）こともできます。共有の村は当社のサーバー（Kong World。当社が運用するCloudflare WorkerとCloudflare Durable Objects）で動いています。共有の村に初めて入る前や初めてチャットする前に、アプリが「村のルール」を表示し、同意していただく必要があります。同意しない場合はひとりの村のままで、この項の情報は送信されません。</p>
+<p>共有の村にいる間、アプリは当社のサーバーに次の情報を送信します。</p>
+<ul>
+  <li>ニックネーム</li>
+  <li>キャラクターの見た目と村の中の位置</li>
+  <li>送信した短いチャット</li>
+  <li>プレイヤーID：当社のサーバーがアプリのランキング用アカウントから一方向ハッシュで作る値で、名前、メールアドレス、端末識別子は含まれません。</li>
+</ul>
+<p><strong>フィルター。</strong> 不快な言葉は、端末上と当社のサーバー上の両方で取り除かれます。引っかかったメッセージは送信されず、ほかのプレイヤーのメッセージ中の不快な言葉は●●と表示されます。設定の「チャットを表示」でチャットを完全にオフにできます。</p>
+<p><strong>チャットの記録（24時間）。</strong> 通報を確認するためだけに、当社のサーバーはワールドごとのチャットを24時間保存します。保存するのは、メッセージ番号と時刻、ステージ、プレイヤーID、ニックネーム、本文、伏せ字にされたかどうかです。24時間が過ぎると自動的に削除されます。</p>
+<p><strong>通報。</strong> 不快な言葉、嫌がらせ、スパム、その他の理由で、ほかのプレイヤーを通報できます。通報には、通報したプレイヤーと通報されたプレイヤーのID、通報されたプレイヤーのニックネーム、理由、ワールドとステージ、通報されたメッセージと通報した端末が送った前後のメッセージ、当社のサーバーのチャット記録の該当行が保存されます。通報は24時間以内に確認します。通報の内容は判断から90日後に削除します。判断の記録（警告または制限と、その日時）は、繰り返しの違反に対応するために保存します。</p>
+<p><strong>制限。</strong> 措置は、警告、次に1日・3日・7日・30日のチャット制限、次に無期限の制限です。制限中は決められた絵文字だけを送れます。短い時間に複数の異なるプレイヤーが同じプレイヤーを通報した場合、そのプレイヤーは確認が終わるまで自動的に絵文字だけを送れる状態になります。制限を届けるため、当社のサーバーは各プレイヤーが最後にいたワールドを7日間保存します。</p>
+<p><strong>ブロック。</strong> ブロックしたプレイヤー（設定の「ブロックしたプレイヤー」）は端末に保存されます。当社のサーバーは、ブロックを現在の接続の間だけ適用します。</p>
+<p>これらの情報は広告や追跡に使わず、販売もしません。アプリ内のプレイヤーIDにのみ結び付けられます。</p>
+
 <h2 class="part" id="kids-ja">お子さま向けアプリ：個人情報なし、匿名の診断情報のみ</h2>
 
 <h2>7. Kids Coding、Kids Voca、Times Tables、お子さま</h2>
@@ -305,7 +362,7 @@
 
 <section class="lang" id="zh_CN" data-lang="zh_CN" lang="zh-CN">
 <h1>隐私政策</h1>
-<p class="muted">生效日期：2026 年 12 月 12 日</p>
+<p class="muted">生效日期：2026 年 12 月 18 日</p>
 
 <p>本政策适用于 KongVillain（App Store 上的开发者名称：CHAERI LEE）发布的 iOS 应用：
 <strong>Chess 3D</strong>、<strong>Janggi</strong>、<strong>Gomoku</strong>、<strong>Reversi</strong>、<strong>Kids Coding</strong>、<strong>Kids Voca</strong>、<strong>Times Tables</strong>、<strong>TOPIK备考</strong>、<strong>Healing Voca (Open Voca)</strong> 和 <strong>Kong Villain Jump</strong>（以下统称“这些应用”）。Kids Coding、Kids Voca 和 Times Tables 是我们的儿童应用。</p>
@@ -317,6 +374,7 @@
   <li><strong>儿童应用（Kids Coding、Kids Voca、Times Tables）不收集任何个人信息，也不收集任何设备或用户标识符</strong>：它们只会经由我们自己的服务器向 Sentry 发送匿名诊断信息（错误和崩溃报告、安装次数和每日使用次数）。这些信息无法与儿童、设备或家庭关联，也绝不会用于跟踪或广告（第 7 节）。</li>
   <li>在 Chess 3D、Janggi、Gomoku、Reversi 和 Kong Villain Jump 中，会自动从你的设备发送给我们的数据只有崩溃、错误和应用会话诊断信息，以及一个随机生成的设备标识符（第 5 节），仅用于修复问题和统计每个应用版本有多少台设备在使用。这些数据不会与你的身份关联，也不会用于跟踪。</li>
   <li>Healing Voca 和 TOPIK备考 会发送同样的诊断信息（第 5 节），并且为了改进应用，还会发送学习统计：你的答案，以及你如何使用它们的界面和功能，并附带一个由应用自己生成的随机学习者 ID（第 6A 节）。</li>
+  <li>在 Healing Voca 和 TOPIK备考 中，你同意村庄规则后，可以和其他玩家在共享村庄里一起玩。此时你的昵称、角色及其位置、聊天内容和一个玩家 ID 会发送到我们的服务器；聊天内容会保留 24 小时，以便处理举报（第 6B 节）。</li>
   <li>Chess 3D、Janggi、Gomoku、Reversi 和 Healing Voca 包含 Google 的横幅广告软件。广告关闭时，它不会收集或发送任何数据；广告开启时，Google 会收到第 6 节所述的数据。这些广告不是个性化广告。TOPIK备考不包含任何广告软件。</li>
   <li>我们不会在其他公司的应用或网站之间跟踪你，不出售数据，也不建立用户画像。</li>
 </ul>
@@ -372,6 +430,24 @@
   <li>应用版本、平台（iOS）和词表或课程内容版本。</li>
 </ul>
 
+<h2 class="part" id="village-zh_CN">Healing Voca 和 TOPIK备考：共享村庄</h2>
+
+<h2>6B. 在村庄里一起玩：聊天与安全</h2>
+<p>在 <strong>Healing Voca</strong> 和 <strong>TOPIK备考</strong> 中，你可以独自在村庄里玩（“单人玩”），也可以和其他玩家在共享村庄（下称“世界”）里一起玩（“一起玩”：“公共村庄”或私人房间）。共享村庄运行在我们自己的服务器上（Kong World，由我们运行的 Cloudflare Worker 和 Cloudflare Durable Objects）。在你第一次进入共享村庄或第一次聊天之前，应用会显示“村庄规则”，你需要同意。如果不同意，你会留在自己的单人村庄里，本节所述的信息都不会发送。</p>
+<p>你在共享村庄里时，应用会向我们的服务器发送：</p>
+<ul>
+  <li>你的昵称；</li>
+  <li>你的角色外观及其在村庄中的位置；</li>
+  <li>你发送的简短聊天内容；</li>
+  <li>一个玩家 ID：由我们的服务器通过单向哈希从应用的排行榜账户生成，不包含姓名、电子邮件地址或设备标识符。</li>
+</ul>
+<p><strong>过滤。</strong> 不当言语会先在你的设备上、再在我们的服务器上被过滤。被拦截的内容不会发送；其他玩家消息中的不当言语会显示为 ●●。你可以在设置中通过“显示聊天”完全关闭聊天。</p>
+<p><strong>聊天记录（24 小时）。</strong> 仅为了处理举报，我们的服务器会将每个世界的聊天内容保留 24 小时，包括：消息编号和时间、关卡、玩家 ID、昵称、内容，以及是否被屏蔽。24 小时后自动删除。</p>
+<p><strong>举报。</strong> 你可以以不当言语、人身攻击、广告或重复信息或其他理由举报其他玩家。举报会保存：举报者和被举报者的 ID、被举报者的昵称、理由、世界和关卡、被举报的消息以及举报设备发送的前后消息，以及我们服务器聊天记录中对应的那一行。我们会在 24 小时内处理举报。举报内容在作出处理决定 90 天后删除；处理决定记录（警告或限制，以及时间）会保留，以便处理重复违规。</p>
+<p><strong>限制。</strong> 可能的措施依次为：警告，然后是 1 天、3 天、7 天和 30 天的聊天限制，然后是永久限制。受限期间，玩家只能发送固定的表情符号。如果多个不同的玩家在短时间内举报同一玩家，该玩家会被自动限制为只能发送表情符号，直到我们处理完举报。为了送达限制，我们的服务器会将每位玩家最后所在的世界保留 7 天。</p>
+<p><strong>拉黑。</strong> 你拉黑的玩家（设置中的“黑名单”）保存在你的设备上。我们的服务器只在当前连接中应用拉黑。</p>
+<p>这些信息都不会用于广告或跟踪，也不会出售。它们只与应用内的玩家 ID 关联。</p>
+
 <h2 class="part" id="kids-zh_CN">儿童应用：不收集个人信息，仅发送匿名诊断信息</h2>
 
 <h2>7. Kids Coding、Kids Voca、Times Tables 与儿童</h2>
@@ -398,7 +474,7 @@
 
 <section class="lang" id="zh_TW" data-lang="zh_TW" lang="zh-TW">
 <h1>隱私權政策</h1>
-<p class="muted">生效日期：2026 年 12 月 12 日</p>
+<p class="muted">生效日期：2026 年 12 月 18 日</p>
 
 <p>本政策適用於 KongVillain 發行的 iOS App（App Store 上的開發者名稱：CHAERI LEE）：
 <strong>Chess 3D</strong>、<strong>Janggi</strong>、<strong>Gomoku</strong>、<strong>Reversi</strong>、<strong>Kids Coding</strong>、<strong>Kids Voca</strong>、<strong>Times Tables</strong>、<strong>TOPIK備考</strong>、<strong>Healing Voca (Open Voca)</strong> 和 <strong>Kong Villain Jump</strong>（以下稱「本 App」）。Kids Coding、Kids Voca 和 Times Tables 是我們的兒童 App。</p>
@@ -410,6 +486,7 @@
   <li><strong>兒童 App（Kids Coding、Kids Voca、Times Tables）不蒐集任何個人資料，也不蒐集任何裝置或使用者識別碼</strong>：只會經由我們自己的伺服器向 Sentry 傳送匿名診斷資訊（錯誤與當機報告、安裝次數與每日使用次數）。這些資訊無法與兒童、裝置或家庭連結，也絕不會用於追蹤或廣告（第 7 節）。</li>
   <li>在 Chess 3D、Janggi、Gomoku、Reversi 和 Kong Villain Jump 中，唯一會自動從您的裝置傳給我們的資料，是當機、錯誤與 App 工作階段的診斷資訊，以及每台裝置各自隨機產生的識別碼（第 5 節），僅用於修正錯誤，以及統計每個 App 版本有多少台裝置在使用。這些資料不會與您的身分連結，也不用於追蹤。</li>
   <li>Healing Voca 和 TOPIK備考 會傳送相同的診斷資訊（第 5 節），並且為了改善 App，還會傳送學習統計：您的答案，以及您如何使用它們的畫面與功能，並附上由 App 自行產生的隨機學習者 ID（第 6A 節）。</li>
+  <li>在 Healing Voca 和 TOPIK備考 中，您同意村莊規則後，可以和其他玩家在共享村莊裡一起玩。此時您的暱稱、角色及其位置、聊天內容和一個玩家 ID 會傳送到我們的伺服器；聊天內容會保留 24 小時，以便處理檢舉（第 6B 節）。</li>
   <li>Chess 3D、Janggi、Gomoku、Reversi 和 Healing Voca 內含 Google 的廣告軟體，用於顯示橫幅廣告。廣告關閉期間，它不會蒐集也不會傳送任何資料；廣告開啟時，Google 會接收第 6 節所述的資料。這些廣告不是個人化廣告。TOPIK備考不含任何廣告軟體。</li>
   <li>我們不會跨其他公司的 App 或網站追蹤您，不會販售資料，也不會建立使用者輪廓。</li>
 </ul>
@@ -465,6 +542,24 @@
   <li>App 版本、平台（iOS）與單字表或課程內容版本。</li>
 </ul>
 
+<h2 class="part" id="village-zh_TW">Healing Voca 和 TOPIK備考：共享村莊</h2>
+
+<h2>6B. 在村莊裡一起玩：聊天與安全</h2>
+<p>在 <strong>Healing Voca</strong> 和 <strong>TOPIK備考</strong> 中，您可以獨自在村莊裡玩（「單人玩」），也可以和其他玩家在共享村莊（以下稱「世界」）裡一起玩（「一起玩」：「公共村莊」或私人房間）。共享村莊運行在我們自己的伺服器上（Kong World，由我們營運的 Cloudflare Worker 與 Cloudflare Durable Objects）。在您第一次進入共享村莊或第一次聊天之前，App 會顯示「村莊規則」，您需要同意。如果不同意，您會留在自己的單人村莊裡，本節所述的資訊都不會傳送。</p>
+<p>您在共享村莊裡時，App 會向我們的伺服器傳送：</p>
+<ul>
+  <li>您的暱稱；</li>
+  <li>您的角色外觀及其在村莊中的位置；</li>
+  <li>您傳送的簡短聊天內容；</li>
+  <li>一個玩家 ID：由我們的伺服器透過單向雜湊從 App 的排行榜帳戶產生，不包含姓名、電子郵件地址或裝置識別碼。</li>
+</ul>
+<p><strong>過濾。</strong> 不當言語會先在您的裝置上、再在我們的伺服器上被過濾。被攔截的內容不會傳送；其他玩家訊息中的不當言語會顯示為 ●●。您可以在設定中透過「顯示聊天」完全關閉聊天。</p>
+<p><strong>聊天紀錄（24 小時）。</strong> 僅為了處理檢舉，我們的伺服器會將每個世界的聊天內容保留 24 小時，包括：訊息編號和時間、關卡、玩家 ID、暱稱、內容，以及是否被遮蔽。24 小時後自動刪除。</p>
+<p><strong>檢舉。</strong> 您可以以不當言語、人身攻擊、廣告或洗版或其他理由檢舉其他玩家。檢舉會保存：檢舉者和被檢舉者的 ID、被檢舉者的暱稱、理由、世界和關卡、被檢舉的訊息以及檢舉裝置傳送的前後訊息，以及我們伺服器聊天紀錄中對應的那一行。我們會在 24 小時內處理檢舉。檢舉內容在作出處理決定 90 天後刪除；處理決定紀錄（警告或限制，以及時間）會保留，以便處理重複違規。</p>
+<p><strong>限制。</strong> 可能的措施依序為：警告，然後是 1 天、3 天、7 天和 30 天的聊天限制，然後是永久限制。受限期間，玩家只能傳送固定的表情符號。如果多位不同的玩家在短時間內檢舉同一位玩家，該玩家會被自動限制為只能傳送表情符號，直到我們處理完檢舉。為了送達限制，我們的伺服器會將每位玩家最後所在的世界保留 7 天。</p>
+<p><strong>加入黑名單。</strong> 您加入黑名單的玩家（設定中的「黑名單」）儲存在您的裝置上。我們的伺服器只在目前的連線中套用黑名單。</p>
+<p>這些資訊都不會用於廣告或追蹤，也不會出售。它們只與 App 內的玩家 ID 連結。</p>
+
 <h2 class="part" id="kids-zh_TW">兒童 App：不蒐集個人資料，僅傳送匿名診斷資訊</h2>
 
 <h2>7. Kids Coding、Kids Voca、Times Tables 與兒童</h2>
@@ -491,7 +586,7 @@
 
 <section class="lang" id="es" data-lang="es" lang="es">
 <h1>Política de privacidad</h1>
-<p class="muted">Fecha de entrada en vigor: 12 de diciembre de 2026</p>
+<p class="muted">Fecha de entrada en vigor: 18 de diciembre de 2026</p>
 
 <p>Esta política abarca las apps para iOS publicadas por KongVillain (nombre del desarrollador en la App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Curso TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> y <strong>Kong Villain Jump</strong> (“las apps”). Kids Coding, Kids Voca y Times Tables son nuestras apps infantiles.</p>
@@ -503,6 +598,7 @@
   <li><strong>Las apps infantiles (Kids Coding, Kids Voca, Times Tables) no recopilan datos personales ni identificadores de dispositivo o de usuario</strong>. Solo envían diagnósticos anónimos (informes de errores y fallos, recuentos de instalaciones y de uso diario) a Sentry a través de nuestro propio servidor; no pueden vincularse a un niño, un dispositivo ni una familia y nunca se usan para seguimiento ni publicidad (sección 7).</li>
   <li>En Chess 3D, Janggi, Gomoku, Reversi y Kong Villain Jump, los únicos datos que salen automáticamente de tu dispositivo hacia nosotros son los diagnósticos de fallos, errores y sesiones de la app, junto con un identificador aleatorio por dispositivo (sección 5), que se usan únicamente para corregir errores y para contar cuántos dispositivos usan cada versión de la app. No se vinculan a tu identidad ni se usan para el rastreo.</li>
   <li>Healing Voca y Curso TOPIK envían los mismos diagnósticos (sección 5) y, para mejorar las apps, estadísticas de aprendizaje: tus respuestas y cómo usas sus pantallas y funciones, con un ID de alumno aleatorio que la propia app crea (sección 6A).</li>
+  <li>En Healing Voca y Curso TOPIK puedes jugar con otros jugadores en un pueblo compartido después de aceptar las normas del pueblo. Entonces se envían a nuestro servidor tu apodo, tu personaje y su posición, tus mensajes de chat y un ID de jugador; los mensajes de chat se guardan 24 horas para poder revisar las denuncias (sección 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi y Healing Voca incluyen el software publicitario de Google para banners. Mientras los anuncios están desactivados, no recopila ni envía nada; cuando están activados, Google recibe los datos descritos en la sección 6. Los anuncios no están personalizados. Curso TOPIK no incluye software publicitario.</li>
   <li>No te rastreamos a través de apps o sitios web de otras empresas, no vendemos datos y no elaboramos perfiles.</li>
 </ul>
@@ -558,6 +654,24 @@
   <li>La versión de la app, la plataforma (iOS) y la versión de la lista de palabras o del contenido de las lecciones.</li>
 </ul>
 
+<h2 class="part" id="village-es">Healing Voca y Curso TOPIK: pueblo compartido</h2>
+
+<h2>6B. Jugar juntos en el pueblo: chat y seguridad</h2>
+<p>En <strong>Healing Voca</strong> y <strong>Curso TOPIK</strong> puedes jugar en el pueblo tú solo (“Jugar solo”) o con otros jugadores en un pueblo compartido, que aquí llamamos mundo (“Jugar juntos”: un “Pueblo compartido” o una sala privada). Los pueblos compartidos funcionan en nuestro propio servidor (Kong World, un Cloudflare Worker con Cloudflare Durable Objects que gestionamos nosotros). Antes de entrar por primera vez en un pueblo compartido o de chatear por primera vez, la app muestra las “Normas del pueblo” y tienes que aceptarlas. Si no las aceptas, te quedas en tu propio pueblo en solitario y no se envía nada de lo que describe esta sección.</p>
+<p>Mientras estás en un pueblo compartido, la app envía a nuestro servidor:</p>
+<ul>
+  <li>tu apodo;</li>
+  <li>el aspecto de tu personaje y dónde está en el pueblo;</li>
+  <li>los mensajes de chat cortos que envías;</li>
+  <li>un ID de jugador: nuestro servidor lo obtiene de la cuenta de clasificación de la app mediante un hash unidireccional, así que no contiene ningún nombre, dirección de correo electrónico ni identificador del dispositivo.</li>
+</ul>
+<p><strong>Filtro.</strong> Las palabras ofensivas se filtran en tu dispositivo y otra vez en nuestro servidor. Un mensaje bloqueado no se envía, y las palabras ofensivas en los mensajes de otros jugadores se muestran como ●●. Puedes desactivar el chat por completo en Ajustes (“Mostrar chat”).</p>
+<p><strong>Registro del chat (24 horas).</strong> Solo para poder revisar las denuncias, nuestro servidor guarda los mensajes de chat de cada mundo durante 24 horas: el número y la hora del mensaje, la etapa, el ID de jugador, el apodo, el texto y si se ocultó. Los mensajes se eliminan automáticamente pasadas 24 horas.</p>
+<p><strong>Denuncias.</strong> Puedes denunciar a otro jugador por lenguaje ofensivo, acoso, spam u otro motivo. Una denuncia guarda los ID del jugador que denuncia y del denunciado, el apodo del jugador denunciado, el motivo, el mundo y la etapa, el mensaje denunciado y los mensajes de alrededor que envió el dispositivo que denuncia, y la línea correspondiente del registro del chat de nuestro servidor. Revisamos las denuncias en un plazo de 24 horas. El contenido de una denuncia se elimina 90 días después de nuestra decisión; el registro de la decisión (una advertencia o una restricción, y cuándo) se conserva para poder actuar ante infracciones repetidas.</p>
+<p><strong>Restricciones.</strong> Las medidas posibles son una advertencia, luego restricciones del chat de 1, 3, 7 y 30 días, y luego una restricción permanente. Mientras tiene una restricción, un jugador solo puede enviar emojis fijos. Si varios jugadores distintos denuncian al mismo jugador en poco tiempo, ese jugador queda limitado automáticamente a emojis hasta que revisemos las denuncias. Para aplicar una restricción, nuestro servidor guarda durante 7 días el último mundo en el que estuvo cada jugador.</p>
+<p><strong>Bloqueo.</strong> Los jugadores que bloqueas (“Jugadores bloqueados” en Ajustes) se guardan en tu dispositivo. Nuestro servidor aplica un bloqueo solo durante la conexión actual.</p>
+<p>Nada de esto se usa para publicidad ni seguimiento, y nada se vende. Solo está vinculado al ID de jugador dentro de la app.</p>
+
 <h2 class="part" id="kids-es">Apps infantiles: sin datos personales, solo diagnósticos anónimos</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables y los niños</h2>
@@ -584,7 +698,7 @@
 
 <section class="lang" id="fr" data-lang="fr" lang="fr">
 <h1>Politique de confidentialité</h1>
-<p class="muted">Date d’entrée en vigueur : 12 décembre 2026</p>
+<p class="muted">Date d’entrée en vigueur : 18 décembre 2026</p>
 
 <p>La présente politique couvre les apps iOS publiées par KongVillain (nom du développeur sur l’App Store : CHAERI LEE) :
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Prépa TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> et <strong>Kong Villain Jump</strong> (« les apps »). Kids Coding, Kids Voca et Times Tables sont nos apps pour enfants.</p>
@@ -596,6 +710,7 @@
   <li><strong>Les apps pour enfants (Kids Coding, Kids Voca, Times Tables) ne collectent aucune donnée personnelle ni aucun identifiant d’appareil ou d’utilisateur</strong>. Elles envoient uniquement des diagnostics anonymes (rapports d’erreur et de plantage, nombre d’installations et d’utilisations quotidiennes) à Sentry via notre propre serveur ; ils ne peuvent être reliés ni à un enfant, ni à un appareil, ni à une famille et ne servent jamais au pistage ni à la publicité (section 7).</li>
   <li>Dans Chess 3D, Janggi, Gomoku, Reversi et Kong Villain Jump, les seules données qui quittent automatiquement votre appareil à notre intention sont des diagnostics de plantage, d’erreur et de sessions de l’app, accompagnés d’un identifiant aléatoire propre à l’appareil (section 5), utilisés uniquement pour corriger les bugs et pour compter combien d’appareils utilisent chaque version de l’app. Ces données ne sont pas liées à votre identité et ne servent pas au suivi.</li>
   <li>Healing Voca et Prépa TOPIK envoient les mêmes diagnostics (section 5) et, pour améliorer les apps, des statistiques d’apprentissage : vos réponses et la façon dont vous utilisez leurs écrans et leurs fonctions, avec un identifiant d’apprenant aléatoire que l’app crée elle-même (section 6A).</li>
+  <li>Dans Healing Voca et Prépa TOPIK, vous pouvez jouer avec d’autres joueurs dans un village partagé après avoir accepté les règles du village. Votre pseudo, votre personnage et sa position, vos messages de chat et un identifiant de joueur sont alors envoyés à notre serveur ; les messages de chat sont conservés 24 heures pour pouvoir examiner les signalements (section 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi et Healing Voca intègrent le logiciel publicitaire de Google pour des bannières publicitaires. Tant que les publicités sont désactivées, il ne collecte ni n’envoie rien ; lorsqu’elles sont activées, Google reçoit les données décrites à la section 6. Les publicités ne sont pas personnalisées. Prépa TOPIK ne contient aucun logiciel publicitaire.</li>
   <li>Nous ne vous suivons pas d’une app ou d’un site web d’autres entreprises à l’autre, nous ne vendons pas de données et nous ne créons pas de profils.</li>
 </ul>
@@ -651,6 +766,24 @@
   <li>La version de l’app, la plateforme (iOS) et la version de la liste de mots ou du contenu des leçons.</li>
 </ul>
 
+<h2 class="part" id="village-fr">Healing Voca et Prépa TOPIK : village partagé</h2>
+
+<h2>6B. Jouer ensemble au village : chat et sécurité</h2>
+<p>Dans <strong>Healing Voca</strong> et <strong>Prépa TOPIK</strong>, vous pouvez jouer au village seul (« Jouer en solo ») ou avec d’autres joueurs dans un village partagé, appelé ici monde (« Jouer ensemble » : un « Village partagé » ou une salle privée). Les villages partagés fonctionnent sur notre propre serveur (Kong World, un Cloudflare Worker avec des Cloudflare Durable Objects que nous exploitons). Avant de rejoindre un village partagé ou de chatter pour la première fois, l’app affiche les « Règles du village », et vous devez les accepter. Si vous ne les acceptez pas, vous restez dans votre propre village en solo et rien de ce que décrit cette section n’est envoyé.</p>
+<p>Pendant que vous êtes dans un village partagé, l’app envoie à notre serveur :</p>
+<ul>
+  <li>votre pseudo ;</li>
+  <li>l’apparence de votre personnage et l’endroit où il se trouve dans le village ;</li>
+  <li>les courts messages de chat que vous envoyez ;</li>
+  <li>un identifiant de joueur : notre serveur le calcule à partir du compte de classement de l’app au moyen d’un hachage à sens unique ; il ne contient donc ni nom, ni adresse e-mail, ni identifiant d’appareil.</li>
+</ul>
+<p><strong>Filtre.</strong> Les mots offensants sont filtrés sur votre appareil, puis à nouveau sur notre serveur. Un message bloqué n’est pas envoyé, et les mots offensants dans les messages des autres joueurs s’affichent sous la forme ●●. Vous pouvez désactiver complètement le chat dans les Réglages (« Afficher le chat »).</p>
+<p><strong>Journal du chat (24 heures).</strong> Uniquement pour pouvoir examiner les signalements, notre serveur conserve les messages de chat de chaque monde pendant 24 heures : le numéro et l’heure du message, l’étape, l’identifiant de joueur, le pseudo, le texte et s’il a été masqué. Les messages sont supprimés automatiquement après 24 heures.</p>
+<p><strong>Signalements.</strong> Vous pouvez signaler un autre joueur pour propos offensants, harcèlement, spam ou une autre raison. Un signalement enregistre les identifiants du joueur qui signale et du joueur signalé, le pseudo du joueur signalé, la raison, le monde et l’étape, le message signalé et les messages qui l’entourent tels que l’appareil qui signale les a envoyés, ainsi que la ligne correspondante du journal du chat de notre serveur. Nous examinons les signalements sous 24 heures. Le contenu d’un signalement est supprimé 90 jours après notre décision ; la trace de la décision (un avertissement ou une restriction, et sa date) est conservée pour pouvoir traiter les récidives.</p>
+<p><strong>Restrictions.</strong> Les mesures possibles sont un avertissement, puis des restrictions du chat de 1, 3, 7 et 30 jours, puis une restriction définitive. Pendant une restriction, un joueur ne peut envoyer que des emoji prédéfinis. Si plusieurs joueurs différents signalent le même joueur en peu de temps, celui-ci est automatiquement limité aux emoji jusqu’à ce que nous examinions les signalements. Pour appliquer une restriction, notre serveur conserve pendant 7 jours le dernier monde où se trouvait chaque joueur.</p>
+<p><strong>Blocage.</strong> Les joueurs que vous bloquez (« Joueurs bloqués » dans les Réglages) sont enregistrés sur votre appareil. Notre serveur n’applique un blocage que pendant la connexion en cours.</p>
+<p>Rien de tout cela n’est utilisé pour la publicité ou le suivi, et rien n’est vendu. Ces données sont liées uniquement à l’identifiant de joueur dans l’app.</p>
+
 <h2 class="part" id="kids-fr">Apps pour enfants : aucune donnée personnelle, uniquement des diagnostics anonymes</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables et les enfants</h2>
@@ -677,7 +810,7 @@
 
 <section class="lang" id="de" data-lang="de" lang="de">
 <h1>Datenschutzerklärung</h1>
-<p class="muted">Gültig ab: 12. Dezember 2026</p>
+<p class="muted">Gültig ab: 18. Dezember 2026</p>
 
 <p>Diese Erklärung gilt für die iOS-Apps, die von KongVillain veröffentlicht werden (Entwicklername im App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>TOPIK-Kurs</strong>, <strong>Healing Voca (Open Voca)</strong> und <strong>Kong Villain Jump</strong> („die Apps“). Kids Coding, Kids Voca und Times Tables sind unsere Kinder-Apps.</p>
@@ -689,6 +822,7 @@
   <li><strong>Die Kinder-Apps (Kids Coding, Kids Voca, Times Tables) erheben keine personenbezogenen Daten und keine Geräte- oder Nutzerkennungen</strong>. Sie senden nur anonyme Diagnosedaten (Fehler- und Absturzberichte, Installations- und tägliche Nutzungszahlen) über unseren eigenen Server an Sentry; diese lassen sich keinem Kind, keinem Gerät und keiner Familie zuordnen und werden nie für Tracking oder Werbung verwendet (Abschnitt 7).</li>
   <li>In Chess 3D, Janggi, Gomoku, Reversi und Kong Villain Jump sind die einzigen Daten, die Ihr Gerät automatisch an uns verlassen, Absturz-, Fehler- und App-Sitzungsdiagnosen zusammen mit einer zufälligen Kennung pro Gerät (Abschnitt 5). Sie dienen ausschließlich dazu, Fehler zu beheben und zu zählen, wie viele Geräte die einzelnen App-Versionen nutzen. Sie sind nicht mit Ihrer Identität verknüpft und werden nicht für Tracking verwendet.</li>
   <li>Healing Voca und TOPIK-Kurs senden dieselben Diagnosedaten (Abschnitt 5) und, um die Apps zu verbessern, Lernstatistiken: Ihre Antworten und wie Sie deren Bildschirme und Funktionen nutzen, mit einer zufälligen Lernenden-ID, die die App selbst erzeugt (Abschnitt 6A).</li>
+  <li>In Healing Voca und TOPIK-Kurs können Sie mit anderen Spielern in einem gemeinsamen Dorf spielen, nachdem Sie den Dorfregeln zugestimmt haben. Dabei werden Ihr Spitzname, Ihre Spielfigur und ihre Position, Ihre Chatnachrichten und eine Spieler-ID an unseren Server gesendet; Chatnachrichten werden 24 Stunden gespeichert, damit Meldungen geprüft werden können (Abschnitt 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi und Healing Voca enthalten Werbesoftware von Google für Bannerwerbung. Solange die Werbung ausgeschaltet ist, erhebt und sendet sie nichts; ist sie eingeschaltet, erhält Google die in Abschnitt 6 beschriebenen Daten. Die Werbung ist nicht personalisiert. TOPIK-Kurs enthält keine Werbesoftware.</li>
   <li>Wir verfolgen Sie nicht über Apps oder Websites anderer Unternehmen hinweg, verkaufen keine Daten und erstellen keine Profile.</li>
 </ul>
@@ -744,6 +878,24 @@
   <li>Die App-Version, die Plattform (iOS) und die Version der Wortliste oder der Lektionsinhalte.</li>
 </ul>
 
+<h2 class="part" id="village-de">Healing Voca und TOPIK-Kurs: gemeinsames Dorf</h2>
+
+<h2>6B. Gemeinsam im Dorf spielen: Chat und Sicherheit</h2>
+<p>In <strong>Healing Voca</strong> und <strong>TOPIK-Kurs</strong> können Sie im Dorf allein spielen („Allein spielen“) oder mit anderen Spielern in einem gemeinsamen Dorf, hier Welt genannt („Gemeinsam spielen“: ein „Gemeinsames Dorf“ oder ein privater Raum). Gemeinsame Dörfer laufen auf unserem eigenen Server (Kong World, ein Cloudflare Worker mit Cloudflare Durable Objects, die wir betreiben). Bevor Sie zum ersten Mal einem gemeinsamen Dorf beitreten oder chatten, zeigt die App die „Dorfregeln“, und Sie müssen ihnen zustimmen. Wenn Sie nicht zustimmen, bleiben Sie in Ihrem eigenen Dorf allein, und nichts von dem, was dieser Abschnitt beschreibt, wird gesendet.</p>
+<p>Während Sie in einem gemeinsamen Dorf sind, sendet die App an unseren Server:</p>
+<ul>
+  <li>Ihren Spitznamen;</li>
+  <li>wie Ihre Spielfigur aussieht und wo sie sich im Dorf befindet;</li>
+  <li>die kurzen Chatnachrichten, die Sie senden;</li>
+  <li>eine Spieler-ID: Unser Server leitet sie mit einem Einweg-Hash aus dem Ranglisten-Konto der App ab; sie enthält daher keinen Namen, keine E-Mail-Adresse und keine Gerätekennung.</li>
+</ul>
+<p><strong>Filter.</strong> Beleidigende Wörter werden auf Ihrem Gerät und noch einmal auf unserem Server gefiltert. Eine blockierte Nachricht wird nicht gesendet, und beleidigende Wörter in den Nachrichten anderer Spieler werden als ●● angezeigt. In den Einstellungen („Chat anzeigen“) können Sie den Chat ganz ausschalten.</p>
+<p><strong>Chatprotokoll (24 Stunden).</strong> Nur damit Meldungen geprüft werden können, speichert unser Server die Chatnachrichten jeder Welt 24 Stunden lang: Nachrichtennummer und Uhrzeit, die Stufe, die Spieler-ID, den Spitznamen, den Text und ob er maskiert wurde. Nach 24 Stunden werden die Nachrichten automatisch gelöscht.</p>
+<p><strong>Meldungen.</strong> Sie können einen anderen Spieler wegen beleidigender Sprache, Belästigung, Spam oder aus einem anderen Grund melden. Eine Meldung speichert die IDs des meldenden und des gemeldeten Spielers, den Spitznamen des gemeldeten Spielers, den Grund, die Welt und die Stufe, die gemeldete Nachricht und die umliegenden Nachrichten, die das meldende Gerät gesendet hat, sowie die passende Zeile aus dem Chatprotokoll unseres Servers. Wir prüfen Meldungen innerhalb von 24 Stunden. Der Inhalt einer Meldung wird 90 Tage nach unserer Entscheidung gelöscht; der Entscheidungseintrag (eine Verwarnung oder eine Einschränkung und wann) bleibt gespeichert, damit wiederholte Verstöße behandelt werden können.</p>
+<p><strong>Einschränkungen.</strong> Mögliche Maßnahmen sind eine Verwarnung, dann Chat-Einschränkungen von 1, 3, 7 und 30 Tagen, dann eine dauerhafte Einschränkung. Während einer Einschränkung kann ein Spieler nur festgelegte Emojis senden. Wenn mehrere verschiedene Spieler denselben Spieler innerhalb kurzer Zeit melden, wird dieser Spieler automatisch auf Emojis beschränkt, bis wir die Meldungen geprüft haben. Um eine Einschränkung zustellen zu können, speichert unser Server 7 Tage lang die Welt, in der sich jeder Spieler zuletzt befand.</p>
+<p><strong>Blockieren.</strong> Die Spieler, die Sie blockieren („Blockierte Spieler“ in den Einstellungen), werden auf Ihrem Gerät gespeichert. Unser Server wendet eine Blockierung nur für die aktuelle Verbindung an.</p>
+<p>Nichts davon wird für Werbung oder Tracking verwendet, und nichts davon wird verkauft. Es ist nur mit der Spieler-ID in der App verknüpft.</p>
+
 <h2 class="part" id="kids-de">Kinder-Apps: keine personenbezogenen Daten, nur anonyme Diagnosedaten</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables und Kinder</h2>
@@ -770,7 +922,7 @@
 
 <section class="lang" id="pt_BR" data-lang="pt_BR" lang="pt-BR">
 <h1>Política de Privacidade</h1>
-<p class="muted">Data de vigência: 12 de dezembro de 2026</p>
+<p class="muted">Data de vigência: 18 de dezembro de 2026</p>
 
 <p>Esta política abrange os apps para iOS publicados pela KongVillain (nome do desenvolvedor na App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Curso TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> e <strong>Kong Villain Jump</strong> (“os apps”). Kids Coding, Kids Voca e Times Tables são nossos apps infantis.</p>
@@ -782,6 +934,7 @@
   <li><strong>Os apps infantis (Kids Coding, Kids Voca, Times Tables) não coletam dados pessoais nem identificadores de aparelho ou de usuário</strong>. Eles enviam apenas diagnósticos anônimos (relatórios de erros e falhas, contagens de instalações e de uso diário) ao Sentry por meio do nosso próprio servidor; esses dados não podem ser vinculados a uma criança, um aparelho ou uma família e nunca são usados para rastreamento ou publicidade (seção 7).</li>
   <li>No Chess 3D, Janggi, Gomoku, Reversi e Kong Villain Jump, os únicos dados que saem automaticamente do seu aparelho para nós são diagnósticos de falhas, erros e sessões do app, junto com um identificador aleatório por aparelho (seção 5), usados apenas para corrigir erros e para contar quantos aparelhos usam cada versão do app. Eles não são vinculados à sua identidade e não são usados para rastreamento.</li>
   <li>O Healing Voca e o Curso TOPIK enviam os mesmos diagnósticos (seção 5) e, para melhorar os apps, estatísticas de aprendizado: suas respostas e como você usa as telas e os recursos deles, com um ID de aluno aleatório que o próprio app cria (seção 6A).</li>
+  <li>No Healing Voca e no Curso TOPIK, você pode jogar com outros jogadores em uma vila compartilhada depois de aceitar as regras da vila. Nesse caso, seu apelido, seu personagem e a posição dele, suas mensagens de chat e um ID de jogador são enviados para o nosso servidor; as mensagens de chat ficam guardadas por 24 horas para que as denúncias possam ser analisadas (seção 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi e Healing Voca incluem o software de publicidade do Google para banners de anúncios. Enquanto os anúncios estão desativados, ele não coleta nem envia nada; quando estão ativados, o Google recebe os dados descritos na seção 6. Os anúncios não são personalizados. O Curso TOPIK não contém software de publicidade.</li>
   <li>Não rastreamos você em apps ou sites de outras empresas, não vendemos dados e não criamos perfis.</li>
 </ul>
@@ -837,6 +990,24 @@
   <li>A versão do app, a plataforma (iOS) e a versão da lista de palavras ou do conteúdo das lições.</li>
 </ul>
 
+<h2 class="part" id="village-pt_BR">Healing Voca e Curso TOPIK: vila compartilhada</h2>
+
+<h2>6B. Jogar juntos na vila: chat e segurança</h2>
+<p>No <strong>Healing Voca</strong> e no <strong>Curso TOPIK</strong>, você pode jogar na vila sozinho (“Jogar sozinho”) ou com outros jogadores em uma vila compartilhada, que aqui chamamos de mundo (“Jogar juntos”: uma “Vila compartilhada” ou uma sala privada). As vilas compartilhadas funcionam no nosso próprio servidor (Kong World, um Cloudflare Worker com Cloudflare Durable Objects que nós operamos). Antes de entrar em uma vila compartilhada ou de usar o chat pela primeira vez, o app mostra as “Regras da vila”, e você precisa aceitá-las. Se não aceitar, você continua na sua própria vila, sozinho, e nada do que esta seção descreve é enviado.</p>
+<p>Enquanto você está em uma vila compartilhada, o app envia para o nosso servidor:</p>
+<ul>
+  <li>seu apelido;</li>
+  <li>a aparência do seu personagem e onde ele está na vila;</li>
+  <li>as mensagens curtas de chat que você envia;</li>
+  <li>um ID de jogador: nosso servidor o obtém da conta de ranking do app por meio de um hash de mão única, por isso ele não contém nome, endereço de e-mail nem identificador do aparelho.</li>
+</ul>
+<p><strong>Filtro.</strong> Palavras ofensivas são filtradas no seu aparelho e de novo no nosso servidor. Uma mensagem bloqueada não é enviada, e palavras ofensivas nas mensagens de outros jogadores aparecem como ●●. Você pode desativar o chat por completo em Configurações (“Mostrar chat”).</p>
+<p><strong>Registro do chat (24 horas).</strong> Somente para que as denúncias possam ser analisadas, nosso servidor guarda as mensagens de chat de cada mundo por 24 horas: o número e a hora da mensagem, a etapa, o ID de jogador, o apelido, o texto e se ela foi ocultada. As mensagens são excluídas automaticamente após 24 horas.</p>
+<p><strong>Denúncias.</strong> Você pode denunciar outro jogador por linguagem ofensiva, assédio, spam ou outro motivo. Uma denúncia guarda os IDs de quem denuncia e de quem foi denunciado, o apelido do jogador denunciado, o motivo, o mundo e a etapa, a mensagem denunciada e as mensagens ao redor que o aparelho de quem denuncia enviou, e a linha correspondente do registro do chat do nosso servidor. Analisamos as denúncias em até 24 horas. O conteúdo de uma denúncia é excluído 90 dias após a nossa decisão; o registro da decisão (uma advertência ou uma restrição, e quando) é mantido para que infrações repetidas possam ser tratadas.</p>
+<p><strong>Restrições.</strong> As medidas possíveis são uma advertência, depois restrições do chat de 1, 3, 7 e 30 dias e, por fim, uma restrição permanente. Durante uma restrição, o jogador só pode enviar emojis predefinidos. Se vários jogadores diferentes denunciarem o mesmo jogador em pouco tempo, esse jogador fica automaticamente limitado a emojis até analisarmos as denúncias. Para aplicar uma restrição, nosso servidor guarda por 7 dias o último mundo em que cada jogador esteve.</p>
+<p><strong>Bloqueio.</strong> Os jogadores que você bloqueia (“Jogadores bloqueados” em Configurações) ficam guardados no seu aparelho. Nosso servidor aplica um bloqueio apenas durante a conexão atual.</p>
+<p>Nada disso é usado para publicidade ou rastreamento, e nada é vendido. Esses dados ficam vinculados apenas ao ID de jogador no app.</p>
+
 <h2 class="part" id="kids-pt_BR">Apps infantis: nenhum dado pessoal, apenas diagnósticos anônimos</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables e crianças</h2>
@@ -863,7 +1034,7 @@
 
 <section class="lang" id="ru" data-lang="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="muted">Дата вступления в силу: 12 декабря 2026 г.</p>
+<p class="muted">Дата вступления в силу: 18 декабря 2026 г.</p>
 
 <p>Настоящая политика распространяется на iOS-приложения, опубликованные KongVillain (имя разработчика в App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Курс TOPIK</strong>, <strong>Хилинг Вока / Healing Voca (Open Voca)</strong> и <strong>Kong Villain Jump</strong> («приложения»). Kids Coding, Kids Voca и Times Tables — наши детские приложения.</p>
@@ -875,6 +1046,7 @@
   <li><strong>Детские приложения (Kids Coding, Kids Voca, Times Tables) не собирают персональные данные и идентификаторы устройства или пользователя</strong>. Они отправляют только анонимную диагностику (отчёты об ошибках и сбоях, число установок и ежедневных использований) через наш собственный сервер в Sentry; её нельзя связать с ребёнком, устройством или семьёй, и она никогда не используется для отслеживания или рекламы (раздел 7).</li>
   <li>В Chess 3D, Janggi, Gomoku, Reversi и Kong Villain Jump единственные данные, которые автоматически уходят с вашего устройства к нам, — это диагностика сбоев, ошибок и сеансов работы приложения вместе со случайным идентификатором устройства (раздел 5). Они используются только для исправления ошибок и подсчёта того, сколько устройств используют каждую версию приложения. Эти данные не связаны с вашей личностью и не используются для отслеживания.</li>
   <li>Healing Voca и Курс TOPIK отправляют ту же диагностику (раздел 5) и, чтобы улучшать приложения, статистику обучения: ваши ответы и то, как вы используете их экраны и функции, вместе со случайным идентификатором ученика, который приложение создаёт само (раздел 6A).</li>
+  <li>В Healing Voca и Курс TOPIK можно играть с другими игроками в общей деревне, если вы согласились с правилами деревни. Тогда на наш сервер отправляются ваш ник, ваш персонаж и его положение, ваши сообщения в чате и идентификатор игрока; сообщения чата хранятся 24 часа, чтобы можно было рассмотреть жалобы (раздел 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi и Healing Voca содержат рекламное программное обеспечение Google для баннерной рекламы. Пока реклама отключена, оно ничего не собирает и не отправляет; когда реклама включена, Google получает данные, описанные в разделе 6. Реклама не персонализирована. Курс TOPIK не содержит рекламного программного обеспечения.</li>
   <li>Мы не отслеживаем вас в приложениях и на сайтах других компаний, не продаём данные и не составляем профили.</li>
 </ul>
@@ -930,6 +1102,24 @@
   <li>Версия приложения, платформа (iOS) и версия списка слов или учебного содержимого.</li>
 </ul>
 
+<h2 class="part" id="village-ru">Healing Voca и Курс TOPIK: общая деревня</h2>
+
+<h2>6B. Игра вместе в деревне: чат и безопасность</h2>
+<p>В <strong>Healing Voca</strong> и <strong>Курс TOPIK</strong> можно играть в деревне одному («Играть одному») или с другими игроками в общей деревне, которую здесь мы называем миром («Играть вместе»: «Общая деревня» или закрытая комната). Общие деревни работают на нашем собственном сервере (Kong World — Cloudflare Worker с Cloudflare Durable Objects, которые мы сами эксплуатируем). Перед первым входом в общую деревню или первым сообщением в чате приложение показывает «Правила деревни», и с ними нужно согласиться. Если вы не согласны, вы остаётесь в своей деревне одни, и ничего из описанного в этом разделе не отправляется.</p>
+<p>Пока вы находитесь в общей деревне, приложение отправляет на наш сервер:</p>
+<ul>
+  <li>ваш ник;</li>
+  <li>как выглядит ваш персонаж и где он находится в деревне;</li>
+  <li>короткие сообщения, которые вы отправляете в чат;</li>
+  <li>идентификатор игрока: наш сервер получает его из рейтинговой учётной записи приложения с помощью необратимого хеширования, поэтому он не содержит ни имени, ни адреса электронной почты, ни идентификатора устройства.</li>
+</ul>
+<p><strong>Фильтр.</strong> Оскорбительные слова отфильтровываются на вашем устройстве и ещё раз на нашем сервере. Заблокированное сообщение не отправляется, а оскорбительные слова в сообщениях других игроков показываются как ●●. Чат можно полностью отключить в настройках («Показывать чат»).</p>
+<p><strong>Журнал чата (24 часа).</strong> Только для рассмотрения жалоб наш сервер хранит сообщения чата каждого мира 24 часа: номер и время сообщения, этап, идентификатор игрока, ник, текст и то, было ли сообщение скрыто. Через 24 часа сообщения удаляются автоматически.</p>
+<p><strong>Жалобы.</strong> Вы можете пожаловаться на другого игрока из-за оскорбительных слов, травли, спама или по другой причине. В жалобе сохраняются идентификаторы пожаловавшегося и того, на кого пожаловались, ник этого игрока, причина, мир и этап, сообщение, на которое пожаловались, и окружающие его сообщения, отправленные устройством пожаловавшегося, а также соответствующая строка из журнала чата нашего сервера. Мы рассматриваем жалобы в течение 24 часов. Содержание жалобы удаляется через 90 дней после нашего решения; запись о решении (предупреждение или ограничение и когда) сохраняется, чтобы можно было реагировать на повторные нарушения.</p>
+<p><strong>Ограничения.</strong> Возможные меры: предупреждение, затем ограничение чата на 1, 3, 7 и 30 дней, затем бессрочное ограничение. Во время ограничения игрок может отправлять только заданные эмодзи. Если несколько разных игроков за короткое время пожалуются на одного и того же игрока, ему автоматически разрешаются только эмодзи, пока мы не рассмотрим жалобы. Чтобы применить ограничение, наш сервер 7 дней хранит мир, в котором каждый игрок был последним.</p>
+<p><strong>Блокировка.</strong> Игроки, которых вы заблокировали («Заблокированные игроки» в настройках), хранятся на вашем устройстве. Наш сервер применяет блокировку только для текущего подключения.</p>
+<p>Ничего из этого не используется для рекламы или отслеживания и не продаётся. Эти данные связаны только с идентификатором игрока в приложении.</p>
+
 <h2 class="part" id="kids-ru">Детские приложения: никаких персональных данных, только анонимная диагностика</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables и дети</h2>
@@ -956,7 +1146,7 @@
 
 <section class="lang" id="it" data-lang="it" lang="it">
 <h1>Informativa sulla privacy</h1>
-<p class="muted">Data di entrata in vigore: 12 dicembre 2026</p>
+<p class="muted">Data di entrata in vigore: 18 dicembre 2026</p>
 
 <p>La presente informativa riguarda le app per iOS pubblicate da KongVillain (nome dello sviluppatore sull'App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Corso TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> e <strong>Kong Villain Jump</strong> (“le app”). Kids Coding, Kids Voca e Times Tables sono le nostre app per bambini.</p>
@@ -968,6 +1158,7 @@
   <li><strong>Le app per bambini (Kids Coding, Kids Voca, Times Tables) non raccolgono dati personali né identificativi del dispositivo o dell’utente</strong>. Inviano solo dati diagnostici anonimi (rapporti su errori e arresti anomali, conteggi di installazioni e di utilizzo giornaliero) a Sentry tramite il nostro server; non possono essere collegati a un bambino, a un dispositivo o a una famiglia e non vengono mai usati per il tracciamento o la pubblicità (sezione 7).</li>
   <li>In Chess 3D, Janggi, Gomoku, Reversi e Kong Villain Jump, gli unici dati che lasciano automaticamente il tuo dispositivo verso di noi sono la diagnostica di arresti anomali, errori e sessioni dell'app insieme a un identificativo casuale per dispositivo (sezione 5), usati solo per correggere i bug e per contare quanti dispositivi usano ciascuna versione dell'app. Non sono collegati alla tua identità e non sono usati per il tracciamento.</li>
   <li>Healing Voca e Corso TOPIK inviano gli stessi dati diagnostici (sezione 5) e, per migliorare le app, statistiche di apprendimento: le tue risposte e come usi le loro schermate e funzioni, con un ID studente casuale che l’app crea da sola (sezione 6A).</li>
+  <li>In Healing Voca e Corso TOPIK puoi giocare con altri giocatori in un villaggio condiviso dopo aver accettato le regole del villaggio. In quel caso il tuo soprannome, il tuo personaggio e la sua posizione, i tuoi messaggi di chat e un ID giocatore vengono inviati al nostro server; i messaggi di chat sono conservati per 24 ore per poter esaminare le segnalazioni (sezione 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi e Healing Voca includono il software pubblicitario di Google per i banner. Quando la pubblicità è disattivata non raccoglie né invia nulla; quando è attiva, Google riceve i dati descritti nella sezione 6. Gli annunci non sono personalizzati. Corso TOPIK non contiene software pubblicitario.</li>
   <li>Non ti tracciamo tra le app o i siti web di altre aziende, non vendiamo dati e non creiamo profili.</li>
 </ul>
@@ -1023,6 +1214,24 @@
   <li>La versione dell’app, la piattaforma (iOS) e la versione della lista di parole o dei contenuti delle lezioni.</li>
 </ul>
 
+<h2 class="part" id="village-it">Healing Voca e Corso TOPIK: villaggio condiviso</h2>
+
+<h2>6B. Giocare insieme nel villaggio: chat e sicurezza</h2>
+<p>In <strong>Healing Voca</strong> e <strong>Corso TOPIK</strong> puoi giocare nel villaggio da solo («Giocare da solo») oppure con altri giocatori in un villaggio condiviso, che qui chiamiamo mondo («Giocare insieme»: un «Villaggio condiviso» o una stanza privata). I villaggi condivisi funzionano sul nostro server (Kong World, un Cloudflare Worker con Cloudflare Durable Objects che gestiamo noi). Prima di entrare per la prima volta in un villaggio condiviso o di usare la chat per la prima volta, l’app mostra le «Regole del villaggio» e devi accettarle. Se non le accetti, resti nel tuo villaggio da solo e nulla di quanto descritto in questa sezione viene inviato.</p>
+<p>Mentre sei in un villaggio condiviso, l’app invia al nostro server:</p>
+<ul>
+  <li>il tuo soprannome;</li>
+  <li>l’aspetto del tuo personaggio e la sua posizione nel villaggio;</li>
+  <li>i brevi messaggi di chat che invii;</li>
+  <li>un ID giocatore: il nostro server lo ricava dall’account della classifica dell’app con un hash unidirezionale, quindi non contiene nomi, indirizzi e-mail né identificativi del dispositivo.</li>
+</ul>
+<p><strong>Filtro.</strong> Le parole offensive vengono filtrate sul tuo dispositivo e di nuovo sul nostro server. Un messaggio bloccato non viene inviato e le parole offensive nei messaggi degli altri giocatori sono mostrate come ●●. Puoi disattivare del tutto la chat nelle Impostazioni («Mostra chat»).</p>
+<p><strong>Registro della chat (24 ore).</strong> Solo per poter esaminare le segnalazioni, il nostro server conserva i messaggi di chat di ogni mondo per 24 ore: numero e ora del messaggio, livello, ID giocatore, soprannome, testo e se è stato oscurato. I messaggi vengono eliminati automaticamente dopo 24 ore.</p>
+<p><strong>Segnalazioni.</strong> Puoi segnalare un altro giocatore per linguaggio offensivo, molestie, spam o un altro motivo. Una segnalazione conserva gli ID del giocatore che segnala e di quello segnalato, il soprannome del giocatore segnalato, il motivo, il mondo e il livello, il messaggio segnalato e i messaggi intorno inviati dal dispositivo che segnala, e la riga corrispondente del registro della chat del nostro server. Esaminiamo le segnalazioni entro 24 ore. Il contenuto di una segnalazione viene eliminato 90 giorni dopo la nostra decisione; la registrazione della decisione (un avvertimento o una limitazione, e quando) viene conservata per poter gestire le violazioni ripetute.</p>
+<p><strong>Limitazioni.</strong> Le misure possibili sono un avvertimento, poi limitazioni della chat di 1, 3, 7 e 30 giorni, poi una limitazione permanente. Durante una limitazione, un giocatore può inviare solo emoji predefinite. Se più giocatori diversi segnalano lo stesso giocatore in poco tempo, quel giocatore viene limitato automaticamente alle emoji finché non esaminiamo le segnalazioni. Per applicare una limitazione, il nostro server conserva per 7 giorni l’ultimo mondo in cui si trovava ogni giocatore.</p>
+<p><strong>Blocco.</strong> I giocatori che blocchi («Giocatori bloccati» nelle Impostazioni) sono salvati sul tuo dispositivo. Il nostro server applica un blocco solo per la connessione in corso.</p>
+<p>Nulla di tutto ciò viene usato per pubblicità o tracciamento, e nulla viene venduto. È collegato solo all’ID giocatore nell’app.</p>
+
 <h2 class="part" id="kids-it">App per bambini: nessun dato personale, solo dati diagnostici anonimi</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables e i bambini</h2>
@@ -1049,7 +1258,7 @@
 
 <section class="lang" id="tr" data-lang="tr" lang="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Yürürlük tarihi: 12 Aralık 2026</p>
+<p class="muted">Yürürlük tarihi: 18 Aralık 2026</p>
 
 <p>Bu politika, KongVillain tarafından yayımlanan iOS uygulamalarını kapsar (App Store'daki geliştirici adı: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>TOPIK Hazırlık</strong>, <strong>Healing Voca (Open Voca)</strong> ve <strong>Kong Villain Jump</strong> (“uygulamalar”). Kids Coding, Kids Voca ve Times Tables çocuk uygulamalarımızdır.</p>
@@ -1061,6 +1270,7 @@
   <li><strong>Çocuk uygulamaları (Kids Coding, Kids Voca, Times Tables) kişisel veri ve cihaz ya da kullanıcı tanımlayıcısı toplamaz</strong>. Kendi sunucumuz üzerinden Sentry'ye yalnızca anonim tanılama verileri (hata ve kilitlenme raporları, yükleme ve günlük kullanım sayıları) gönderir; bu veriler bir çocukla, cihazla veya aileyle ilişkilendirilemez ve hiçbir zaman izleme ya da reklam için kullanılmaz (bölüm 7).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi ve Kong Villain Jump uygulamalarında cihazınızdan otomatik olarak bize ulaşan tek veri, rastgele oluşturulmuş cihaz başına bir tanımlayıcıyla birlikte kilitlenme, hata ve uygulama oturumu tanılama verileridir (5. bölüm); bunlar yalnızca hataları düzeltmek ve her uygulama sürümünü kaç cihazın kullandığını saymak için kullanılır. Kimliğinizle ilişkilendirilmez ve takip için kullanılmaz.</li>
   <li>Healing Voca ve TOPIK Hazırlık aynı tanılama verilerini (5. bölüm) ve uygulamaları geliştirmek için öğrenme istatistiklerini gönderir: cevaplarınız ile ekranlarını ve özelliklerini nasıl kullandığınız; bunlar, uygulamanın kendisinin oluşturduğu rastgele bir öğrenci kimliğiyle gönderilir (6A. bölüm).</li>
+  <li>Healing Voca ve TOPIK Hazırlık’ta köy kurallarını kabul ettikten sonra diğer oyuncularla ortak bir köyde oynayabilirsiniz. Bu durumda takma adınız, karakteriniz ve konumu, sohbet mesajlarınız ve bir oyuncu kimliği sunucumuza gönderilir; sohbet mesajları şikayetlerin incelenebilmesi için 24 saat saklanır (6B. bölüm).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi ve Healing Voca, banner reklamlar için Google'ın reklam yazılımını içerir. Reklamlar kapalıyken hiçbir şey toplamaz ve göndermez; reklamlar açıkken Google, 6. bölümde açıklanan verileri alır. Reklamlar kişiselleştirilmemiştir. TOPIK Hazırlık reklam yazılımı içermez.</li>
   <li>Sizi diğer şirketlerin uygulamalarında veya web sitelerinde takip etmeyiz, veri satmayız ve profil oluşturmayız.</li>
 </ul>
@@ -1116,6 +1326,24 @@
   <li>Uygulama sürümü, platform (iOS) ve kelime listesi veya ders içeriği sürümü.</li>
 </ul>
 
+<h2 class="part" id="village-tr">Healing Voca ve TOPIK Hazırlık: ortak köy</h2>
+
+<h2>6B. Köyde birlikte oynamak: sohbet ve güvenlik</h2>
+<p><strong>Healing Voca</strong> ve <strong>TOPIK Hazırlık</strong>’ta köyde tek başınıza («Tek başına oyna») ya da burada dünya dediğimiz ortak bir köyde diğer oyuncularla («Birlikte oyna»: bir «Ortak köy» veya özel bir oda) oynayabilirsiniz. Ortak köyler kendi sunucumuzda çalışır (Kong World; bizim işlettiğimiz bir Cloudflare Worker ve Cloudflare Durable Objects). Ortak bir köye ilk kez katılmadan veya ilk kez sohbet etmeden önce uygulama «Köy kuralları»nı gösterir ve bunları kabul etmeniz gerekir. Kabul etmezseniz kendi köyünüzde tek başınıza kalırsınız ve bu bölümde anlatılanların hiçbiri gönderilmez.</p>
+<p>Ortak bir köydeyken uygulama sunucumuza şunları gönderir:</p>
+<ul>
+  <li>takma adınız;</li>
+  <li>karakterinizin görünümü ve köydeki konumu;</li>
+  <li>gönderdiğiniz kısa sohbet mesajları;</li>
+  <li>bir oyuncu kimliği: sunucumuz bunu uygulamanın sıralama hesabından tek yönlü bir özetleme (hash) ile türetir; bu yüzden ad, e-posta adresi veya cihaz tanımlayıcısı içermez.</li>
+</ul>
+<p><strong>Filtre.</strong> Saldırgan kelimeler cihazınızda ve ardından sunucumuzda bir kez daha filtrelenir. Engellenen bir mesaj gönderilmez; diğer oyuncuların mesajlarındaki saldırgan kelimeler ●● olarak gösterilir. Sohbeti Ayarlar’dan («Sohbeti göster») tamamen kapatabilirsiniz.</p>
+<p><strong>Sohbet kaydı (24 saat).</strong> Yalnızca şikayetlerin incelenebilmesi için sunucumuz her dünyanın sohbet mesajlarını 24 saat saklar: mesaj numarası ve saati, aşama, oyuncu kimliği, takma ad, metin ve maskelenip maskelenmediği. Mesajlar 24 saat sonra otomatik olarak silinir.</p>
+<p><strong>Şikayetler.</strong> Başka bir oyuncuyu saldırgan dil, taciz, spam veya başka bir nedenle şikayet edebilirsiniz. Bir şikayette şikayet eden ve şikayet edilen oyuncunun kimlikleri, şikayet edilen oyuncunun takma adı, neden, dünya ve aşama, şikayet edilen mesaj ile şikayet eden cihazın gönderdiği önceki ve sonraki mesajlar ve sunucumuzun sohbet kaydındaki ilgili satır saklanır. Şikayetleri 24 saat içinde inceleriz. Bir şikayetin içeriği kararımızdan 90 gün sonra silinir; tekrarlanan ihlallerle ilgilenebilmek için karar kaydı (uyarı veya kısıtlama ve ne zaman verildiği) saklanır.</p>
+<p><strong>Kısıtlamalar.</strong> Olası önlemler bir uyarı, ardından 1, 3, 7 ve 30 günlük sohbet kısıtlamaları, ardından kalıcı bir kısıtlamadır. Kısıtlama süresince oyuncu yalnızca belirli emojiler gönderebilir. Birkaç farklı oyuncu kısa süre içinde aynı oyuncuyu şikayet ederse, şikayetleri inceleyene kadar o oyuncu otomatik olarak yalnızca emoji gönderebilir. Bir kısıtlamayı uygulayabilmek için sunucumuz her oyuncunun en son bulunduğu dünyayı 7 gün saklar.</p>
+<p><strong>Engelleme.</strong> Engellediğiniz oyuncular (Ayarlar’daki «Engellenen oyuncular») cihazınızda saklanır. Sunucumuz bir engellemeyi yalnızca mevcut bağlantı için uygular.</p>
+<p>Bunların hiçbiri reklam veya izleme için kullanılmaz ve satılmaz. Yalnızca uygulamadaki oyuncu kimliğine bağlıdır.</p>
+
 <h2 class="part" id="kids-tr">Çocuk uygulamaları: kişisel veri yok, yalnızca anonim tanılama verileri</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables ve çocuklar</h2>
@@ -1142,7 +1370,7 @@
 
 <section class="lang" id="id" data-lang="id" lang="id">
 <h1>Kebijakan Privasi</h1>
-<p class="muted">Berlaku sejak: 12 Desember 2026</p>
+<p class="muted">Berlaku sejak: 18 Desember 2026</p>
 
 <p>Kebijakan ini mencakup aplikasi iOS yang diterbitkan oleh KongVillain (nama pengembang di App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Latihan TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong>, dan <strong>Kong Villain Jump</strong> (“aplikasi”). Kids Coding, Kids Voca, dan Times Tables adalah aplikasi anak-anak kami.</p>
@@ -1154,6 +1382,7 @@
   <li><strong>Aplikasi anak-anak (Kids Coding, Kids Voca, Times Tables) tidak mengumpulkan data pribadi maupun pengenal perangkat atau pengguna</strong>. Aplikasi ini hanya mengirim diagnostik anonim (laporan kesalahan dan kerusakan, jumlah pemasangan dan penggunaan harian) ke Sentry melalui server kami sendiri; data ini tidak dapat dikaitkan dengan anak, perangkat, atau keluarga dan tidak pernah digunakan untuk pelacakan atau iklan (bagian 7).</li>
   <li>Di Chess 3D, Janggi, Gomoku, Reversi, dan Kong Villain Jump, satu-satunya data yang otomatis keluar dari perangkat Anda ke kami adalah diagnostik kerusakan, kesalahan, dan sesi aplikasi beserta pengenal acak per perangkat (bagian 5), yang hanya digunakan untuk memperbaiki bug dan menghitung berapa banyak perangkat yang memakai setiap versi aplikasi. Data ini tidak dikaitkan dengan identitas Anda dan tidak digunakan untuk pelacakan.</li>
   <li>Healing Voca dan Latihan TOPIK mengirim diagnostik yang sama (bagian 5) dan, untuk meningkatkan aplikasi, statistik pembelajaran: jawaban Anda dan cara Anda menggunakan layar serta fiturnya, dengan ID pelajar acak yang dibuat sendiri oleh aplikasi (bagian 6A).</li>
+  <li>Di Healing Voca dan Latihan TOPIK, Anda dapat bermain bersama pemain lain di desa bersama setelah menyetujui aturan desa. Saat itu, nama panggilan, karakter dan posisinya, pesan obrolan, dan ID pemain Anda dikirim ke server kami; pesan obrolan disimpan selama 24 jam agar laporan dapat ditinjau (bagian 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi, dan Healing Voca menyertakan perangkat lunak periklanan Google untuk iklan banner. Selama iklan dimatikan, perangkat lunak itu tidak mengumpulkan maupun mengirim apa pun; saat iklan aktif, Google menerima data yang dijelaskan di bagian 6. Iklannya tidak dipersonalisasi. Latihan TOPIK tidak menyertakan perangkat lunak iklan.</li>
   <li>Kami tidak melacak Anda di aplikasi atau situs web perusahaan lain, tidak menjual data, dan tidak membuat profil.</li>
 </ul>
@@ -1209,6 +1438,24 @@
   <li>Versi aplikasi, platform (iOS), dan versi daftar kata atau konten pelajaran.</li>
 </ul>
 
+<h2 class="part" id="village-id">Healing Voca dan Latihan TOPIK: desa bersama</h2>
+
+<h2>6B. Bermain bersama di desa: obrolan dan keamanan</h2>
+<p>Di <strong>Healing Voca</strong> dan <strong>Latihan TOPIK</strong>, Anda dapat bermain di desa sendirian (“Main sendiri”) atau bersama pemain lain di desa bersama, yang di sini kami sebut dunia (“Main bersama”: “Desa bersama” atau ruang pribadi). Desa bersama berjalan di server kami sendiri (Kong World, Cloudflare Worker dengan Cloudflare Durable Objects yang kami kelola). Sebelum pertama kali masuk ke desa bersama atau mengobrol, aplikasi menampilkan “Aturan desa”, dan Anda harus menyetujuinya. Jika tidak menyetujuinya, Anda tetap berada di desa Anda sendiri dan tidak ada yang dijelaskan di bagian ini yang dikirim.</p>
+<p>Selama Anda berada di desa bersama, aplikasi mengirim ke server kami:</p>
+<ul>
+  <li>nama panggilan Anda;</li>
+  <li>tampilan karakter Anda dan posisinya di desa;</li>
+  <li>pesan obrolan singkat yang Anda kirim;</li>
+  <li>ID pemain: server kami membuatnya dari akun peringkat aplikasi dengan hash satu arah, sehingga ID ini tidak berisi nama, alamat email, atau pengenal perangkat.</li>
+</ul>
+<p><strong>Filter.</strong> Kata-kata kasar disaring di perangkat Anda dan sekali lagi di server kami. Pesan yang diblokir tidak dikirim, dan kata-kata kasar dalam pesan pemain lain ditampilkan sebagai ●●. Anda dapat mematikan obrolan sepenuhnya di Pengaturan (“Tampilkan obrolan”).</p>
+<p><strong>Catatan obrolan (24 jam).</strong> Hanya agar laporan dapat ditinjau, server kami menyimpan pesan obrolan setiap dunia selama 24 jam: nomor dan waktu pesan, tahap, ID pemain, nama panggilan, teks, dan apakah pesan itu disamarkan. Pesan dihapus otomatis setelah 24 jam.</p>
+<p><strong>Laporan.</strong> Anda dapat melaporkan pemain lain karena bahasa kasar, pelecehan, spam, atau alasan lain. Laporan menyimpan ID pelapor dan pemain yang dilaporkan, nama panggilan pemain yang dilaporkan, alasannya, dunia dan tahapnya, pesan yang dilaporkan beserta pesan di sekitarnya yang dikirim perangkat pelapor, dan baris yang sesuai dari catatan obrolan server kami. Kami meninjau laporan dalam 24 jam. Isi laporan dihapus 90 hari setelah keputusan kami; catatan keputusan (peringatan atau pembatasan, dan kapan) disimpan agar pelanggaran berulang dapat ditangani.</p>
+<p><strong>Pembatasan.</strong> Tindakan yang mungkin adalah peringatan, lalu pembatasan obrolan selama 1, 3, 7, dan 30 hari, lalu pembatasan permanen. Selama dibatasi, pemain hanya dapat mengirim emoji tertentu. Jika beberapa pemain yang berbeda melaporkan pemain yang sama dalam waktu singkat, pemain itu otomatis hanya dapat mengirim emoji sampai kami meninjau laporannya. Untuk menerapkan pembatasan, server kami menyimpan dunia terakhir tempat setiap pemain berada selama 7 hari.</p>
+<p><strong>Pemblokiran.</strong> Pemain yang Anda blokir (“Pemain yang diblokir” di Pengaturan) disimpan di perangkat Anda. Server kami menerapkan pemblokiran hanya untuk koneksi saat ini.</p>
+<p>Tidak ada data ini yang digunakan untuk iklan atau pelacakan, dan tidak ada yang dijual. Data ini hanya terhubung ke ID pemain di dalam aplikasi.</p>
+
 <h2 class="part" id="kids-id">Aplikasi anak-anak: tanpa data pribadi, hanya diagnostik anonim</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables, dan anak-anak</h2>
@@ -1235,7 +1482,7 @@
 
 <section class="lang" id="vi" data-lang="vi" lang="vi">
 <h1>Chính sách quyền riêng tư</h1>
-<p class="muted">Ngày có hiệu lực: ngày 12 tháng 12 năm 2026</p>
+<p class="muted">Ngày có hiệu lực: ngày 18 tháng 12 năm 2026</p>
 
 <p>Chính sách này áp dụng cho các ứng dụng iOS do KongVillain phát hành (tên nhà phát triển trên App Store: CHAERI LEE):
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>Luyện thi TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> và <strong>Kong Villain Jump</strong> (“các ứng dụng”). Kids Coding, Kids Voca và Times Tables là các ứng dụng dành cho trẻ em của chúng tôi.</p>
@@ -1247,6 +1494,7 @@
   <li><strong>Các ứng dụng dành cho trẻ em (Kids Coding, Kids Voca, Times Tables) không thu thập dữ liệu cá nhân và mã định danh thiết bị hay người dùng</strong>. Chúng chỉ gửi dữ liệu chẩn đoán ẩn danh (báo cáo lỗi và sự cố, số lượt cài đặt và lượt dùng hằng ngày) đến Sentry qua máy chủ của chính chúng tôi; dữ liệu này không thể liên kết với trẻ, thiết bị hay gia đình và không bao giờ được dùng để theo dõi hay quảng cáo (mục 7).</li>
   <li>Trong Chess 3D, Janggi, Gomoku, Reversi và Kong Villain Jump, dữ liệu duy nhất tự động rời khỏi thiết bị của bạn để đến chúng tôi là dữ liệu chẩn đoán về sự cố, lỗi và phiên sử dụng ứng dụng cùng với một mã định danh ngẫu nhiên cho từng thiết bị (mục 5), chỉ dùng để sửa lỗi và đếm số thiết bị đang dùng từng phiên bản ứng dụng. Dữ liệu này không gắn với danh tính của bạn và không dùng để theo dõi.</li>
   <li>Healing Voca và Luyện thi TOPIK gửi cùng dữ liệu chẩn đoán (mục 5) và, để cải thiện ứng dụng, gửi thống kê học tập: câu trả lời của bạn và cách bạn dùng các màn hình, tính năng của ứng dụng, kèm một mã người học ngẫu nhiên do chính ứng dụng tạo ra (mục 6A).</li>
+  <li>Trong Healing Voca và Luyện thi TOPIK, bạn có thể chơi cùng người chơi khác trong một làng chung sau khi đồng ý với quy tắc làng. Khi đó, biệt danh, nhân vật và vị trí của nhân vật, tin nhắn trò chuyện và một mã người chơi của bạn được gửi đến máy chủ của chúng tôi; tin nhắn trò chuyện được lưu 24 giờ để có thể xem xét các báo cáo (mục 6B).</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi và Healing Voca có tích hợp phần mềm quảng cáo của Google để hiển thị quảng cáo biểu ngữ. Khi quảng cáo được tắt, phần mềm này không thu thập và không gửi gì; khi quảng cáo được bật, Google nhận dữ liệu được mô tả trong mục 6. Quảng cáo không được cá nhân hóa. Luyện thi TOPIK không chứa phần mềm quảng cáo.</li>
   <li>Chúng tôi không theo dõi bạn qua các ứng dụng hoặc trang web của công ty khác, không bán dữ liệu và không xây dựng hồ sơ về bạn.</li>
 </ul>
@@ -1302,6 +1550,24 @@
   <li>Phiên bản ứng dụng, nền tảng (iOS) và phiên bản danh sách từ hoặc nội dung bài học.</li>
 </ul>
 
+<h2 class="part" id="village-vi">Healing Voca và Luyện thi TOPIK: làng chung</h2>
+
+<h2>6B. Chơi cùng nhau trong làng: trò chuyện và an toàn</h2>
+<p>Trong <strong>Healing Voca</strong> và <strong>Luyện thi TOPIK</strong>, bạn có thể chơi trong làng một mình (“Chơi một mình”) hoặc cùng người chơi khác trong một làng chung, ở đây gọi là thế giới (“Chơi cùng nhau”: một “Làng chung” hoặc một phòng riêng). Các làng chung chạy trên máy chủ của chúng tôi (Kong World, một Cloudflare Worker cùng Cloudflare Durable Objects do chúng tôi vận hành). Trước khi bạn vào làng chung hoặc trò chuyện lần đầu, ứng dụng hiển thị “Quy tắc làng” và bạn cần đồng ý. Nếu không đồng ý, bạn ở lại làng một mình của bạn và không có gì trong mục này được gửi đi.</p>
+<p>Khi bạn ở trong làng chung, ứng dụng gửi đến máy chủ của chúng tôi:</p>
+<ul>
+  <li>biệt danh của bạn;</li>
+  <li>ngoại hình nhân vật của bạn và vị trí của nhân vật trong làng;</li>
+  <li>các tin nhắn trò chuyện ngắn bạn gửi;</li>
+  <li>một mã người chơi: máy chủ của chúng tôi tạo mã này từ tài khoản xếp hạng của ứng dụng bằng hàm băm một chiều, nên mã không chứa tên, địa chỉ email hay mã định danh thiết bị.</li>
+</ul>
+<p><strong>Bộ lọc.</strong> Từ ngữ xúc phạm được lọc trên thiết bị của bạn và lọc thêm một lần trên máy chủ của chúng tôi. Tin nhắn bị chặn sẽ không được gửi, và từ ngữ xúc phạm trong tin nhắn của người chơi khác được hiển thị thành ●●. Bạn có thể tắt hẳn trò chuyện trong Cài đặt (“Hiện trò chuyện”).</p>
+<p><strong>Nhật ký trò chuyện (24 giờ).</strong> Chỉ để có thể xem xét các báo cáo, máy chủ của chúng tôi lưu tin nhắn trò chuyện của mỗi thế giới trong 24 giờ: số thứ tự và thời gian của tin nhắn, màn, mã người chơi, biệt danh, nội dung và việc tin nhắn có bị che hay không. Tin nhắn được tự động xóa sau 24 giờ.</p>
+<p><strong>Báo cáo.</strong> Bạn có thể báo cáo người chơi khác vì lời lẽ xúc phạm, quấy rối, spam hoặc lý do khác. Một báo cáo lưu mã của người báo cáo và người bị báo cáo, biệt danh của người bị báo cáo, lý do, thế giới và màn, tin nhắn bị báo cáo cùng các tin nhắn xung quanh mà thiết bị của người báo cáo gửi, và dòng tương ứng trong nhật ký trò chuyện của máy chủ chúng tôi. Chúng tôi xem xét báo cáo trong vòng 24 giờ. Nội dung báo cáo được xóa 90 ngày sau khi chúng tôi quyết định; bản ghi quyết định (cảnh cáo hoặc hạn chế, và thời điểm) được giữ lại để xử lý các vi phạm lặp lại.</p>
+<p><strong>Hạn chế.</strong> Các biện pháp có thể áp dụng là cảnh cáo, sau đó hạn chế trò chuyện 1, 3, 7 và 30 ngày, rồi hạn chế vĩnh viễn. Trong thời gian bị hạn chế, người chơi chỉ có thể gửi các biểu tượng cảm xúc cố định. Nếu nhiều người chơi khác nhau báo cáo cùng một người chơi trong thời gian ngắn, người chơi đó sẽ tự động chỉ được gửi biểu tượng cảm xúc cho đến khi chúng tôi xem xét các báo cáo. Để áp dụng hạn chế, máy chủ của chúng tôi lưu thế giới mà mỗi người chơi ở gần nhất trong 7 ngày.</p>
+<p><strong>Chặn.</strong> Những người chơi bạn chặn (“Người chơi đã chặn” trong Cài đặt) được lưu trên thiết bị của bạn. Máy chủ của chúng tôi chỉ áp dụng việc chặn cho kết nối hiện tại.</p>
+<p>Không thông tin nào trong số này được dùng cho quảng cáo hay theo dõi, và không thông tin nào được bán. Thông tin chỉ được liên kết với mã người chơi trong ứng dụng.</p>
+
 <h2 class="part" id="kids-vi">Ứng dụng dành cho trẻ em: không có dữ liệu cá nhân, chỉ có chẩn đoán ẩn danh</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables và trẻ em</h2>
@@ -1328,7 +1594,7 @@
 
 <section class="lang" id="th" data-lang="th" lang="th">
 <h1>นโยบายความเป็นส่วนตัว</h1>
-<p class="muted">วันที่มีผลบังคับใช้: 12 ธันวาคม 2569</p>
+<p class="muted">วันที่มีผลบังคับใช้: 18 ธันวาคม 2569</p>
 
 <p>นโยบายนี้ครอบคลุมแอป iOS ที่เผยแพร่โดย KongVillain (ชื่อผู้พัฒนาบน App Store: CHAERI LEE) ได้แก่
 <strong>Chess 3D</strong>, <strong>Janggi</strong>, <strong>Gomoku</strong>, <strong>Reversi</strong>, <strong>Kids Coding</strong>, <strong>Kids Voca</strong>, <strong>Times Tables</strong>, <strong>ติว TOPIK</strong>, <strong>Healing Voca (Open Voca)</strong> และ <strong>Kong Villain Jump</strong> (“แอป”) โดย Kids Coding, Kids Voca และ Times Tables เป็นแอปสำหรับเด็กของเรา</p>
@@ -1340,6 +1606,7 @@
   <li><strong>แอปสำหรับเด็ก (Kids Coding, Kids Voca, Times Tables) ไม่เก็บข้อมูลส่วนบุคคลและตัวระบุอุปกรณ์หรือผู้ใช้</strong> แอปส่งเพียงข้อมูลวินิจฉัยแบบไม่ระบุตัวตน (รายงานข้อผิดพลาดและการแครช จำนวนการติดตั้งและการใช้งานรายวัน) ไปยัง Sentry ผ่านเซิร์ฟเวอร์ของเราเอง ข้อมูลนี้เชื่อมโยงกับเด็ก อุปกรณ์ หรือครอบครัวไม่ได้ และไม่เคยใช้เพื่อการติดตามหรือโฆษณา (หัวข้อ 7)</li>
   <li>ใน Chess 3D, Janggi, Gomoku, Reversi และ Kong Villain Jump ข้อมูลเดียวที่ออกจากอุปกรณ์ของคุณไปถึงเราโดยอัตโนมัติคือข้อมูลวินิจฉัยเกี่ยวกับการแครช ข้อผิดพลาด และเซสชันการใช้แอป พร้อมตัวระบุแบบสุ่มประจำอุปกรณ์ (หัวข้อที่ 5) ซึ่งใช้เพียงเพื่อแก้ไขข้อบกพร่องและนับว่ามีกี่อุปกรณ์ที่ใช้แอปแต่ละเวอร์ชัน ข้อมูลนี้ไม่ได้เชื่อมโยงกับตัวตนของคุณและไม่ถูกใช้เพื่อการติดตาม</li>
   <li>Healing Voca และ ติว TOPIK ส่งข้อมูลวินิจฉัยแบบเดียวกัน (หัวข้อที่ 5) และเพื่อปรับปรุงแอป จะส่งสถิติการเรียนด้วย ได้แก่ คำตอบของคุณและวิธีที่คุณใช้หน้าจอและฟีเจอร์ของแอป พร้อมรหัสผู้เรียนแบบสุ่มที่แอปสร้างขึ้นเอง (หัวข้อที่ 6A)</li>
+  <li>ใน Healing Voca และ ติว TOPIK คุณเล่นกับผู้เล่นคนอื่นในหมู่บ้านที่ใช้ร่วมกันได้หลังจากยอมรับกฎของหมู่บ้าน เมื่อนั้นชื่อเล่น ตัวละครและตำแหน่งของตัวละคร ข้อความแชท และรหัสผู้เล่นของคุณจะถูกส่งไปยังเซิร์ฟเวอร์ของเรา โดยเก็บข้อความแชทไว้ 24 ชั่วโมงเพื่อใช้ตรวจสอบการรายงาน (หัวข้อที่ 6B)</li>
   <li>Chess 3D, Janggi, Gomoku, Reversi และ Healing Voca มีซอฟต์แวร์โฆษณาของ Google สำหรับโฆษณาแบนเนอร์ ขณะที่ปิดโฆษณาอยู่ ซอฟต์แวร์นี้จะไม่เก็บและไม่ส่งข้อมูลใดๆ เมื่อเปิดโฆษณา Google จะได้รับข้อมูลตามที่อธิบายไว้ในหัวข้อที่ 6 โฆษณาเหล่านี้ไม่ได้เป็นโฆษณาที่ปรับให้เหมาะกับแต่ละบุคคล ติว TOPIK ไม่มีซอฟต์แวร์โฆษณา</li>
   <li>เราไม่ติดตามคุณข้ามแอปหรือเว็บไซต์ของบริษัทอื่น ไม่ขายข้อมูล และไม่สร้างโปรไฟล์</li>
 </ul>
@@ -1395,6 +1662,24 @@
   <li>เวอร์ชันของแอป แพลตฟอร์ม (iOS) และเวอร์ชันของรายการคำศัพท์หรือเนื้อหาบทเรียน</li>
 </ul>
 
+<h2 class="part" id="village-th">Healing Voca และ ติว TOPIK: หมู่บ้านรวม</h2>
+
+<h2>6B. เล่นด้วยกันในหมู่บ้าน: แชทและความปลอดภัย</h2>
+<p>ใน <strong>Healing Voca</strong> และ <strong>ติว TOPIK</strong> คุณเล่นในหมู่บ้านคนเดียวได้ (“เล่นคนเดียว”) หรือเล่นกับผู้เล่นคนอื่นในหมู่บ้านที่ใช้ร่วมกัน ซึ่งในที่นี้เรียกว่าโลก (“เล่นด้วยกัน”: “หมู่บ้านรวม” หรือห้องส่วนตัว) หมู่บ้านที่ใช้ร่วมกันทำงานบนเซิร์ฟเวอร์ของเราเอง (Kong World ซึ่งเป็น Cloudflare Worker พร้อม Cloudflare Durable Objects ที่เราดูแล) ก่อนเข้าหมู่บ้านที่ใช้ร่วมกันหรือแชทเป็นครั้งแรก แอปจะแสดง “กฎของหมู่บ้าน” และคุณต้องยอมรับ หากไม่ยอมรับ คุณจะอยู่ในหมู่บ้านของคุณเองคนเดียว และจะไม่มีข้อมูลใดในหัวข้อนี้ถูกส่ง</p>
+<p>ระหว่างที่คุณอยู่ในหมู่บ้านที่ใช้ร่วมกัน แอปจะส่งข้อมูลต่อไปนี้ไปยังเซิร์ฟเวอร์ของเรา</p>
+<ul>
+  <li>ชื่อเล่นของคุณ</li>
+  <li>หน้าตาของตัวละครและตำแหน่งของตัวละครในหมู่บ้าน</li>
+  <li>ข้อความแชทสั้น ๆ ที่คุณส่ง</li>
+  <li>รหัสผู้เล่น: เซิร์ฟเวอร์ของเราสร้างรหัสนี้จากบัญชีอันดับของแอปด้วยการแฮชทางเดียว รหัสจึงไม่มีชื่อ ที่อยู่อีเมล หรือตัวระบุอุปกรณ์</li>
+</ul>
+<p><strong>ตัวกรอง</strong> คำหยาบคายจะถูกกรองบนอุปกรณ์ของคุณและกรองอีกครั้งบนเซิร์ฟเวอร์ของเรา ข้อความที่ถูกบล็อกจะไม่ถูกส่ง และคำหยาบคายในข้อความของผู้เล่นคนอื่นจะแสดงเป็น ●● คุณปิดแชททั้งหมดได้ในการตั้งค่า (“แสดงแชท”)</p>
+<p><strong>บันทึกแชท (24 ชั่วโมง)</strong> เพื่อใช้ตรวจสอบการรายงานเท่านั้น เซิร์ฟเวอร์ของเราจะเก็บข้อความแชทของแต่ละโลกไว้ 24 ชั่วโมง ได้แก่ หมายเลขและเวลาของข้อความ ด่าน รหัสผู้เล่น ชื่อเล่น ข้อความ และข้อความนั้นถูกปิดบังหรือไม่ ข้อความจะถูกลบโดยอัตโนมัติเมื่อครบ 24 ชั่วโมง</p>
+<p><strong>การรายงาน</strong> คุณรายงานผู้เล่นคนอื่นได้ด้วยเหตุผลเรื่องคำพูดหยาบคาย การคุกคาม สแปม หรือเหตุผลอื่น การรายงานจะเก็บรหัสของผู้รายงานและผู้ถูกรายงาน ชื่อเล่นของผู้ถูกรายงาน เหตุผล โลกและด่าน ข้อความที่ถูกรายงานพร้อมข้อความรอบ ๆ ที่อุปกรณ์ของผู้รายงานส่งมา และบรรทัดที่ตรงกันจากบันทึกแชทของเซิร์ฟเวอร์เรา เราตรวจสอบการรายงานภายใน 24 ชั่วโมง เนื้อหาของการรายงานจะถูกลบ 90 วันหลังจากที่เราตัดสิน ส่วนบันทึกการตัดสิน (การตักเตือนหรือการจำกัด และเวลา) จะถูกเก็บไว้เพื่อจัดการกับการกระทำผิดซ้ำ</p>
+<p><strong>การจำกัด</strong> มาตรการที่เป็นไปได้คือการตักเตือน จากนั้นจำกัดแชท 1, 3, 7 และ 30 วัน แล้วจึงจำกัดถาวร ระหว่างถูกจำกัด ผู้เล่นส่งได้เฉพาะอีโมจิที่กำหนดไว้ หากผู้เล่นหลายคนที่ต่างกันรายงานผู้เล่นคนเดียวกันภายในเวลาสั้น ๆ ผู้เล่นคนนั้นจะถูกจำกัดให้ส่งได้เฉพาะอีโมจิโดยอัตโนมัติจนกว่าเราจะตรวจสอบการรายงาน เพื่อให้แจ้งการจำกัดได้ เซิร์ฟเวอร์ของเราจะเก็บโลกล่าสุดที่ผู้เล่นแต่ละคนอยู่ไว้ 7 วัน</p>
+<p><strong>การบล็อก</strong> ผู้เล่นที่คุณบล็อก (“ผู้เล่นที่บล็อก” ในการตั้งค่า) จะถูกเก็บไว้บนอุปกรณ์ของคุณ เซิร์ฟเวอร์ของเราใช้การบล็อกเฉพาะกับการเชื่อมต่อปัจจุบันเท่านั้น</p>
+<p>ข้อมูลเหล่านี้ไม่ถูกใช้เพื่อการโฆษณาหรือการติดตาม และไม่ถูกขาย โดยเชื่อมโยงกับรหัสผู้เล่นภายในแอปเท่านั้น</p>
+
 <h2 class="part" id="kids-th">แอปสำหรับเด็ก: ไม่มีข้อมูลส่วนบุคคล มีเพียงข้อมูลวินิจฉัยแบบไม่ระบุตัวตน</h2>
 
 <h2>7. Kids Coding, Kids Voca, Times Tables และเด็ก</h2>
@@ -1421,7 +1706,7 @@
 
 <section class="lang" id="ar" data-lang="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية</h1>
-<p class="muted">تاريخ السريان: 12 ديسمبر 2026</p>
+<p class="muted">تاريخ السريان: 18 ديسمبر 2026</p>
 
 <p>تسري هذه السياسة على تطبيقات iOS التي تنشرها KongVillain (اسم المطوّر في App Store: CHAERI LEE):
 <strong>Chess 3D</strong> و<strong>Janggi</strong> و<strong>Gomoku</strong> و<strong>Reversi</strong> و<strong>Kids Coding</strong> و<strong>Kids Voca</strong> و<strong>Times Tables</strong> و<strong>«تحضير TOPIK»</strong> و<strong>Healing Voca (Open Voca)</strong> و<strong>Kong Villain Jump</strong> («التطبيقات»). تُعدّ Kids Coding وKids Voca وTimes Tables تطبيقات الأطفال لدينا.</p>
@@ -1433,6 +1718,7 @@
   <li><strong>تطبيقات الأطفال (Kids Coding وKids Voca وTimes Tables) لا تجمع أي بيانات شخصية ولا أي معرّفات للجهاز أو المستخدم</strong>: فهي ترسل فقط بيانات تشخيص مجهولة الهوية (تقارير الأخطاء والأعطال، وأعداد التثبيت والاستخدام اليومي) إلى Sentry عبر خادمنا الخاص، ولا يمكن ربطها بطفل أو جهاز أو عائلة، ولا تُستخدم أبدًا للتتبع أو الإعلانات (القسم 7).</li>
   <li>في Chess 3D وJanggi وGomoku وReversi وKong Villain Jump، البيانات الوحيدة التي تغادر جهازك تلقائيًا إلينا هي بيانات تشخيص الأعطال والأخطاء وجلسات التطبيق مع معرّف عشوائي لكل جهاز (القسم 5)، وتُستخدم فقط لإصلاح الأخطاء ولإحصاء عدد الأجهزة التي تستخدم كل إصدار من التطبيق. وهي غير مرتبطة بهويتك ولا تُستخدم للتتبّع.</li>
   <li>يرسل Healing Voca و«تحضير TOPIK» بيانات التشخيص نفسها (القسم 5)، ولتحسين التطبيقين يرسلان أيضًا إحصاءات التعلّم: إجاباتك وطريقة استخدامك لشاشاتهما وميزاتهما، مع معرّف متعلّم عشوائي ينشئه التطبيق بنفسه (القسم 6A).</li>
+  <li>في Healing Voca و«تحضير TOPIK» يمكنك اللعب مع لاعبين آخرين في قرية مشتركة بعد موافقتك على قواعد القرية. وعندها تُرسَل إلى خادمنا كنيتك وشخصيتك وموقعها ورسائل الدردشة ومعرّف لاعب؛ وتُحفظ رسائل الدردشة 24 ساعة حتى يمكن مراجعة البلاغات (القسم 6B).</li>
   <li>تتضمن تطبيقات Chess 3D وJanggi وGomoku وReversi وHealing Voca برمجيات الإعلانات التجارية من Google لعرض إعلانات البانر. وما دامت إعلانات البانر متوقفة فإن هذه البرمجيات لا تجمع ولا ترسل شيئًا؛ وعند تشغيلها تتلقى Google البيانات الموضحة في القسم 6. إعلانات البانر هذه غير مخصّصة. لا يحتوي «تحضير TOPIK» على أي برمجيات إعلانية.</li>
   <li>لا نتتبّعك عبر تطبيقات الشركات الأخرى أو مواقعها، ولا نبيع البيانات، ولا نبني ملفات تعريف.</li>
 </ul>
@@ -1487,6 +1773,24 @@
   <li><strong>كيفية استخدام التطبيق</strong>: الشاشات التي تفتحها، والأزرار والإعدادات وأوضاع الدراسة التي تستخدمها، على هيئة أسماء رمزية قصيرة.</li>
   <li>إصدار التطبيق، والمنصة (iOS)، وإصدار قائمة الكلمات أو محتوى الدروس.</li>
 </ul>
+
+<h2 class="part" id="village-ar">Healing Voca و«تحضير TOPIK»: القرية المشتركة</h2>
+
+<h2>6B. اللعب معًا في القرية: الدردشة والأمان</h2>
+<p>في <strong>Healing Voca</strong> و<strong>«تحضير TOPIK»</strong> يمكنك اللعب في القرية وحدك («العب وحدك») أو مع لاعبين آخرين في قرية مشتركة نسمّيها هنا عالمًا («العب معًا»: «القرية المشتركة» أو غرفة خاصة). وتعمل القرى المشتركة على خادمنا الخاص (Kong World، وهو Cloudflare Worker مع Cloudflare Durable Objects نديرها نحن). وقبل أن تنضم إلى قرية مشتركة أو تدردش لأول مرة، يعرض التطبيق «قواعد القرية» وعليك أن توافق عليها. وإن لم توافق، تبقى في قريتك وحدك ولا يُرسَل شيء مما يصفه هذا القسم.</p>
+<p>ما دمت في قرية مشتركة، يرسل التطبيق إلى خادمنا:</p>
+<ul>
+  <li>كنيتك؛</li>
+  <li>شكل شخصيتك ومكانها في القرية؛</li>
+  <li>رسائل الدردشة القصيرة التي ترسلها؛</li>
+  <li>معرّف لاعب: يشتقه خادمنا من حساب التصنيف في التطبيق بتجزئة أحادية الاتجاه، ولذلك لا يتضمن اسمًا ولا عنوان بريد إلكتروني ولا معرّف جهاز.</li>
+</ul>
+<p><strong>التصفية.</strong> تُصفّى الكلمات المسيئة على جهازك ثم مرة أخرى على خادمنا. ولا تُرسَل الرسالة المحجوبة، وتظهر الكلمات المسيئة في رسائل اللاعبين الآخرين على شكل ●●. ويمكنك إيقاف الدردشة تمامًا من الإعدادات («إظهار الدردشة»).</p>
+<p><strong>سجل الدردشة (24 ساعة).</strong> لغرض مراجعة البلاغات فقط، يحتفظ خادمنا برسائل الدردشة في كل عالم مدة 24 ساعة: رقم الرسالة ووقتها، والمرحلة، ومعرّف اللاعب، والكنية، والنص، وهل حُجبت. وتُحذف الرسائل تلقائيًا بعد 24 ساعة.</p>
+<p><strong>البلاغات.</strong> يمكنك الإبلاغ عن لاعب آخر بسبب لغة مسيئة أو تحرش أو رسائل مزعجة أو سبب آخر. ويحفظ البلاغ معرّفَي المُبلِّغ والمُبلَّغ عنه، وكنية اللاعب المُبلَّغ عنه، والسبب، والعالم والمرحلة، والرسالة المُبلَّغ عنها والرسائل المحيطة بها التي أرسلها جهاز المُبلِّغ، والسطر المطابق من سجل الدردشة في خادمنا. ونراجع البلاغات خلال 24 ساعة. ويُحذف محتوى البلاغ بعد 90 يومًا من قرارنا، أما سجل القرار (تحذير أو تقييد، ووقته) فيُحتفظ به للتعامل مع المخالفات المتكررة.</p>
+<p><strong>التقييد.</strong> الإجراءات الممكنة هي التحذير، ثم تقييد الدردشة مدة 1 و3 و7 و30 يومًا، ثم تقييد دائم. وفي أثناء التقييد لا يستطيع اللاعب إرسال سوى رموز تعبيرية محددة. وإذا أبلغ عدة لاعبين مختلفين عن اللاعب نفسه خلال وقت قصير، يُقيَّد ذلك اللاعب تلقائيًا بالرموز التعبيرية فقط حتى نراجع البلاغات. ولإيصال التقييد، يحتفظ خادمنا مدة 7 أيام بآخر عالم كان فيه كل لاعب.</p>
+<p><strong>الحظر.</strong> يُحفظ اللاعبون الذين تحظرهم («اللاعبون المحظورون» في الإعدادات) على جهازك. ولا يطبّق خادمنا الحظر إلا على الاتصال الحالي.</p>
+<p>لا يُستخدم شيء من ذلك للإعلانات أو التتبّع، ولا يُباع شيء منه. وهو مرتبط فقط بمعرّف اللاعب داخل التطبيق.</p>
 
 <h2 class="part" id="kids-ar">تطبيقات الأطفال: لا بيانات شخصية، بيانات تشخيص مجهولة الهوية فقط</h2>
 
