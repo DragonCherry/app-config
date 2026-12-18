@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "appId": "openjapanese",
+  "updated": "2026-12-19T00:00:00Z",
+  "groups": [
+    {
+      "id": "weather",
+      "title_key": "KK_CREDITS_WEATHER",
+      "items": [
+        {
+          "name": "MET Norway (Norwegian Meteorological Institute)",
+          "text": {
+            "en": "The village weather uses MET Norway's Locationforecast data, adapted (the reading for the current hour of your area).",
+            "ko": "마을 날씨는 노르웨이 기상청(MET Norway) Locationforecast 데이터를 가공해 씁니다(사는 지역의 현재 시각 예보)."
+          },
+          "license": "CC BY 4.0",
+          "license_id": "CC-BY-4.0",
+          "url": "https://api.met.no/"
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "title_key": "KK_CREDITS_SKY",
+      "items": [
+        {
+          "name": "d3-celestial (Olaf Frohn)",
+          "text": {
+            "en": "Star positions and constellation lines.",
+            "ko": "별의 위치와 별자리 선."
+          },
+          "license": "BSD 3-Clause",
+          "license_id": "BSD-3-d3-celestial",
+          "url": "https://github.com/ofrohn/d3-celestial"
+        },
+        {
+          "name": "NASA Scientific Visualization Studio — Deep Star Maps 2020 (Ernie Wright)",
+          "text": {
+            "en": "Milky Way map, from ESA/Gaia/DPAC data (Gaia DR2).",
+            "ko": "은하수 지도(ESA/Gaia/DPAC의 Gaia DR2 자료 기반)."
+          },
+          "url": "https://svs.gsfc.nasa.gov/4851/"
+        },
+        {
+          "name": "NASA JPL Solar System Dynamics",
+          "text": {
+            "en": "Approximate positions of the planets.",
+            "ko": "행성의 대략적인 위치."
+          },
+          "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title_key": "KK_CREDITS_MUSIC",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Village background music made for this app with Suno (suno.com).",
+            "ko": "이 앱을 위해 Suno(suno.com)로 만든 마을 배경음악."
+          },
+          "url": "https://suno.com"
+        }
+      ]
+    },
+    {
+      "id": "fonts",
+      "title_key": "KK_CREDITS_FONTS",
+      "items": [
+        {
+          "name": "Noto Naskh Arabic UI, Noto Sans Bengali (KongKit subsets)",
+          "text": {
+            "en": "Copyright The Noto Project Authors.",
+            "ko": "Copyright The Noto Project Authors."
+          },
+          "license": "SIL Open Font License 1.1",
+          "license_id": "OFL-1.1",
+          "url": "https://github.com/notofonts"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title_key": "KK_CREDITS_ART",
+      "items": [
+        {
+          "name": "Kong Villain",
+          "text": {
+            "en": "Characters, villages, icons and illustrations made for Kong Villain apps.",
+            "ko": "캐릭터·마을·아이콘·그림은 콩빌런 앱을 위해 만들었습니다."
+          }
+        },
+        {
+          "name": "Noto Emoji (Google)",
+          "text": {
+            "en": "The ten chat emoji pictures of Kong World.",
+            "ko": "콩월드 채팅의 이모지 그림 10개."
+          },
+          "license": "Apache 2.0",
+          "license_id": "Apache-2.0",
+          "url": "https://github.com/googlefonts/noto-emoji"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title_key": "KK_CREDITS_CONTENT",
+      "items": [
+        {
+          "name": "OpenJapanese",
+          "text": {
+            "en": "Questions written for this app (originals). Proverb and idiom items use traditional expressions (public domain) as material.",
+            "ko": "문제는 이 앱을 위해 직접 만들었습니다(원본). 속담·관용구 문항은 전통 표현(공유 저작물)을 소재로 한 자체 문항입니다."
+          }
+        },
+        {
+          "name": "JLPT level word lists (Jonathan Waller, tanos.co.uk)",
+          "text": {
+            "en": "Level lists of the word drills, via open-anki-jlpt-decks (MIT).",
+            "ko": "단어 드릴의 JLPT 급수 목록(open-anki-jlpt-decks, MIT 경유)."
+          },
+          "license": "CC BY",
+          "url": "https://www.tanos.co.uk/jlpt/"
+        },
+        {
+          "name": "Government of Japan websites (政府標準利用規約 2.0 / 公共データ利用規約 1.0)",
+          "text": {
+            "en": "Some reading passages are edited from public government pages (CC BY 4.0 compatible); each item names its source.",
+            "ko": "일부 독해 지문은 일본 정부 웹사이트의 공개 자료를 편집해 썼습니다(CC BY 4.0 호환). 출처는 문항마다 표시합니다."
+          },
+          "license": "CC BY 4.0",
+          "license_id": "CC-BY-4.0",
+          "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+        },
+        {
+          "name": "JLPT · JPT",
+          "text": {
+            "en": "JLPT and JPT are the names of their owners' tests. This app is not affiliated with or endorsed by them; scores here are practice estimates.",
+            "ko": "JLPT와 JPT는 각 시행 기관의 시험 이름입니다. 이 앱은 시행 기관과 관계가 없으며, 앱의 점수는 연습용 추정치입니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "oss",
+      "title_key": "KK_CREDITS_OSS",
+      "items": [
+        {
+          "name": "Godot Engine",
+          "text": {
+            "en": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur.",
+            "ko": "Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur."
+          },
+          "license": "MIT",
+          "license_id": "MIT-Godot",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Godot Engine third-party components (fonts, libraries)",
+          "license": "various",
+          "license_id": "Godot-third-party",
+          "url": "https://godotengine.org/license/"
+        },
+        {
+          "name": "Sentry SDK for Godot",
+          "license": "MIT",
+          "url": "https://github.com/getsentry/sentry-godot"
+        },
+        {
+          "name": "List of Dirty, Naughty, Obscene, and Otherwise Bad Words (LDNOOBW)",
+          "text": {
+            "en": "Word lists of the chat filter, curated and extended.",
+            "ko": "채팅 필터 단어 목록(골라 쓰고 보탰습니다)."
+          },
+          "license": "CC BY 4.0",
+          "license_id": "CC-BY-4.0",
+          "url": "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words"
+        }
+      ]
+    }
+  ]
+}

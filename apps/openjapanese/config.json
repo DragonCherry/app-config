@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "appId": "openjapanese",
+  "updatedAt": "2026-12-19T00:00:00Z",
+  "minSupportedVersion": "0.1.0",
+  "latestVersion": "0.1.0",
+  "storeUrls": {},
+  "features": {},
+  "ads": {
+    "enabled": true,
+    "bannerEnabled": true,
+    "interstitialEveryNGames": 0,
+    "interstitialMinIntervalSec": 180,
+    "rewardedEnabled": false,
+    "nonPersonalizedOnly": true,
+    "testPreview": false,
+    "maxAdContentRating": "G"
+  },
+  "notices": []
+}
