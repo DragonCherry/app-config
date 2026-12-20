@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="admin-token" content="__ADMIN_TOKEN__">
+<meta name="robots" content="noindex">
+<title>콩선물 · Kong World (local)</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .gifts { max-width: 920px; margin: 0 auto; padding: 16px; }
+  .gifts form { display: grid; grid-template-columns: 140px 1fr; gap: 10px 14px; align-items: center; margin-bottom: 24px; }
+  .gifts form textarea { min-height: 70px; }
+  .gifts form .full { grid-column: 1 / -1; }
+  .gifts table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .gifts th, .gifts td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #0001; vertical-align: top; }
+  .gifts .st-pending { color: #b26b00; } .gifts .st-claimed { color: #1a7f37; } .gifts .st-cancelled { color: #888; }
+  .gifts .cands button { margin: 4px 6px 0 0; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">콩선물 <span class="tag">local</span></div>
+  <div class="repo" id="world">…</div>
+  <div class="top-actions">
+    <a class="navlink" href="/">공지 관리</a>
+    <a class="navlink" href="/reports">신고 검토</a>
+    <a class="navlink sel" href="/gifts">콩선물</a>
+    <button id="btn-reload" class="ghost">새로고침</button>
+  </div>
+</header>
+<main class="gifts">
+  <form id="send">
+    <label for="product">앱</label><select id="product"></select>
+    <label for="target">받는 사람</label><input id="target" placeholder="계정 ID (16자리) 또는 닉네임#1234" autocomplete="off">
+    <label for="beans">콩</label><input id="beans" type="number" min="1" max="5000">
+    <label for="kind">종류</label><select id="kind"><option value="bug">버그 제보</option><option value="improvement">개선 제안</option></select>
+    <label for="note">반영 내용<br><small>언어별 한 줄</small></label><textarea id="note" placeholder="ko: 퀴즈 효과음이 두 번 나던 문제&#10;en: the quiz sound playing twice"></textarea>
+    <div class="full cands" id="cands"></div>
+    <div class="full"><button type="submit" class="primary">보내기</button></div>
+  </form>
+  <h2>보낸 선물</h2>
+  <div id="list"><p class="empty">Loading…</p></div>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script src="gifts.js" type="module"></script>
+</body>
+</html>

@@ -15,11 +15,13 @@ import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import * as lib from './lib.mjs';
 import { reportsApi, ReportsError } from './reports.mjs';
+import { giftsApi } from './gifts.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const STATIC = { '/': ['index.html', 'text/html; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
   '/preview.js': ['preview.js', 'text/javascript; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'],
-  '/reports': ['reports.html', 'text/html; charset=utf-8'], '/reports.js': ['reports.js', 'text/javascript; charset=utf-8'] };
+  '/reports': ['reports.html', 'text/html; charset=utf-8'], '/reports.js': ['reports.js', 'text/javascript; charset=utf-8'],
+  '/gifts': ['gifts.html', 'text/html; charset=utf-8'], '/gifts.js': ['gifts.js', 'text/javascript; charset=utf-8'] };
 const ICON = /^\/icons\/([a-z0-9_]+)\.png$/;
 const MAX_BODY = 4 * 1024 * 1024;
 
@@ -27,7 +29,7 @@ const MAX_BODY = 4 * 1024 * 1024;
  * icons: optional folder of KongKit's icon PNGs (addons/kongkit/icons/kawaii) for the preview, read at run time only
  * (the owner's art is not copied into this public repo); without it the preview draws plain discs.
  */
-export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.randomBytes(24).toString('hex'), icons = null, reports = reportsApi() } = {}) {
+export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.randomBytes(24).toString('hex'), icons = null, reports = reportsApi(), gifts = giftsApi() } = {}) {
   root = lib.openRepo(root);
   if (icons && !fs.existsSync(path.join(icons, 'info.png'))) throw new Error(`--icons ${icons}: no info.png there (use addons/kongkit/icons/kawaii)`);
   const send = (res, code, body, type = 'application/json; charset=utf-8') => {
@@ -73,6 +75,8 @@ export function createAdminServer({ root = lib.DEFAULT_ROOT, token = crypto.rand
     'POST /api/publish': (_, b) => ({ ok: true, ...lib.publish(root, { branch: b.branch, message: b.message }) }),
     // Kong World chat report review (reports.mjs): forwarded to the Worker with the operator key held here.
     ...reports,
+    // 콩선물 (gifts.mjs): same operator key, kong-world /gifts/* routes.
+    ...gifts,
   };
   const pick = (r) => ({ written: r.written, removed: r.removed, warnings: r.warnings, notice: r.notice, createdId: r.createdId });
 
@@ -118,7 +122,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const port = Number(arg(argv, '--port', process.env.PORT || 8787));
   const { server, root } = createAdminServer({ root: arg(argv, '--root', lib.DEFAULT_ROOT), icons: arg(argv, '--icons', process.env.KK_ICONS || null),
-    reports: reportsApi({ base: arg(argv, '--world', process.env.KONG_WORLD_URL || undefined) }) });
+    reports: reportsApi({ base: arg(argv, '--world', process.env.KONG_WORLD_URL || undefined) }),
+    gifts: giftsApi({ base: arg(argv, '--world', process.env.KONG_WORLD_URL || undefined) }) });
   server.listen(port, '127.0.0.1', () => {
     const url = `http://127.0.0.1:${server.address().port}/`;
     const g = lib.gitState(root);
