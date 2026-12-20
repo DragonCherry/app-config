@@ -109,6 +109,28 @@ merges that entry over the default and sends the app the final `ads` block (neve
 `main`: it applies at each app's next config call (Worker cache ≤ 5 min), no bundle or app update. Godot (KongKit)
 builds ignore `byCountry`. Children's apps may not have it.
 
+Scheduled per-country promotions (e.g. ad-free launch weeks): add `ads.promos` to the same `config.json`. During
+`from`…`until` (absolute ISO times with a time zone, both inclusive) the listed countries get the promo's fields over
+the default and `byCountry`; before and after, nothing changes. The app is told nothing about the promo (no notice).
+
+```json
+"ads": {
+  "enabled": true, "bannerEnabled": true, "interstitialEveryNGames": 0,
+  "promos": [
+    { "id": "jp-vn-launch", "countries": ["JP", "VN"],
+      "from": "2027-01-10T00:00+09:00", "until": "2027-01-31T23:59+09:00",
+      "bannerEnabled": false, "note": "launch promo, owner 12/20" }
+  ]
+}
+```
+
+Fields per promo: `id` (a-z, 0-9, -), `countries`, `from`, `until`, optional `note` (never sent), and any of the
+`byCountry` fields. `node tools/validate.mjs` refuses unparseable or reversed times, duplicate ids and two promos that
+overlap for the same country. To schedule one: edit `apps/<appId>/config.json`, run `node tools/validate.mjs`,
+commit and push `main` (CI deploys Cloudflare Pages in about a minute). It switches on and off by itself at the given
+times; the Worker reads the config at most 5 minutes late, and an app sees it on its next start. To cancel, delete the
+entry and push. KongShell apps only (Healing Voca 1.1.2+); Godot builds ignore it.
+
 Test banner on / off for one app: set `"testPreview": true` (or `false`) in `apps/<appId>/config.json`, then
 `node tools/validate.mjs`, commit, push `main`. Pages and its CDN take 1–10 minutes; a debug / ad hoc build reads the
 config again at every launch, so close the app and open it again after that.
