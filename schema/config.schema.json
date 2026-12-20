@@ -74,6 +74,29 @@
               "screens": { "type": "object", "additionalProperties": { "type": "boolean" } }
             }
           }
+        },
+        "promos": {
+          "type": "array",
+          "description": "Scheduled per-country ad rules (e.g. ad-free launch promotions). While now is in [from, until] and the requester's country is listed, the KongShell Worker applies the promo's fields over the default and byCountry rules (nothing about the promo is sent). Absolute ISO times with a time zone. No two promos may overlap for the same country (tools/validate.mjs). Godot builds ignore it.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "countries", "from", "until"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9-]{3,40}$" },
+              "countries": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } },
+              "from": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" },
+              "until": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" },
+              "note": { "type": "string", "description": "Internal note; never sent to apps." },
+              "enabled": { "type": "boolean" },
+              "bannerEnabled": { "type": "boolean" },
+              "interstitialEveryNGames": { "type": "integer", "minimum": 0 },
+              "interstitialMinIntervalSec": { "type": "integer", "minimum": 0 },
+              "nonPersonalizedOnly": { "type": "boolean" },
+              "maxAdContentRating": { "type": "string", "enum": ["G", "PG", "T", "MA"] },
+              "screens": { "type": "object", "additionalProperties": { "type": "boolean" } }
+            }
+          }
         }
       }
     },

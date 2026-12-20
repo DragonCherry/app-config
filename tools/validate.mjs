@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as notices from './notices-validate.mjs';
+import { checkPromos } from './promos.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const configSchema = JSON.parse(fs.readFileSync(path.join(root, 'schema/config.schema.json'), 'utf8'));
@@ -67,7 +68,8 @@ for (const id of fs.readdirSync(appsDir)) {
         check(cfg, configSchema.else, id, configSchema);
       const pageFile = path.join(appsDir, id, 'page.json');
       const kids = ['kidscoding', 'kongenglish'].includes(id) || (fs.existsSync(pageFile) && readJson(pageFile, `${id}/page.json`)?.kids === true);
-      if (kids && cfg.ads && Object.entries(cfg.ads).some(([k, v]) => k === 'units' || k === 'screens' || k === 'byCountry' || v === true && k !== 'nonPersonalizedOnly'))
+      for (const e of checkPromos(cfg.ads?.promos)) errors.push(`${id}.ads.promos: ${e}`);
+      if (kids && cfg.ads && Object.entries(cfg.ads).some(([k, v]) => k === 'units' || k === 'screens' || k === 'byCountry' || k === 'promos' || v === true && k !== 'nonPersonalizedOnly'))
         errors.push(`${id}: a children's app must keep ads off`);
       const test = Object.values(cfg.ads?.units || {}).find((u) => String(u).startsWith('ca-app-pub-3940256099942544/'));
       if (test) errors.push(`${id}.ads.units: ${test} is a Google test id (test builds use test ids by themselves)`);
