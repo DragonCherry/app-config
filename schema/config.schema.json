@@ -56,6 +56,24 @@
           "type": "object",
           "description": "Per-screen banner switch (screen name -> on/off; not listed = on).",
           "additionalProperties": { "type": "boolean" }
+        },
+        "byCountry": {
+          "type": "object",
+          "description": "Per-country overrides (ISO 3166-1 alpha-2, upper case, e.g. KR). The fields above are the default; the KongShell config API (kongshell Worker) merges the requester's country entry over them and returns the final ads block without byCountry. Takes effect on the next config call; no bundle. Godot (KongKit) builds ignore it.",
+          "propertyNames": { "pattern": "^[A-Z]{2}$" },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "enabled": { "type": "boolean" },
+              "bannerEnabled": { "type": "boolean" },
+              "interstitialEveryNGames": { "type": "integer", "minimum": 0 },
+              "interstitialMinIntervalSec": { "type": "integer", "minimum": 0 },
+              "nonPersonalizedOnly": { "type": "boolean" },
+              "maxAdContentRating": { "type": "string", "enum": ["G", "PG", "T", "MA"] },
+              "screens": { "type": "object", "additionalProperties": { "type": "boolean" } }
+            }
+          }
         }
       }
     },

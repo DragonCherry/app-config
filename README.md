@@ -99,6 +99,15 @@ Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve, openkorean (n
 | `interstitialEveryNGames`, `interstitialMinIntervalSec` | full-screen ads between games; 0 = never |
 | `maxAdContentRating` | `G` (default), `PG`, `T`, `MA` |
 | `screens` | per-screen banner switch, e.g. `{"main": false}` |
+| `byCountry` | per-country overrides for KongShell (web) apps, e.g. `{"KR": {"bannerEnabled": false}, "US": {"interstitialEveryNGames": 3}}` |
+
+Per-country ads (KongShell web apps, from Healing Voca 1.1.2): add `ads.byCountry.<CC>` (ISO country code, upper case)
+in `apps/<appId>/config.json`. The fields outside `byCountry` are the default for every other country. Allowed in an
+entry: `enabled`, `bannerEnabled`, `interstitialEveryNGames`, `interstitialMinIntervalSec`, `nonPersonalizedOnly`,
+`maxAdContentRating`, `screens` (merged per screen). The KongShell Worker reads the requester's country from Cloudflare,
+merges that entry over the default and sends the app the final `ads` block (never `byCountry`). Validate, commit, push
+`main`: it applies at each app's next config call (Worker cache ≤ 5 min), no bundle or app update. Godot (KongKit)
+builds ignore `byCountry`. Children's apps may not have it.
 
 Test banner on / off for one app: set `"testPreview": true` (or `false`) in `apps/<appId>/config.json`, then
 `node tools/validate.mjs`, commit, push `main`. Pages and its CDN take 1–10 minutes; a debug / ad hoc build reads the
