@@ -1,23 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:56:00Z",
+  "updatedAt": "2026-12-21T06:54:59Z",
   "apps": [
-    {
-      "appId": "audiocutplay",
-      "bundleId": "com.jy.audioplayer",
-      "appStoreId": "6840907747",
-      "released": true,
-      "kidsSafe": true,
-      "name": {
-        "en": "Audio Cut by KongVillain",
-        "ko": "오디오 컷 by 콩빌런"
-      },
-      "tagline": {
-        "en": "Cut long recordings into parts and play them",
-        "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=3"
-    },
     {
       "appId": "wordcurve",
       "bundleId": "com.kongvillain.wordcurve",
@@ -275,6 +259,22 @@
         "ko": "매일 새 퍼즐과 난이도 5단계"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/sudoku.png?v=3"
+    },
+    {
+      "appId": "audiocutplay",
+      "bundleId": "com.jy.audioplayer",
+      "appStoreId": "6840907747",
+      "released": true,
+      "kidsSafe": true,
+      "name": {
+        "en": "Audio Cut by KongVillain",
+        "ko": "오디오 컷 by 콩빌런"
+      },
+      "tagline": {
+        "en": "Cut long recordings into parts and play them",
+        "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=3"
     }
   ]
 }
