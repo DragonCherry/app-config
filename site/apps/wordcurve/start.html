@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- Landing page for Instagram ads (Healing Voca, Korean). No external scripts, no cookies, no tracking. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>힐링보카 - 평생 무료 영어 앱</title>
+<meta name="description" content="마을을 걷다 보면 이웃이 영어로 한마디 건네요. 가입 없이 무료로 공부할 수 있어요.">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6846121910">
+<meta name="theme-color" content="#fff9ec">
+<link rel="preload" as="image" href="../../assets/ads/hv-camp.jpg">
+<style>
+:root { color-scheme: light; --paper: #fff9ec; --card: #f6e4bd; --ink: #33230f; --soft: #6f5a3d; --bark: #944508; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, 'Apple SD Gothic Neo', system-ui, sans-serif; word-break: keep-all; -webkit-text-size-adjust: 100%; }
+img { display: block; }
+h1, h2, p, figure { margin: 0; }
+main { max-width: 480px; margin: 0 auto; }
+.hero { width: 100%; height: min(66.6vw, 320px, 38vh); object-fit: cover; object-position: 50% 62%; }
+.first { padding: 16px 20px 28px; }
+.app { display: flex; align-items: center; gap: 14px; }
+.app img { width: 60px; height: 60px; border-radius: 14px; }
+h1 { font-size: 24px; line-height: 1.25; }
+.app p { color: var(--soft); font-size: 16px; line-height: 1.4; }
+.lead { margin-top: 14px; font-size: 21px; line-height: 1.4; font-weight: 700; }
+.get { display: flex; align-items: center; justify-content: center; min-height: 58px; margin-top: 14px; padding: 8px 20px; border-radius: 16px; background: var(--bark); color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; }
+.get:active { background: #763503; }
+.get:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.small { margin-top: 10px; color: var(--soft); font-size: 15px; text-align: center; }
+.show { padding: 8px 20px 36px; }
+.show h2 { font-size: 21px; line-height: 1.4; text-wrap: balance; }
+.show p { margin-top: 6px; color: var(--soft); }
+.show img { width: 78%; height: auto; margin: 18px auto 0; border-radius: 26px; border: 6px solid var(--card); }
+footer { padding: 22px 20px calc(96px + env(safe-area-inset-bottom)); border-top: 1px solid var(--card); color: var(--soft); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: inherit; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 20px calc(10px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--card); transform: translateY(110%); visibility: hidden; transition: transform .2s ease-out, visibility .2s; }
+.bar.on { transform: none; visibility: visible; }
+.bar .get { margin: 0 auto; max-width: 440px; min-height: 52px; }
+@media (prefers-reduced-motion: reduce) { .bar { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+<img class="hero" src="../../assets/ads/hv-camp.jpg" width="1170" height="780" alt="힐링보카의 첫 번째 마을. 바닷가 천막 앞 모닥불 곁에 동물 주민들이 있어요.">
+<div class="first">
+<div class="app">
+<img src="../../assets/icons/wordcurve.png" width="60" height="60" alt="">
+<div><h1>힐링보카</h1><p>평생 무료 영어 앱</p></div>
+</div>
+<p class="lead">오늘은 한 단어만 봐도 괜찮아요.</p>
+<a class="get" id="get" href="https://apps.apple.com/app/apple-store/id6846121910?pt=129937701&amp;ct=ig_ad_start_1222&amp;mt=8">App Store에서 무료로 받기</a>
+<p class="small">가입 없이 바로 공부할 수 있어요 · iPhone, iPad</p>
+</div>
+<section class="show">
+<h2>마을을 걷다 보면 이웃이 영어로 한마디 건네요</h2>
+<p>지친 날엔 잠깐 쉬면서 단어 하나만 챙겨 가도 충분해요.</p>
+<img src="../../assets/ads/hv-village.jpg" width="720" height="1558" loading="lazy" alt="힐링보카 첫 화면. 바닷가 마을에 주민들이 서 있고 아래에 단어학습, 빈칸 채우기, 문법, 표현 버튼이 있어요.">
+</section>
+<section class="show">
+<h2>실생활 표현부터 실전 모의고사까지 무료로</h2>
+<p>단어·문법·표현을 익히고, 모의고사로 실력을 확인해 보세요.</p>
+<img src="../../assets/ads/hv-question.jpg" width="720" height="1558" loading="lazy" alt="표현 문제 화면. 영어 단어를 순서대로 놓아 문장을 완성해요.">
+</section>
+<footer><span>콩빌런 앱스</span><a href="../../privacy.html">개인정보처리방침</a><a href="../../support.html">지원</a></footer>
+</main>
+<div class="bar" id="bar"><a class="get" href="https://apps.apple.com/app/apple-store/id6846121910?pt=129937701&amp;ct=ig_ad_start_1222&amp;mt=8">App Store에서 무료로 받기</a></div>
+<script>
+// The bottom button appears only after the first one has scrolled out of view.
+new IntersectionObserver(([e]) => document.getElementById('bar').classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(document.getElementById('get'));
+</script>
+</body>
+</html>
