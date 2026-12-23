@@ -1,0 +1,250 @@
+{
+  "appId": "boardgames",
+  "order": 45,
+  "listed": true,
+  "group": "board",
+  "status": "coming-soon",
+  "appStoreId": "6843582681",
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "name": {
+    "ko": "Offline 보드게임왕",
+    "en": "Offline Board Game King",
+    "ja": "オフライン・ボードゲーム王",
+    "zh_CN": "离线棋盘游戏之王",
+    "zh_TW": "離線棋盤遊戲之王",
+    "es": "Rey de juegos de mesa offline",
+    "fr": "Jeux de plateau hors ligne",
+    "de": "Offline Brettspielkönig",
+    "pt_BR": "Rei dos Jogos de Mesa Offline",
+    "ru": "Король настольных игр офлайн",
+    "it": "Re Giochi da Tavolo Offline",
+    "tr": "Çevrimdışı Masa Oyunu Kralı",
+    "id": "Raja Permainan Papan Offline",
+    "vi": "Vua Trò Chơi Bàn Cờ Offline",
+    "th": "ราชาเกมกระดานออฟไลน์",
+    "ar": "ملك الألعاب اللوحية دون اتصال"
+  },
+  "tagline": {
+    "ko": "보드게임 다섯 가지를 앱 하나로.",
+    "en": "Five board games in one app.",
+    "ja": "ボードゲーム5つを1つのアプリで。",
+    "zh_CN": "五款棋盘游戏，一个应用。",
+    "zh_TW": "五款棋盤遊戲，一個App。",
+    "es": "Cinco juegos de mesa en una app.",
+    "fr": "Cinq jeux de plateau en une app.",
+    "de": "Fünf Brettspiele in einer App.",
+    "pt_BR": "Cinco jogos de mesa em um app.",
+    "ru": "Пять настольных игр в одном приложении.",
+    "it": "Cinque giochi da tavolo in un'app.",
+    "tr": "Beş masa oyunu tek uygulamada.",
+    "id": "Lima permainan papan dalam satu aplikasi.",
+    "vi": "Năm trò chơi bàn cờ trong một ứng dụng.",
+    "th": "เกมกระดานห้าเกมในแอปเดียว",
+    "ar": "خمس ألعاب لوحية في تطبيق واحد."
+  },
+  "hook": {
+    "headline": {
+      "ko": "인터넷이 없어도 한 판 어때요?",
+      "en": "No internet? Play a game anyway.",
+      "ja": "ネットがなくても、一局どうですか？",
+      "zh_CN": "没有网络，也来一局吧。",
+      "zh_TW": "沒有網路，也來一局吧。",
+      "es": "¿Sin internet? Jugamos igual.",
+      "fr": "Pas d’internet ? On joue quand même.",
+      "de": "Kein Internet? Trotzdem eine Partie.",
+      "pt_BR": "Sem internet? Dá para jogar assim mesmo.",
+      "ru": "Нет интернета? Всё равно сыграем.",
+      "it": "Niente internet? Si gioca lo stesso.",
+      "tr": "İnternet yok mu? Yine de oynayalım.",
+      "id": "Tidak ada internet? Tetap bisa main.",
+      "vi": "Không có mạng? Vẫn chơi được.",
+      "th": "ไม่มีเน็ตก็เล่นได้",
+      "ar": "لا يوجد إنترنت؟ العب على أي حال."
+    },
+    "intro": {
+      "ko": "인터넷이 없어도 체스, 장기, 오목, 리버시, 스도쿠를 즐길 수 있어요. 컴퓨터와 혼자 두거나 한 기기로 둘이 두고, 날마다 새로운 오늘의 스도쿠도 풀어 보세요. 평생 무료예요.",
+      "en": "Chess, Janggi, Gomoku, Reversi and Sudoku in one app, no internet needed. Play the computer, a friend on the same device, or the Sudoku of the day. Free for life.",
+      "ja": "インターネットがなくてもチェス、チャンギ、五目並べ、リバーシ、数独が楽しめます。コンピュータと一人で、または1台で二人で対局。毎日新しい今日の数独もどうぞ。ずっと無料です。",
+      "zh_CN": "没有网络也能玩国际象棋、韩国将棋、五子棋、黑白棋和数独。可以和电脑对弈，在一台设备上两人对弈，还能挑战每天新的今日数独。永久免费。",
+      "zh_TW": "沒有網路也能玩西洋棋、韓國將棋、五子棋、黑白棋和數獨。可以和電腦對弈，在一台裝置上兩人對弈，還能挑戰每天新的今日數獨。終身免費。",
+      "es": "Ajedrez, janggi, gomoku, reversi y sudoku en una app, sin internet. Juega contra el ordenador, con un amigo en el mismo dispositivo o al sudoku del día. Gratis de por vida.",
+      "fr": "Échecs, janggi, gomoku, reversi et sudoku dans une app, sans internet. Jouez contre l’ordinateur, avec un ami sur le même appareil, ou au sudoku du jour. Gratuit à vie.",
+      "de": "Schach, Janggi, Gomoku, Reversi und Sudoku in einer App, ganz ohne Internet. Spiele gegen den Computer, zu zweit am Gerät oder das Sudoku des Tages. Lebenslang kostenlos.",
+      "pt_BR": "Xadrez, Janggi, Gomoku, Reversi e Sudoku em um só app, sem precisar de internet. Jogue contra o computador, com um amigo no mesmo aparelho ou o Sudoku do dia. Grátis para sempre.",
+      "ru": "Шахматы, Чанги, Гомоку, Реверси и Судоку в одном приложении, интернет не нужен. Играйте с компьютером, вдвоём на одном устройстве или в Судоку дня. Бесплатно навсегда.",
+      "it": "Scacchi, Janggi, Gomoku, Reversi e Sudoku in un'unica app, senza internet. Gioca contro il computer, in due sullo stesso dispositivo o al Sudoku del giorno. Gratis per sempre.",
+      "tr": "Satranç, Janggi, Gomoku, Reversi ve Sudoku tek uygulamada, internet gerekmez. Bilgisayara karşı, aynı cihazda iki kişi ya da günün Sudoku'sunu oynayın. Ömür boyu ücretsiz.",
+      "id": "Catur, Janggi, Gomoku, Reversi, dan Sudoku dalam satu aplikasi, tanpa internet. Lawan komputer, main berdua di satu perangkat, atau Sudoku hari ini. Gratis selamanya.",
+      "vi": "Cờ vua, Janggi, Gomoku, Reversi và Sudoku trong một ứng dụng, không cần internet. Đấu với máy, chơi hai người trên một máy, hay Sudoku mỗi ngày. Miễn phí trọn đời.",
+      "th": "หมากรุก จังกี โกโมกุ รีเวอร์ซี และซูโดกุในแอปเดียว ไม่ต้องใช้อินเทอร์เน็ต เล่นกับคอมพิวเตอร์ เล่นสองคนในเครื่องเดียว หรือซูโดกุประจำวัน เล่นฟรีตลอดชีวิต",
+      "ar": "الشطرنج والجانغي والغوموكو والريفيرسي والسودوكو في تطبيق واحد، دون حاجة إلى الإنترنت. العب ضد الكمبيوتر أو مع صديق على الجهاز نفسه أو سودوكو اليوم. مجانًا مدى الحياة."
+    }
+  },
+  "features": {
+    "ko": [
+      "이리저리 돌려 보는 3D 체스",
+      "날마다 새로운 오늘의 스도쿠",
+      "막힐 때 쓰는 힌트 3번과 무르기",
+      "하던 판은 저장되어 언제든 이어서",
+      "게임마다 판 모양 3가지",
+      "난이도별 기록",
+      "27개 언어, 아이폰과 아이패드",
+      "인터넷 없이도 언제 어디서나, 계정 필요 없음"
+    ],
+    "en": [
+      "Chess on a 3D board you can turn",
+      "A new Sudoku every day",
+      "Three hints when you are stuck, and undo",
+      "Your game is saved, so you can go on at any time",
+      "Three looks for each board",
+      "Records for each level",
+      "27 languages, iPhone and iPad",
+      "Plays without internet anywhere, no account needed"
+    ],
+    "ja": [
+      "回して見られる3Dチェス",
+      "毎日新しい今日の数独",
+      "困ったときのヒント3回と待った",
+      "対局は保存され、いつでも続きから",
+      "ゲームごとに盤の見た目3種類",
+      "難易度ごとの記録",
+      "27言語、iPhoneとiPad対応",
+      "インターネットなしでどこでも、アカウント不要"
+    ],
+    "zh_CN": [
+      "可以转动的3D国际象棋",
+      "每天一道新的数独",
+      "卡住时可用3次提示，还可以悔棋",
+      "对局会自动保存，随时继续",
+      "每款游戏有3种棋盘外观",
+      "每个难度都有记录",
+      "27种语言，支持iPhone和iPad",
+      "无需网络，随处可玩，无需账号"
+    ],
+    "zh_TW": [
+      "可以轉動的3D西洋棋",
+      "每天一道新的數獨",
+      "卡住時可用3次提示，還可以悔棋",
+      "對局會自動儲存，隨時繼續",
+      "每款遊戲有3種棋盤外觀",
+      "每個難度都有記錄",
+      "27種語言，支援iPhone和iPad",
+      "無需網路，隨處可玩，無需帳號"
+    ],
+    "es": [
+      "Ajedrez en un tablero 3D giratorio",
+      "Un sudoku nuevo cada día",
+      "Tres pistas cuando te atasques, y deshacer",
+      "Tu partida se guarda, para seguir en cualquier momento",
+      "Tres aspectos para cada tablero",
+      "Récords para cada nivel",
+      "27 idiomas, iPhone y iPad",
+      "Juega sin internet en cualquier sitio, sin cuenta"
+    ],
+    "fr": [
+      "Échecs sur un plateau 3D à tourner",
+      "Un nouveau sudoku chaque jour",
+      "Trois indices quand vous êtes bloqué, et annuler",
+      "Votre partie est enregistrée, pour reprendre à tout moment",
+      "Trois aspects pour chaque plateau",
+      "Des records pour chaque niveau",
+      "27 langues, iPhone et iPad",
+      "Jouez sans internet partout, sans compte"
+    ],
+    "de": [
+      "Schach auf drehbarem 3D-Brett",
+      "Jeden Tag ein neues Sudoku",
+      "Drei Tipps, wenn du feststeckst, und Zug zurücknehmen",
+      "Dein Spiel wird gespeichert, du kannst jederzeit weiterspielen",
+      "Drei Ansichten für jedes Brett",
+      "Rekorde für jede Stufe",
+      "27 Sprachen, iPhone und iPad",
+      "Spielt überall ohne Internet, kein Konto nötig"
+    ],
+    "pt_BR": [
+      "Xadrez em tabuleiro 3D que gira",
+      "Um novo Sudoku todo dia",
+      "Três dicas quando você travar, e desfazer jogada",
+      "Seu jogo fica salvo, continue quando quiser",
+      "Três visuais para cada tabuleiro",
+      "Recordes para cada nível",
+      "27 idiomas, iPhone e iPad",
+      "Joga sem internet em qualquer lugar, sem precisar de conta"
+    ],
+    "ru": [
+      "Шахматы на вращающейся 3D-доске",
+      "Новое Судоку каждый день",
+      "Три подсказки, когда вы застряли, и отмена хода",
+      "Партия сохраняется, можно продолжить в любое время",
+      "Три вида для каждой доски",
+      "Рекорды для каждого уровня",
+      "27 языков, iPhone и iPad",
+      "Играет без интернета где угодно, аккаунт не нужен"
+    ],
+    "it": [
+      "Scacchi su tavola 3D da ruotare",
+      "Un nuovo Sudoku ogni giorno",
+      "Tre suggerimenti quando sei bloccato, e annulla mossa",
+      "La partita è salvata, riprendi quando vuoi",
+      "Tre aspetti per ogni tavola",
+      "Record per ogni livello",
+      "27 lingue, iPhone e iPad",
+      "Gioca senza internet ovunque, nessun account necessario"
+    ],
+    "tr": [
+      "Döndürülebilir 3D tahtada satranç",
+      "Her gün yeni bir Sudoku",
+      "Takıldığınızda üç ipucu ve hamleyi geri alma",
+      "Oyununuz kaydedilir, istediğinizde devam edin",
+      "Her tahta için üç görünüm",
+      "Her seviye için rekorlar",
+      "27 dil, iPhone ve iPad",
+      "Her yerde internetsiz oynar, hesap gerekmez"
+    ],
+    "id": [
+      "Catur di papan 3D yang bisa diputar",
+      "Sudoku baru setiap hari",
+      "Tiga petunjuk saat buntu, dan urungkan langkah",
+      "Permainanmu tersimpan, jadi bisa dilanjutkan kapan saja",
+      "Tiga tampilan untuk tiap papan",
+      "Catatan untuk tiap tingkat",
+      "27 bahasa, iPhone dan iPad",
+      "Bisa dimainkan tanpa internet di mana saja, tanpa akun"
+    ],
+    "vi": [
+      "Cờ vua trên bàn 3D xoay được",
+      "Sudoku mới mỗi ngày",
+      "Ba gợi ý khi bí nước, và đi lại",
+      "Ván đấu được lưu, bạn có thể chơi tiếp bất cứ lúc nào",
+      "Ba kiểu bàn cho mỗi trò chơi",
+      "Kỷ lục cho từng mức độ",
+      "27 ngôn ngữ, iPhone và iPad",
+      "Chơi không cần internet ở mọi nơi, không cần tài khoản"
+    ],
+    "th": [
+      "หมากรุกบนกระดาน 3D หมุนดูได้",
+      "ซูโดกุใหม่ทุกวัน",
+      "คำใบ้สามครั้งเมื่อติดขัด และย้อนตาเดิน",
+      "เกมของคุณถูกบันทึกไว้ เล่นต่อได้ทุกเมื่อ",
+      "รูปแบบกระดานสามแบบสำหรับแต่ละเกม",
+      "สถิติสำหรับแต่ละระดับ",
+      "27 ภาษา iPhone และ iPad",
+      "เล่นได้โดยไม่ใช้อินเทอร์เน็ตทุกที่ ไม่ต้องมีบัญชี"
+    ],
+    "ar": [
+      "شطرنج على لوحة ثلاثية الأبعاد تدور",
+      "سودوكو جديد كل يوم",
+      "ثلاث تلميحات عند التعثر، والتراجع عن الحركة",
+      "مباراتك محفوظة، فيمكنك المتابعة في أي وقت",
+      "ثلاثة مظاهر لكل لوحة",
+      "سجلات لكل مستوى",
+      "27 لغة، iPhone وiPad",
+      "تلعب دون إنترنت في أي مكان، دون حاجة إلى حساب"
+    ]
+  },
+  "screenshots": []
+}
