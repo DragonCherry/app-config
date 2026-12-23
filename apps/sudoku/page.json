@@ -1,7 +1,8 @@
 {
   "appId": "sudoku",
   "order": 90,
-  "listed": true,
+  "listed": false,
+  "retired": true,
   "group": "board",
   "status": "coming-soon",
   "appStoreId": "6844006244",
