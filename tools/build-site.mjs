@@ -88,6 +88,7 @@ for (const id of fs.readdirSync(path.join(root, 'apps'))) {
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 apps.sort((a, b) => a.order - b.order);
+// retired (page.json): never on sale and replaced by another app; its pages stay, the site and the privacy page name it no more
 const listed = apps.filter((a) => a.listed);
 // Refresh cached icons in the company web view whenever the artwork changes.
 const iconVersions = new Map(apps.map(({ appId }) => [appId,
@@ -258,7 +259,7 @@ for (const a of apps) {
 {
   const file = 'site/privacy.html';
   const group = (a) => LABELS[a.privacyUrl ? 'privacy.groupOwn' : a.kids ? 'privacy.groupKids' : 'privacy.groupDiag'];
-  const table = `<h2 class="policy-h">${L['label.privacy.tableTitle']}</h2>\n<ul class="rows policy-apps">\n${apps.map((a) => `  <li id="${a.appId}"><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><span class="name">${t(a.name)}</span><span class="row-links"><a href="${a.privacyUrl ? privacyOf(a, '') : a.kids ? '#kids' : '#diagnostics'}"${a.privacyUrl ? '' : ' data-section'}>${t(group(a))}</a></span></li>`).join('\n')}\n</ul>`;
+  const table = `<h2 class="policy-h">${L['label.privacy.tableTitle']}</h2>\n<ul class="rows policy-apps">\n${apps.filter((a) => !a.retired).map((a) => `  <li id="${a.appId}"><img class="app-icon small" src="assets/icons/${a.appId}.png" width="32" height="32" alt=""><span class="name">${t(a.name)}</span><span class="row-links"><a href="${a.privacyUrl ? privacyOf(a, '') : a.kids ? '#kids' : '#diagnostics'}"${a.privacyUrl ? '' : ' data-section'}>${t(group(a))}</a></span></li>`).join('\n')}\n</ul>`;
   let html = read(file);
   html = block(html, 'head', fill(tpl('head'), { root: '', assetv: ASSETV }), file);
   html = block(html, 'apps', table, file);

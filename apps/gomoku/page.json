@@ -1,7 +1,8 @@
 {
   "appId": "gomoku",
   "order": 80,
-  "listed": true,
+  "listed": false,
+  "retired": true,
   "group": "board",
   "status": "coming-soon",
   "appStoreId": "6843582821",

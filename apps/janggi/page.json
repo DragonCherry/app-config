@@ -1,7 +1,8 @@
 {
   "appId": "janggi",
   "order": 60,
-  "listed": true,
+  "listed": false,
+  "retired": true,
   "group": "board",
   "status": "coming-soon",
   "appStoreId": "6843582977",
