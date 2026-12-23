@@ -1,7 +1,8 @@
 {
   "appId": "chess3d",
   "order": 50,
-  "listed": true,
+  "listed": false,
+  "retired": true,
   "group": "board",
   "status": "coming-soon",
   "appStoreId": "6843582681",
