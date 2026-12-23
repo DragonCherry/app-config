@@ -68,11 +68,11 @@ App Store URLs: support `https://dragoncherry.github.io/app-config/site/support.
 `…/site/privacy.html` (one policy for all apps, 16 languages), marketing `…/site/apps/<appId>.html`.
 `privacy.html` is one common policy for all apps. Keep it in sync with what the apps actually send (today: Sentry crash/error reports + release-health sessions with KongKit's random per-device keychain id, real
 devices only, non-kids apps only; IP/geo scrubbed; see KongKit docs/PRIVACY.md). Kids apps collect nothing (its own section).
-Healing Voca and TOPIK Prep also have 6A (learning statistics) and 6B (shared village: nickname, look and position,
+LangKing (formerly Healing Voca) and TOPIK Prep also have 6A (learning statistics) and 6B (shared village: nickname, look and position,
 chat, hashed player ID; 24 h chat log; reports, restrictions, blocks); keep 6B in step with the Kong World Worker
 (WordCurve `tools/kong-world`, safety in `safety.mjs`) and KongKit `village/world/safety/PROTOCOL.md`.
 6C (rankings: nickname#tag, totals, look, HMAC-keyed ranking key, no automatic deletion, no opt-out switch;
-Healing Voca's percentile via /profile) follows `ranks.mjs` / `profile.mjs` and KongKit `village/social/`; the
+LangKing's percentile via /profile) follows `ranks.mjs` / `profile.mjs` and KongKit `village/social/`; the
 "Village weather" paragraph in section 2 follows `met.mjs` / `worker.mjs` (IP-derived 0.1° cell, nothing stored per user).
 Its effective date is filled in at one place: `privacyDate` in `site-src/company.json` (`YYYY-MM-DD`, the day the changed
 text goes online); the build writes it in all 16 languages. While a change waits for that day the value is `""`: the page
@@ -104,7 +104,7 @@ Apps with the ad SDK: chess3d, janggi, gomoku, reversi, wordcurve, openkorean (n
 | `screens` | per-screen banner switch, e.g. `{"main": false}` |
 | `byCountry` | per-country overrides for KongShell (web) apps, e.g. `{"KR": {"bannerEnabled": false}, "US": {"interstitialEveryNGames": 3}}` |
 
-Per-country ads (KongShell web apps, from Healing Voca 1.1.2): add `ads.byCountry.<CC>` (ISO country code, upper case)
+Per-country ads (KongShell web apps, from LangKing 1.1.2): add `ads.byCountry.<CC>` (ISO country code, upper case)
 in `apps/<appId>/config.json`. The fields outside `byCountry` are the default for every other country. Allowed in an
 entry: `enabled`, `bannerEnabled`, `interstitialEveryNGames`, `interstitialMinIntervalSec`, `nonPersonalizedOnly`,
 `maxAdContentRating`, `screens` (merged per screen). The KongShell Worker reads the requester's country from Cloudflare,
@@ -132,7 +132,7 @@ Fields per promo: `id` (a-z, 0-9, -), `countries`, `from`, `until`, optional `no
 overlap for the same country. To schedule one: edit `apps/<appId>/config.json`, run `node tools/validate.mjs`,
 commit and push `main` (CI deploys Cloudflare Pages in about a minute). It switches on and off by itself at the given
 times; the Worker reads the config at most 5 minutes late, and an app sees it on its next start. To cancel, delete the
-entry and push. KongShell apps only (Healing Voca 1.1.2+); Godot builds ignore it.
+entry and push. KongShell apps only (LangKing 1.1.2+); Godot builds ignore it.
 
 Test banner on / off for one app: set `"testPreview": true` (or `false`) in `apps/<appId>/config.json`, then
 `node tools/validate.mjs`, commit, push `main`. Pages and its CDN take 1–10 minutes; a debug / ad hoc build reads the

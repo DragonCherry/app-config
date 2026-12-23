@@ -8,7 +8,7 @@ import { ReportsError, DEFAULT_WORLD } from './reports.mjs';
 
 export const KINDS = ['bug', 'improvement'];
 export const DEFAULT_BEANS = 300; // owner 12/20 "기본 300콩 지급"
-export const PRODUCTS = [['global', '힐링보카'], ['com.kongvillain.openkorean', 'TOPIK 대비']];
+export const PRODUCTS = [['global', '어학왕'], ['com.kongvillain.openkorean', 'TOPIK 대비']];
 const UID = /^[0-9a-f]{16}$/;
 const NICK = /^.{1,24}#[0-9]{4}$/u;
 const LOCALE = /^[a-z]{2,3}(_[A-Z]{2})?$/;
