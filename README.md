@@ -74,6 +74,9 @@ chat, hashed player ID; 24 h chat log; reports, restrictions, blocks); keep 6B i
 6C (rankings: nickname#tag, totals, look, HMAC-keyed ranking key, no automatic deletion, no opt-out switch;
 Healing Voca's percentile via /profile) follows `ranks.mjs` / `profile.mjs` and KongKit `village/social/`; the
 "Village weather" paragraph in section 2 follows `met.mjs` / `worker.mjs` (IP-derived 0.1° cell, nothing stored per user).
+Its effective date is filled in at one place: `privacyDate` in `site-src/company.json` (`YYYY-MM-DD`, the day the changed
+text goes online); the build writes it in all 16 languages. While a change waits for that day the value is `""`: the page
+shows a marked blank, and `node tools/build-site.mjs --check --final` (also CI on `main`) fails until the date is set.
 
 URL per app: `https://kongvillain-config.pages.dev/apps/<appId>/config.json` (KongKit >= 0.12.6 / 0.11.4 first),
 `https://dragoncherry.github.io/app-config/apps/<appId>/config.json` (fallback; older builds read only this).
