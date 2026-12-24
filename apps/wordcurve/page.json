@@ -91,8 +91,9 @@
       "시험 수준에 맞춘 문법: 중학 내신부터 수능 어법, 토익, 캠브리지 시험 수준까지 단계별로 현재완료, 가정법, 도치, 분사구문 같은 문법을 연습해요",
       "직접 써 보고, 골라 보고: 객관식으로 고르거나 키보드로 직접 써 보고, 단어를 배열해 문장을 만들어 봐요",
       "틀린 문제는 다시: 풀 때마다 다른 문장으로 다시 풀어 볼 수 있어요",
-      "마을과 실력 평가: 시작의 섬에서 설레는 평원, 희망의 마을, 기회의 도시, 도약의 수도까지. 실력 평가로 내 수준을 찾고 마을이 자라는 게 눈에 보여요",
-      "16개 언어 뜻: 단어 뜻을 한국어를 비롯한 16개 언어로 볼 수 있어요",
+      "마을과 실력 평가: 호숫가에서 머커, 캐슬쿰, 바스를 지나 런던까지. 실력 평가로 내 수준을 찾고, 실력이 자랄수록 새로운 동네가 열려요",
+      "세계지도에서 마을 고르기: 영어 마을과 한국어 마을 중 가고 싶은 곳을 고르면 배가 떠나고, 가는 동안 학습 내용을 내려받아요. 진도는 마을마다 따로 저장돼요",
+      "27개 언어 뜻: 단어 뜻을 한국어를 비롯한 27개 언어로 볼 수 있어요",
       "iCloud 동기화: 진도는 기기에 저장되고 내 iCloud로 동기화돼요",
       "계정 없이 사업이 존속하는 한 평생 무료 (운영을 위한 작은 배너가 나올 수 있어요)"
     ],
@@ -102,8 +103,9 @@
       "Grammar at real exam level: present perfect, conditionals, inversion, participle clauses and more, step by step from school level up to TOEIC and Cambridge exam level",
       "Choose, type or build: pick the answer, type it yourself, or put words in order to build the sentence",
       "Missed questions come back: you can retry them, each time with a different sentence",
-      "Villages and level test: from the Island of Beginnings through the Plains of Excitement, the Village of Hope and the City of Opportunity to the Capital of Leaps. Find your level and watch your village grow",
-      "Meanings in 16 languages: see what each word means in English, Korean, Japanese, Spanish and 12 more languages",
+      "Villages and level test: from Lakeside through Muker, Castle Combe and Bath to London. Find your level, and new neighborhoods open as you improve",
+      "Choose a village on the world map: pick the English village or the Korean village and the ship sets sail, with its lessons downloading on the way. Each village keeps its own progress",
+      "Meanings in 27 languages: see what each word means in English, Korean, Japanese, Spanish and 23 more languages",
       "iCloud sync: progress is saved on your device and synced with your own iCloud",
       "No account needed, free for life for as long as the business continues (a small banner may appear to help keep the app running)"
     ],
@@ -114,7 +116,8 @@
       "選ぶ・書く・並べる：選択肢から選んだり、キーボードで自分で書いたり、単語を並べ替えて英文を組み立てたりできます",
       "間違えた問題はもう一度：毎回ちがう例文で、もう一度解けます",
       "ランクテストとランク：ランクテストで今の実力を知り、ブロンズからダイヤモンドまで、上達が目に見えてわかります",
-      "16言語で意味を表示：単語の意味を日本語をはじめ16の言語で確認できます",
+      "世界地図で村を選ぶ：英語の村と韓国語の村から行きたい方を選ぶと船が出発し、航海の間に学習内容をダウンロードします。進み具合は村ごとに別々に保存されます",
+      "27言語で意味を表示：単語の意味を日本語をはじめ27の言語で確認できます",
       "iCloudで同期：学習データは端末に保存され、ご自身のiCloudで同期されます",
       "アカウント不要で、ずっと無料（運営のため、小さなバナーが表示されることがあります）"
     ],
@@ -125,7 +128,8 @@
       "选一选、写一写、排一排：可以选择答案，也可以用键盘自己拼写，还可以把单词排好顺序组成句子",
       "错题会再出现：答错的题目可以重新做，每次都会换一个句子",
       "段位测试与段位：通过段位测试找到你的起点，从青铜一路升到钻石，进步看得见",
-      "16 种语言释义：单词释义可用简体中文等 16 种语言查看",
+      "在世界地图上选村庄：从英语村庄和韩语村庄中选一个，船就会出发，航行途中会下载学习内容。每座村庄的进度分别保存",
+      "27 种语言释义：单词释义可用简体中文等 27 种语言查看",
       "iCloud 同步：学习进度保存在设备上，并通过你自己的 iCloud 同步",
       "无需账号，永久免费（为维持运营，可能会出现小小的横幅）"
     ],
@@ -136,7 +140,8 @@
       "選一選、寫一寫、排一排：可以選擇答案，也可以用鍵盤自己拼寫，還可以把單字排好順序組成句子",
       "答錯的題目會再出現：答錯的題目可以重新作答，每次都會換一個句子",
       "段位測驗與段位：用段位測驗找到你的起點，從青銅一路升到鑽石，進步看得見",
-      "16 種語言解釋：單字的意思可以用繁體中文等 16 種語言查看",
+      "在世界地圖上選村莊：從英文村莊和韓文村莊中選一個，船就會出發，航行途中會下載學習內容。每座村莊的進度分別儲存",
+      "27 種語言解釋：單字的意思可以用繁體中文等 27 種語言查看",
       "iCloud 同步：學習進度儲存在裝置上，並透過你自己的 iCloud 同步",
       "不需帳號，終身免費（為維持營運，可能會出現小型橫幅）"
     ],
@@ -147,7 +152,8 @@
       "Elige, escribe o construye: elige la respuesta, escríbela tú mismo o pon las palabras en orden para formar la frase",
       "Los errores vuelven: puedes volver a intentar las preguntas falladas, cada vez con una frase distinta",
       "Prueba de nivel y rangos: descubre tu nivel con la prueba inicial y sube de Bronce a Diamante viendo cómo avanzas",
-      "Significados en 16 idiomas: consulta el significado de cada palabra en español, inglés, coreano, japonés y 12 idiomas más",
+      "Elige un pueblo en el mapa del mundo: escoge el pueblo de inglés o el de coreano y el barco zarpa, mientras sus lecciones se descargan por el camino. Cada pueblo guarda su propio progreso",
+      "Significados en 27 idiomas: consulta el significado de cada palabra en español, inglés, coreano, japonés y 23 idiomas más",
       "Sincronización con iCloud: tu progreso se guarda en tu dispositivo y se sincroniza con tu propio iCloud",
       "Sin cuenta, gratis de por vida (puede aparecer un pequeño banner para mantener la app)"
     ],
@@ -158,7 +164,8 @@
       "Choisir, écrire ou construire : choisissez la bonne réponse, tapez-la vous-même ou remettez les mots dans l'ordre pour construire la phrase",
       "Vos erreurs reviennent : vous pouvez refaire les questions ratées, chaque fois avec une phrase différente",
       "Test de niveau et rangs : trouvez votre niveau grâce au test, puis grimpez de Bronze à Diamant en voyant vos progrès",
-      "Des définitions en 16 langues : voyez le sens de chaque mot en français, en anglais, en coréen, en japonais et dans 12 autres langues",
+      "Choisissez un village sur la carte du monde : prenez le village anglais ou le village coréen et le bateau part, pendant que ses leçons se téléchargent en chemin. Chaque village garde sa propre progression",
+      "Des définitions en 27 langues : voyez le sens de chaque mot en français, en anglais, en coréen, en japonais et dans 23 autres langues",
       "Synchronisation iCloud : votre progression est enregistrée sur votre appareil et synchronisée avec votre propre iCloud",
       "Sans compte, gratuit à vie (une petite bannière peut s’afficher pour aider à faire vivre l’app)"
     ],
@@ -169,7 +176,8 @@
       "Auswählen, tippen oder bauen: Wähle die Antwort aus, tippe sie selbst ein oder bring die Wörter in die richtige Reihenfolge, um den Satz zu bauen",
       "Fehler kommen wieder: du kannst verpasste Fragen noch einmal üben, jedes Mal mit einem anderen Satz",
       "Einstufungstest und Ränge: Finde mit dem Einstufungstest dein Niveau und steig von Bronze bis Diamant auf",
-      "Bedeutungen in 16 Sprachen: Sieh die Bedeutung jedes Wortes auf Deutsch, Englisch, Koreanisch, Japanisch und in 12 weiteren Sprachen",
+      "Dorf auf der Weltkarte wählen: Wähle das englische oder das koreanische Dorf, und das Schiff legt ab, während die Lektionen unterwegs heruntergeladen werden. Jedes Dorf behält seinen eigenen Fortschritt",
+      "Bedeutungen in 27 Sprachen: Sieh die Bedeutung jedes Wortes auf Deutsch, Englisch, Koreanisch, Japanisch und in 23 weiteren Sprachen",
       "iCloud-Synchronisierung: Dein Fortschritt wird auf deinem Gerät gespeichert und mit deiner eigenen iCloud synchronisiert",
       "Kein Account, lebenslang kostenlos (ein kleines Banner kann erscheinen, damit die App weiterlaufen kann)"
     ],
@@ -180,7 +188,8 @@
       "Escolha, digite ou monte: escolha a resposta, digite você mesmo ou coloque as palavras na ordem certa para montar a frase",
       "Os erros voltam: você pode refazer as perguntas que errou, cada vez com uma frase diferente",
       "Teste de nível e ranks: descubra seu nível com o teste e suba do Bronze ao Diamante vendo sua evolução",
-      "Significados em 16 idiomas: veja o significado de cada palavra em português, inglês, coreano, japonês e mais 12 idiomas",
+      "Escolha uma vila no mapa-múndi: escolha a vila do inglês ou a vila do coreano e o navio parte, enquanto as lições são baixadas no caminho. Cada vila guarda seu próprio progresso",
+      "Significados em 27 idiomas: veja o significado de cada palavra em português, inglês, coreano, japonês e mais 23 idiomas",
       "Sincronização com o iCloud: seu progresso fica salvo no aparelho e é sincronizado com o seu próprio iCloud",
       "Sem conta, grátis para sempre (um pequeno banner pode aparecer para ajudar a manter o app)"
     ],
@@ -191,7 +200,8 @@
       "Выбирайте, пишите, собирайте: выберите ответ, напечатайте его сами или расставьте слова по порядку, чтобы собрать предложение",
       "Ошибки возвращаются: можно заново решить задания с ошибками, каждый раз с другим предложением",
       "Тест уровня и ранги: определите свой уровень с помощью теста и поднимайтесь от Бронзы до Алмаза, наблюдая за своим прогрессом",
-      "Значения на 16 языках: смотрите значение каждого слова на русском, английском, корейском, японском и ещё 12 языках",
+      "Выберите деревню на карте мира: выберите английскую или корейскую деревню, и корабль отплывёт, а уроки загрузятся по пути. У каждой деревни свой прогресс",
+      "Значения на 27 языках: смотрите значение каждого слова на русском, английском, корейском, японском и ещё 23 языках",
       "Синхронизация с iCloud: прогресс сохраняется на устройстве и синхронизируется через ваш собственный iCloud",
       "Без аккаунта, бесплатно навсегда (для поддержки приложения может появляться небольшой баннер)"
     ],
@@ -202,7 +212,8 @@
       "Scegli, scrivi o costruisci: scegli la risposta, scrivila tu oppure metti le parole in ordine per costruire la frase",
       "Gli errori tornano: puoi riprovare le domande sbagliate, ogni volta con una frase diversa",
       "Test di livello e gradi: scopri il tuo livello con il test e sali da Bronzo a Diamante vedendo i tuoi progressi",
-      "Significati in 16 lingue: vedi il significato di ogni parola in italiano, inglese, coreano, giapponese e altre 12 lingue",
+      "Scegli un villaggio sulla mappa del mondo: scegli il villaggio inglese o quello coreano e la nave salpa, mentre le lezioni si scaricano lungo la strada. Ogni villaggio conserva i propri progressi",
+      "Significati in 27 lingue: vedi il significato di ogni parola in italiano, inglese, coreano, giapponese e altre 23 lingue",
       "Sincronizzazione iCloud: i tuoi progressi sono salvati sul dispositivo e sincronizzati con il tuo iCloud",
       "Nessun account, gratis per sempre (può comparire un piccolo banner che aiuta a sostenere l'app)"
     ],
@@ -213,7 +224,8 @@
       "Seç, yaz ya da kur: cevabı seç, kendin yaz ya da kelimeleri sıraya koyarak cümleyi kur",
       "Yanlışlar geri gelir: yanlış yaptığın soruları yeniden çözebilirsin, her seferinde farklı bir cümleyle",
       "Seviye testi ve kademeler: seviye testiyle seviyeni bul, Bronz'dan Elmas'a yüksel ve ilerlemeni gör",
-      "16 dilde anlamlar: her kelimenin anlamını Türkçe, İngilizce, Korece, Japonca ve 12 dilde daha görebilirsin",
+      "Dünya haritasında bir köy seç: İngilizce köyünü ya da Korece köyünü seç, gemi yelken açsın, dersler yolda indirilsin. Her köy kendi ilerlemesini korur",
+      "27 dilde anlamlar: her kelimenin anlamını Türkçe, İngilizce, Korece, Japonca ve 23 dilde daha görebilirsin",
       "iCloud eşitleme: ilerlemen cihazında kaydedilir ve kendi iCloud hesabınla senkronize edilir",
       "Hesap yok, ömür boyu ücretsiz (uygulamanın sürdürülmesine destek olan küçük bir banner çıkabilir)"
     ],
@@ -224,7 +236,8 @@
       "Pilih, ketik, atau susun: pilih jawabannya, ketik sendiri, atau susun kata-kata menjadi kalimat",
       "Soal yang salah akan kembali: kamu bisa mengerjakan ulang soal yang salah, setiap kali dengan kalimat yang berbeda",
       "Tes level dan peringkat: temukan levelmu lewat tes level, lalu naik dari Perunggu sampai Berlian dan lihat kemajuanmu",
-      "Arti dalam 16 bahasa: lihat arti setiap kata dalam bahasa Indonesia, Inggris, Korea, Jepang, dan 12 bahasa lainnya",
+      "Pilih desa di peta dunia: pilih desa Inggris atau desa Korea dan kapal akan berlayar, sementara materinya diunduh dalam perjalanan. Progres tiap desa tersimpan terpisah",
+      "Arti dalam 27 bahasa: lihat arti setiap kata dalam bahasa Indonesia, Inggris, Korea, Jepang, dan 23 bahasa lainnya",
       "Sinkron iCloud: progresmu tersimpan di perangkat dan disinkronkan dengan iCloud milikmu sendiri",
       "Tanpa akun, gratis selamanya (banner kecil mungkin muncul untuk membantu aplikasi tetap berjalan)"
     ],
@@ -235,7 +248,8 @@
       "Chọn, gõ hoặc ghép câu: chọn đáp án, tự gõ câu trả lời, hoặc sắp xếp các từ để ghép thành câu",
       "Câu sai sẽ quay lại: bạn có thể làm lại những câu đã sai, mỗi lần với một câu khác",
       "Kiểm tra trình độ và cấp bậc: tìm trình độ của bạn bằng bài kiểm tra, rồi leo từ Đồng lên Kim cương và thấy rõ sự tiến bộ",
-      "Nghĩa bằng 16 ngôn ngữ: xem nghĩa của từng từ bằng tiếng Việt, tiếng Anh, tiếng Hàn, tiếng Nhật và 12 ngôn ngữ khác",
+      "Chọn làng trên bản đồ thế giới: chọn làng tiếng Anh hoặc làng tiếng Hàn và con thuyền sẽ ra khơi, bài học được tải xuống trên đường đi. Mỗi làng giữ tiến độ riêng",
+      "Nghĩa bằng 27 ngôn ngữ: xem nghĩa của từng từ bằng tiếng Việt, tiếng Anh, tiếng Hàn, tiếng Nhật và 23 ngôn ngữ khác",
       "Đồng bộ iCloud: tiến độ được lưu trên thiết bị và đồng bộ qua iCloud của chính bạn",
       "Không cần tài khoản, miễn phí trọn đời (có thể xuất hiện một banner nhỏ để duy trì ứng dụng)"
     ],
@@ -246,7 +260,8 @@
       "เลือก พิมพ์ หรือเรียงประโยค: เลือกคำตอบ พิมพ์เอง หรือเรียงคำให้เป็นประโยค",
       "ข้อที่ผิดจะกลับมา: ทำข้อที่ตอบผิดซ้ำได้ โดยแต่ละครั้งเป็นประโยคที่ต่างกัน",
       "แบบทดสอบวัดระดับและแรงก์: หาระดับของคุณด้วยแบบทดสอบ แล้วไต่จากบรอนซ์ไปจนถึงไดมอนด์ เห็นพัฒนาการของตัวเองได้ชัดเจน",
-      "ความหมาย 16 ภาษา: ดูความหมายของแต่ละคำได้เป็นภาษาไทย อังกฤษ เกาหลี ญี่ปุ่น และอีก 12 ภาษา",
+      "เลือกหมู่บ้านบนแผนที่โลก: เลือกหมู่บ้านภาษาอังกฤษหรือหมู่บ้านภาษาเกาหลี แล้วเรือจะออกเดินทาง โดยบทเรียนจะดาวน์โหลดระหว่างทาง แต่ละหมู่บ้านเก็บความคืบหน้าแยกกัน",
+      "ความหมาย 27 ภาษา: ดูความหมายของแต่ละคำได้เป็นภาษาไทย อังกฤษ เกาหลี ญี่ปุ่น และอีก 23 ภาษา",
       "ซิงค์ iCloud: ความคืบหน้าจะบันทึกไว้ในเครื่องและซิงค์ผ่าน iCloud ของคุณเอง",
       "ไม่ต้องมีบัญชี ฟรีตลอดชีวิต (อาจมีแบนเนอร์เล็กๆ เพื่อช่วยให้แอปดำเนินต่อไปได้)"
     ],
@@ -257,7 +272,8 @@
       "اختر أو اكتب أو رتّب: اختر الإجابة، أو اكتبها بنفسك، أو رتّب الكلمات لتكوّن الجملة",
       "الأخطاء تعود: يمكنك إعادة حلّ الأسئلة التي أخطأت فيها، وفي كل مرة بجملة مختلفة",
       "اختبار المستوى والرتب: اعرف مستواك من خلال اختبار المستوى، ثم اصعد من البرونزي إلى الماسي وشاهد تقدّمك",
-      "المعاني بـ16 لغة: اطّلع على معنى كل كلمة بالعربية والإنجليزية والكورية واليابانية و12 لغة أخرى",
+      "اختر قرية على خريطة العالم: اختر قرية الإنجليزية أو قرية الكورية فتبحر السفينة، وتُنزَّل الدروس في الطريق. ولكل قرية تقدّمها الخاص",
+      "المعاني بـ27 لغة: اطّلع على معنى كل كلمة بالعربية والإنجليزية والكورية واليابانية و23 لغة أخرى",
       "مزامنة iCloud: يُحفظ تقدّمك على جهازك ويُزامَن مع حساب iCloud الخاص بك",
       "دون حساب، ومجاني مدى الحياة (قد يظهر شريط إعلاني صغير للمساعدة في استمرار التطبيق)"
     ]
