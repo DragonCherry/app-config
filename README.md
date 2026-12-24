@@ -27,6 +27,7 @@ site-src/                 # company.json, strings.json (UI labels) + the common 
 site/                     # public pages (static, no external scripts, no tracking, no cookies)
   index.html support.html apps/<appId>.html          # generated, do not edit
   privacy.html                                       # policy text by hand; header/footer/app table stamped
+  terms.html                                         # terms of use by hand; header/footer/date (`termsDate`) stamped
   apps/<appId>/notices.html apps/<appId>/faq.html    # opened in the apps from Settings; header/footer stamped
   site-chrome.css site.css site.js assets/           # common look; style.css + kk-page.* = notices/FAQ
 ```

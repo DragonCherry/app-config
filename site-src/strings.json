@@ -71,6 +71,24 @@
     "th": "นโยบายความเป็นส่วนตัว",
     "ar": "سياسة الخصوصية"
   },
+  "termsFull": {
+    "ko": "이용약관",
+    "en": "Terms of Use",
+    "ja": "利用規約",
+    "zh_CN": "使用条款",
+    "zh_TW": "使用條款",
+    "es": "Condiciones de uso",
+    "fr": "Conditions d’utilisation",
+    "de": "Nutzungsbedingungen",
+    "pt_BR": "Termos de Uso",
+    "ru": "Условия использования",
+    "it": "Condizioni d’uso",
+    "tr": "Kullanım Koşulları",
+    "id": "Ketentuan Penggunaan",
+    "vi": "Điều khoản sử dụng",
+    "th": "ข้อกำหนดการใช้งาน",
+    "ar": "شروط الاستخدام"
+  },
   "contact": {
     "ko": "문의",
     "en": "Contact",

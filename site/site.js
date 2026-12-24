@@ -49,7 +49,7 @@
 
   function inApp() {
     var base = location.pathname.replace(/(apps\/)?[^\/]*$/, '');
-    var PAGES = /^(index\.html|support\.html|privacy\.html|apps\/[A-Za-z0-9_-]+\.html)?$/;
+    var PAGES = /^(index\.html|support\.html|privacy\.html|terms\.html|apps\/[A-Za-z0-9_-]+\.html)?$/;
     document.querySelectorAll('a[href]').forEach(function (a) {
       var href = a.getAttribute('href');
       var keep = false;
@@ -94,6 +94,8 @@
     document.querySelectorAll('a[data-section]').forEach(function (a) {
       if (lang !== 'en') a.setAttribute('href', a.getAttribute('href') + '-' + lang);
     });
+    var there = lang !== 'en' && /^#[a-z]+$/.test(location.hash) && document.getElementById(location.hash.slice(1) + '-' + lang);
+    if (there) there.scrollIntoView();
     // header language menu: mark the current language, close on a click outside or Escape
     document.querySelectorAll('.kv-lang').forEach(function (menu) {
       menu.querySelectorAll('a[href^="?lang="]').forEach(function (a) {
