@@ -3,6 +3,7 @@
 // apps/<appId>/page.json (one data file per app). Output is static and committed.
 //   node tools/build-site.mjs           write
 //   node tools/build-site.mjs --check   exit 1 if any output is out of date (CI)
+//   node tools/build-site.mjs --check --final   the same, and exit 1 while the privacy date is open (before going online)
 // Generated: site/index.html, site/support.html, site/apps/<appId>.html.
 // Stamped (hand-written body, common header/footer/blocks replaced): site/privacy.html, site/apps/<appId>/{faq,notices}.html
 import fs from 'node:fs';
@@ -255,7 +256,45 @@ for (const a of apps) {
       contact: contact(a), privacyUrl: privacyOf(a, '../') }));
 }
 
-// privacy: hand-written policy text; common head/header/footer and the per-app table come from here
+// effective date of the policy, filled in at ONE place: "privacyDate" in site-src/company.json (YYYY-MM-DD, the day the
+// changed text goes online); stamped between the kv:date markers of every language. "" = still open: the page shows a
+// marked blank, the build says so, and --check fails with --final and on main (CI), so it cannot go online unnoticed.
+const privacyDate = company.privacyDate;
+if (privacyDate !== '' && !(/^\d{4}-\d{2}-\d{2}$/.test(privacyDate) && new Date(`${privacyDate}T00:00Z`).toJSON()?.startsWith(privacyDate))) {
+  console.error(`site-src/company.json: privacyDate must be a date YYYY-MM-DD, or "" while it is open, not ${JSON.stringify(privacyDate)}`);
+  process.exit(1);
+}
+const DATE_OPEN = '<mark>YYYY-MM-DD</mark>';
+const [Y, M, D] = privacyDate.split('-').map(Number);
+const monthName = (l) => new Intl.DateTimeFormat(`${bcp(l)}-u-ca-gregory`, { day: 'numeric', month: 'long', timeZone: 'UTC' })
+  .formatToParts(Date.UTC(Y, M - 1, D)).find((p) => p.type === 'month').value;
+const DATE = {
+  ko: () => `${Y}년 ${M}월 ${D}일`,
+  en: (m) => `${m} ${D}, ${Y}`,
+  ja: () => `${Y}年${M}月${D}日`,
+  zh_CN: () => `${Y} 年 ${M} 月 ${D} 日`,
+  zh_TW: () => `${Y} 年 ${M} 月 ${D} 日`,
+  es: (m) => `${D} de ${m} de ${Y}`,
+  fr: (m) => `${D === 1 ? '1er' : D} ${m} ${Y}`,
+  de: (m) => `${D}. ${m} ${Y}`,
+  pt_BR: (m) => `${D === 1 ? '1º' : D} de ${m} de ${Y}`,
+  ru: (m) => `${D} ${m} ${Y} г.`,
+  it: (m) => `${D === 1 ? '1º' : D} ${m} ${Y}`,
+  tr: (m) => `${D} ${m} ${Y}`,
+  id: (m) => `${D} ${m} ${Y}`,
+  vi: () => `ngày ${D} tháng ${M} năm ${Y}`,
+  th: (m) => `${D} ${m} ${Y + 543}`, // Buddhist year
+  ar: (m) => `${D} ${m} ${Y}`,
+};
+function stampDates(html, file) {
+  const mark = /(<!-- kv:date -->)[\s\S]*?(<!-- \/kv:date -->)/;
+  return html.replace(/(<section class="lang"[^>]*data-lang="(\w+)"[^>]*>)([\s\S]*?)(?=<\/section>)/g, (all, open, l, body) => {
+    if (!mark.test(body)) { errors.push(`${file}: section ${l} has no <!-- kv:date --> markers`); return all; }
+    return open + body.replace(mark, (m, a, b) => a + (privacyDate ? DATE[l](monthName(l)) : DATE_OPEN) + b);
+  });
+}
+
+// privacy: hand-written policy text; common head/header/footer, the date and the per-app table come from here
 {
   const file = 'site/privacy.html';
   const group = (a) => LABELS[a.privacyUrl ? 'privacy.groupOwn' : a.kids ? 'privacy.groupKids' : 'privacy.groupDiag'];
@@ -263,6 +302,7 @@ for (const a of apps) {
   let html = read(file);
   html = block(html, 'head', fill(tpl('head'), { root: '', assetv: ASSETV }), file);
   html = block(html, 'apps', table, file);
+  html = stampDates(html, file);
   checkSections(html, file);
   emit(file, stamp(html, '', null, file));
 }
@@ -285,4 +325,8 @@ for (const dir of fs.readdirSync(path.join(root, 'site/apps'), { withFileTypes: 
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 if (check && stale.length) { console.error(`out of date (run node tools/build-site.mjs):\n${stale.join('\n')}`); process.exit(1); }
+if (!privacyDate) {
+  console.error('privacy policy: the effective date is open. On the day of publication set "privacyDate" in site-src/company.json (YYYY-MM-DD) and run node tools/build-site.mjs');
+  if (check && (process.argv.includes('--final') || process.env.GITHUB_REF === 'refs/heads/main')) process.exit(1);
+}
 console.log(check ? 'site up to date' : `built: ${stale.length} file(s) changed`);

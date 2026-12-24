@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:54:59Z",
+  "updatedAt": "2026-12-23T12:49:43Z",
   "apps": [
     {
       "appId": "wordcurve",
@@ -9,16 +9,14 @@
       "released": true,
       "kidsSafe": false,
       "name": {
-        "en": "Healing Voca",
-        "ko": "힐링보카",
-        "ja": "ヒーリングボカ",
-        "ru": "Хилинг Вока"
+        "en": "LangKing",
+        "ko": "어학왕"
       },
       "tagline": {
         "en": "Words, grammar, expressions and listening, rank by rank",
         "ko": "등급을 올리며 익히는 영어 단어·문법·표현·듣기"
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=3"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=4"
     },
     {
       "appId": "openkorean",

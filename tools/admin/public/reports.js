@@ -8,7 +8,7 @@ const REASON = { offensive: '욕설·불쾌한 표현', harassment: '괴롭힘',
 const ACTION = { sanction: '제재', warn: '경고', dismiss: '문제없음' };
 const VERIFY = { match: ['서버 기록과 일치', 'ok'], mismatch: ['서버 기록과 다름', 'bad'], missing: ['서버 기록 없음 (24시간 지남)', 'muted'],
   other_world: ['다른 월드에서 보낸 신고', 'muted'], no_mid: ['메시지 번호 없음', 'muted'], none: ['플레이어 신고 (메시지 없음)', 'muted'] };
-const PRODUCT = (scope) => (scope === 'global' ? '힐링보카' : scope === 'com.kongvillain.openkorean' ? 'TOPIK' : scope);
+const PRODUCT = (scope) => (scope === 'global' ? '어학왕' : scope === 'com.kongvillain.openkorean' ? 'TOPIK' : scope);
 const S = { status: 'open', scopes: [], sel: null, detail: null, logs: {} };
 
 async function api(method, url, body) {
