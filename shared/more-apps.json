@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:49:43Z",
+  "updatedAt": "2026-12-30T04:50:00Z",
   "apps": [
     {
       "appId": "wordcurve",
@@ -13,8 +13,8 @@
         "ko": "어학왕"
       },
       "tagline": {
-        "en": "Words, grammar, expressions and listening, rank by rank",
-        "ko": "등급을 올리며 익히는 영어 단어·문법·표현·듣기"
+        "en": "Learn 10 languages at your own pace, with separate progress for each village.",
+        "ko": "10개 언어를 내 속도로 배우고 마을마다 진도를 따로 저장해요."
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/wordcurve.png?v=4"
     },
@@ -22,7 +22,7 @@
       "appId": "openkorean",
       "bundleId": "com.kongvillain.openkorean",
       "appStoreId": "6846158018",
-      "released": true,
+      "released": false,
       "kidsSafe": false,
       "name": {
         "en": "TOPIK Prep",
@@ -201,7 +201,7 @@
       "appId": "kongenglish",
       "bundleId": "com.kongvillain.kongenglish",
       "appStoreId": "6844622585",
-      "released": true,
+      "released": false,
       "kidsSafe": true,
       "name": {
         "en": "Kids Voca",
@@ -227,12 +227,12 @@
       "released": true,
       "kidsSafe": true,
       "name": {
-        "en": "Times Tables by KongVillain",
-        "ko": "구구단"
+        "en": "EduKing",
+        "ko": "교육왕"
       },
       "tagline": {
-        "en": "Times tables as a game",
-        "ko": "게임하며 익히는 구구단"
+        "en": "Learn math, English words and coding in one app.",
+        "ko": "수학과 영어 단어, 코딩을 한 앱에서 배워요."
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/timestables.png?v=2"
     },

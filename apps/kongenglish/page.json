@@ -1,9 +1,9 @@
 {
   "appId": "kongenglish",
   "order": 40,
-  "listed": true,
+  "listed": false,
   "group": "education",
-  "status": "released",
+  "status": "hold",
   "appStoreId": "6844622585",
   "kids": true,
   "platforms": [

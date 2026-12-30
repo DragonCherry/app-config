@@ -1,7 +1,7 @@
 {
   "appId": "kidscoding",
   "order": 30,
-  "listed": true,
+  "listed": false,
   "group": "education",
   "status": "coming-soon",
   "appStoreId": "6843583282",
