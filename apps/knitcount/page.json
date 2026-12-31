@@ -1,0 +1,239 @@
+{
+  "appId": "knitcount",
+  "order": 115,
+  "listed": true,
+  "group": "productivity",
+  "status": "coming-soon",
+  "appStoreId": "",
+  "android": {
+    "status": "released",
+    "playId": "com.kongvillain.knitcount"
+  },
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad",
+    "Android"
+  ],
+  "name": {
+    "ko": "뜨개질 카운터 - 단수, 코 수 세기",
+    "en": "Stitch Counter: Knit & Crochet",
+    "ja": "編み物カウンター",
+    "zh_CN": "编织计数器",
+    "zh_TW": "編織計數器",
+    "es": "Cuentavueltas",
+    "fr": "Compteur de rangs",
+    "de": "Reihenzähler",
+    "pt_BR": "Conta-carreiras",
+    "ru": "Счётчик вязания",
+    "it": "Contamaglie",
+    "tr": "Örgü Sayacı",
+    "id": "Penghitung Rajut",
+    "vi": "Bộ đếm đan móc",
+    "th": "ตัวนับงานถัก",
+    "ar": "عداد الغرز"
+  },
+  "tagline": {
+    "ko": "작품마다 단수와 코 수, 작업 시간을 기록해요.",
+    "en": "Track rows, stitches and time for each project.",
+    "ja": "作品ごとに段数、目数、編み時間を記録できます。",
+    "zh_CN": "记录每件作品的行数、针数和编织时间。",
+    "zh_TW": "記錄每件作品的行數、針數和編織時間。",
+    "es": "Registra vueltas, puntos y tiempo de cada proyecto.",
+    "fr": "Suivez les rangs, les mailles et le temps de chaque projet.",
+    "de": "Halte Reihen, Maschen und Arbeitszeit für jedes Projekt fest.",
+    "pt_BR": "Registre carreiras, pontos e tempo de cada projeto.",
+    "ru": "Записывайте ряды, петли и время работы по каждому проекту.",
+    "it": "Tieni traccia di righe, maglie e tempo per ogni progetto.",
+    "tr": "Her projenin sıra ve ilmek sayılarını, çalışma süresini kaydedin.",
+    "id": "Catat baris, tusuk, dan waktu setiap proyek.",
+    "vi": "Theo dõi hàng, mũi và thời gian của từng dự án.",
+    "th": "บันทึกแถว ห่วง และเวลาของแต่ละงาน",
+    "ar": "سجّل الصفوف والغرز ووقت العمل لكل مشروع."
+  },
+  "hook": {
+    "headline": {
+      "ko": "뜨개질하다가 몇 단까지 떴는지 잊어버린 적이 있나요?",
+      "en": "Lost track of your row again?",
+      "ja": "最初の段を編みましょう",
+      "zh_CN": "开始织第一行吧",
+      "zh_TW": "開始織第一行吧",
+      "es": "Todo listo para la primera vuelta",
+      "fr": "Prêt pour le premier rang",
+      "de": "Bereit für die erste Reihe",
+      "pt_BR": "Comece a primeira carreira",
+      "ru": "Начните первый ряд",
+      "it": "Inizia la prima riga",
+      "tr": "İlk sıraya başlayın",
+      "id": "Mulai baris pertama",
+      "vi": "Bắt đầu hàng đầu tiên",
+      "th": "เริ่มถักแถวแรกเลย",
+      "ar": "ابدأ صفك الأول"
+    },
+    "intro": {
+      "ko": "뜨개질 카운터는 한 단을 뜰 때마다 화면을 한 번 누르면 되는 단수 카운터입니다.",
+      "en": "Stitch Counter is a row counter with one big surface: finish a row, tap once, keep knitting.",
+      "ja": "設定した目数を数えると、段数が自動で1段進みます。",
+      "zh_CN": "数完设定的针数后，行数会自动加1。",
+      "zh_TW": "數完設定的針數後，行數會自動加1。",
+      "es": "Al contar los puntos indicados, se añade una vuelta automáticamente.",
+      "fr": "Une fois le nombre de mailles atteint, un rang s’ajoute automatiquement.",
+      "de": "Ist die angegebene Maschenzahl erreicht, wird eine Reihe hinzugezählt.",
+      "pt_BR": "Ao contar os pontos definidos, soma-se uma carreira automaticamente.",
+      "ru": "Когда отсчитано заданное число петель, ряд добавляется автоматически.",
+      "it": "Raggiunto il numero di maglie impostato, si aggiunge automaticamente una riga.",
+      "tr": "Belirlenen ilmek sayısına ulaşınca sıra sayısı kendiliğinden bir artar.",
+      "id": "Setelah jumlah tusuk tercapai, hitungan baris otomatis bertambah satu.",
+      "vi": "Đếm đủ số mũi đã đặt thì số hàng tự tăng thêm 1.",
+      "th": "เมื่อนับห่วงครบตามที่กำหนด จำนวนแถวจะเพิ่มขึ้น 1 แถวโดยอัตโนมัติ",
+      "ar": "عند عد الغرز المحددة يزداد عدد الصفوف تلقائيا بصف واحد."
+    }
+  },
+  "features": {
+    "ko": [
+      "단수 세기 · 목표 단수",
+      "코 수 · 코 수 자동",
+      "반복 알림 · 한 단 전과 그 단에 소리와 진동으로 알려요.",
+      "작품 · 부위 · 부위 복제",
+      "도안 사진 · 사진은 이 기기에만 저장되며 카운터 위에 표시됩니다.",
+      "작업 시간 · 기록 · 무르기",
+      "집중 모드 · 화면 자동 꺼짐 방지"
+    ],
+    "en": [
+      "Counting · Row goal",
+      "Stitches · Count by stitches",
+      "Repeat reminders · Sound and vibration one row before, and on the row.",
+      "Projects · Section · Copy part",
+      "Pattern image · Images stay on this device and appear above the counter.",
+      "Time · Log · Undo",
+      "Focus · Keep screen awake"
+    ],
+    "ja": [
+      "段数カウント · 目標段数",
+      "目数 · 目数で自動加算",
+      "繰り返し通知 · 対象の段とその1段前にサウンドと振動でお知らせします。",
+      "作品 · パーツ · パーツを複製",
+      "編み図の写真 · 写真はこの端末のみに保存され、カウンターの上に表示されます。",
+      "編み時間 · 履歴 · 元に戻す",
+      "集中モード · 画面を消灯しない"
+    ],
+    "zh_CN": [
+      "行数统计 · 目标行数",
+      "针数 · 按针数自动计行",
+      "循环提醒 · 在目标行及其前一行通过声音和振动提醒。",
+      "作品 · 部位 · 复制部位",
+      "编织图解照片 · 照片仅保存在此设备上，并显示在计数器上方。",
+      "编织时间 · 记录 · 撤销",
+      "专注模式 · 保持屏幕常亮"
+    ],
+    "zh_TW": [
+      "行數統計 · 目標行數",
+      "針數 · 依針數自動計行",
+      "循環提醒 · 在目標行與其前一行透過聲音和震動提醒。",
+      "作品 · 部位 · 複製部位",
+      "編織圖樣照片 · 照片只會儲存在此裝置，並顯示於計數器上方。",
+      "編織時間 · 紀錄 · 復原",
+      "專注模式 · 保持螢幕開啟"
+    ],
+    "es": [
+      "Recuento · Meta de vueltas",
+      "Puntos · Contar por puntos",
+      "Avisos periódicos · Sonido y vibración una vuelta antes y en la vuelta indicada.",
+      "Proyectos · Sección · Copiar sección",
+      "Imagen del patrón · Las imágenes se guardan en este dispositivo y aparecen encima del contador.",
+      "Tiempo · Historial · Deshacer",
+      "Concentración · Mantener la pantalla encendida"
+    ],
+    "fr": [
+      "Comptage · Objectif de rangs",
+      "Mailles · Compter par mailles",
+      "Rappels récurrents · Son et vibration un rang avant et au rang prévu.",
+      "Projets · Section · Copier section",
+      "Image du modèle · Les images restent sur cet appareil et s’affichent au-dessus du compteur.",
+      "Temps · Historique · Annuler",
+      "Mode focus · Garder l’écran allumé"
+    ],
+    "de": [
+      "Zählen · Reihenziel",
+      "Maschen · Nach Maschen zählen",
+      "Wiederholhinweise · Ton und Vibration eine Reihe vorher und in der betreffenden Reihe.",
+      "Projekte · Teil · Teil kopieren",
+      "Anleitungsbild · Bilder bleiben auf diesem Gerät und erscheinen über dem Zähler.",
+      "Zeit · Verlauf · Zurück",
+      "Fokus · Bildschirm anlassen"
+    ],
+    "pt_BR": [
+      "Contar carreiras · Meta de carreiras",
+      "Pontos · Carreiras por pontos",
+      "Lembretes recorrentes · Som e vibração uma carreira antes e na carreira marcada.",
+      "Projetos · Parte · Copiar parte",
+      "Foto da receita · A foto fica apenas neste dispositivo e aparece acima do contador.",
+      "Tempo de trabalho · Histórico · Desfazer",
+      "Modo foco · Manter a tela ligada"
+    ],
+    "ru": [
+      "Счёт рядов · Цель по рядам",
+      "Петли · Считать по петлям",
+      "Повтор напоминаний · Звук и вибрация за ряд до заданного и в заданном ряду.",
+      "Проекты · Деталь · Копия детали",
+      "Фото схемы · Фото хранится только на этом устройстве и отображается над счётчиком.",
+      "Время работы · История · Отменить",
+      "Фокус · Не гасить экран"
+    ],
+    "it": [
+      "Conteggio · Obiettivo righe",
+      "Maglie · Conta per maglie",
+      "Promemoria ricorrenti · Suono e vibrazione una riga prima e sulla riga prevista.",
+      "Progetti · Sezione · Copia sezione",
+      "Immagine dello schema · Le immagini restano sul dispositivo e appaiono sopra il contatore.",
+      "Tempo · Cronologia · Annulla",
+      "Modalità focus · Tieni acceso lo schermo"
+    ],
+    "tr": [
+      "Sıra sayımı · Sıra hedefi",
+      "İlmek sayısı · İlmeğe göre say",
+      "Tekrarlı hatırlatma · Belirlenen sıradan bir önceki sırada ve o sırada ses ve titreşimle uyarır.",
+      "Projeler · Parça · Parça kopyala",
+      "Desen görseli · Görseller yalnızca bu cihazda saklanır ve sayacın üstünde görünür.",
+      "Süre · Geçmiş · Geri al",
+      "Odaklan · Ekranı açık tut"
+    ],
+    "id": [
+      "Hitung baris · Target baris",
+      "Jumlah tusuk · Hitung per tusuk",
+      "Pengingat berulang · Bunyi dan getaran satu baris sebelumnya dan pada baris yang ditentukan.",
+      "Proyek · Bagian · Salin bagian",
+      "Gambar pola · Gambar hanya tersimpan di perangkat ini dan tampil di atas penghitung.",
+      "Waktu · Riwayat · Urungkan",
+      "Fokus · Biarkan layar menyala"
+    ],
+    "vi": [
+      "Đếm hàng · Mục tiêu hàng",
+      "Số mũi · Đếm theo mũi",
+      "Nhắc nhở lặp lại · Báo bằng âm thanh và rung ở hàng trước và ngay hàng đã đặt.",
+      "Dự án · Phần · Sao chép phần",
+      "Ảnh sơ đồ mẫu · Ảnh chỉ được lưu trên thiết bị này và xuất hiện phía trên bộ đếm.",
+      "Thời gian · Lịch sử · Hoàn tác",
+      "Tập trung · Giữ màn hình sáng"
+    ],
+    "th": [
+      "นับแถว · เป้าหมายแถว",
+      "จำนวนห่วง · นับตามห่วง",
+      "แจ้งเตือนซ้ำ · แจ้งด้วยเสียงและการสั่นก่อนถึงแถวที่กำหนด 1 แถว และเมื่อถึงแถวนั้น",
+      "งานถัก · ส่วน · คัดลอกส่วน",
+      "รูปผังลาย · รูปจะเก็บไว้ในอุปกรณ์นี้เท่านั้นและแสดงเหนือตัวนับ",
+      "เวลา · ประวัติ · ย้อนกลับ",
+      "โฟกัส · เปิดหน้าจอค้างไว้"
+    ],
+    "ar": [
+      "عد الصفوف · هدف الصفوف",
+      "عدد الغرز · العد حسب الغرز",
+      "تذكيرات متكررة · صوت واهتزاز قبل الصف المحدد بصف واحد وفي الصف نفسه.",
+      "المشاريع · الجزء · نسخ جزء",
+      "صورة المخطط · تُحفظ الصور على هذا الجهاز فقط وتظهر فوق العداد.",
+      "الوقت · السجل · تراجع",
+      "تركيز · إبقاء الشاشة مضاءة"
+    ]
+  },
+  "screenshots": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:50:00Z",
+  "updatedAt": "2026-12-31T13:31:00Z",
   "apps": [
     {
       "appId": "wordcurve",
@@ -166,6 +166,37 @@
         "ar": "سجّل نقاط لاعب واحد إلى 8 لاعبين وتدرّب على إنهاء اللعب."
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/darts.png?v=1"
+    },
+    {
+      "appId": "knitcount",
+      "bundleId": "com.kongvillain.knitcount",
+      "appStoreId": "",
+      "playId": "com.kongvillain.knitcount",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Stitch Counter",
+        "ko": "뜨개질 카운터"
+      },
+      "tagline": {
+        "ko": "작품마다 단수와 코 수, 작업 시간을 기록해요.",
+        "en": "Track rows, stitches and time for each project.",
+        "ja": "作品ごとに段数、目数、編み時間を記録できます。",
+        "zh_CN": "记录每件作品的行数、针数和编织时间。",
+        "zh_TW": "記錄每件作品的行數、針數和編織時間。",
+        "es": "Registra vueltas, puntos y tiempo de cada proyecto.",
+        "fr": "Suivez les rangs, les mailles et le temps de chaque projet.",
+        "de": "Halte Reihen, Maschen und Arbeitszeit für jedes Projekt fest.",
+        "pt_BR": "Registre carreiras, pontos e tempo de cada projeto.",
+        "ru": "Записывайте ряды, петли и время работы по каждому проекту.",
+        "it": "Tieni traccia di righe, maglie e tempo per ogni progetto.",
+        "tr": "Her projenin sıra ve ilmek sayılarını, çalışma süresini kaydedin.",
+        "id": "Catat baris, tusuk, dan waktu setiap proyek.",
+        "vi": "Theo dõi hàng, mũi và thời gian của từng dự án.",
+        "th": "บันทึกแถว ห่วง และเวลาของแต่ละงาน",
+        "ar": "سجّل الصفوف والغرز ووقت العمل لكل مشروع."
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/knitcount.png?v=1"
     },
     {
       "appId": "audiocutplay",
