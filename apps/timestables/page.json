@@ -5,10 +5,15 @@
   "group": "education",
   "status": "released",
   "appStoreId": "6844134026",
+  "android": {
+    "status": "released",
+    "playId": "com.kongvillain.timestables"
+  },
   "kids": true,
   "platforms": [
     "iPhone",
-    "iPad"
+    "iPad",
+    "Android"
   ],
   "name": {
     "ko": "교육왕 - 수학·영어단어·코딩",

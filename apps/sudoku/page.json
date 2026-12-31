@@ -1,6 +1,6 @@
 {
   "appId": "sudoku",
-  "order": 90,
+  "order": 290,
   "listed": false,
   "retired": true,
   "group": "board",

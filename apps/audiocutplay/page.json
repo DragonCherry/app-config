@@ -3,10 +3,12 @@
   "iosBundleId": "com.jy.audioplayer",
   "order": 120,
   "listed": true,
-  "group": "education",
+  "group": "productivity",
   "status": "released",
   "appStoreId": "6840907747",
-  "android": { "status": "none" },
+  "android": {
+    "status": "none"
+  },
   "kids": false,
   "platforms": [
     "iPhone"

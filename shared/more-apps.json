@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:50:00Z",
+  "updatedAt": "2026-12-31T07:50:00Z",
   "apps": [
     {
       "appId": "wordcurve",
       "bundleId": "com.kongvillain.wordcurve",
       "appStoreId": "6846121910",
+      "playId": "com.kongvillain.wordcurve",
       "released": true,
       "kidsSafe": false,
       "name": {
@@ -68,34 +69,164 @@
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongjump.png?v=2"
     },
     {
-      "appId": "chess3d",
-      "bundleId": "com.kongvillain.chess3d",
-      "appStoreId": "6843582681",
+      "appId": "kidscoding",
+      "bundleId": "com.kongvillain.kidscoding",
+      "appStoreId": "6843583282",
+      "released": false,
+      "kidsSafe": true,
+      "name": {
+        "en": "Kids Coding",
+        "ko": "키즈코딩",
+        "ja": "こどもコーディング",
+        "zh_CN": "儿童编程",
+        "zh_TW": "兒童程式設計",
+        "fr": "Codage Enfants",
+        "de": "Kinder-Coding",
+        "ru": "Кодинг для детей",
+        "it": "Coding per bambini",
+        "tr": "Çocuk Kodlama",
+        "id": "Coding Anak",
+        "vi": "Lập trình nhí",
+        "th": "โค้ดดิ้งเด็ก",
+        "ar": "برمجة للأطفال"
+      },
+      "tagline": {
+        "en": "Coding puzzles with blocks",
+        "ko": "명령 블록으로 푸는 코딩 퍼즐"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kidscoding.png?v=3"
+    },
+    {
+      "appId": "kongenglish",
+      "bundleId": "com.kongvillain.kongenglish",
+      "appStoreId": "6844622585",
+      "released": false,
+      "kidsSafe": true,
+      "name": {
+        "en": "Kids Voca",
+        "ko": "키즈보카",
+        "ja": "キッズ英単語",
+        "zh_CN": "少儿单词",
+        "zh_TW": "兒童單字",
+        "ru": "Английский для детей",
+        "id": "Kosakata Anak",
+        "vi": "Tiếng Anh cho bé",
+        "ar": "مفردات الأطفال"
+      },
+      "tagline": {
+        "en": "First English words by ear",
+        "ko": "듣고 말하며 배우는 첫 영어"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=4"
+    },
+    {
+      "appId": "timestables",
+      "bundleId": "com.kongvillain.timestables",
+      "appStoreId": "6844134026",
+      "playId": "com.kongvillain.timestables",
+      "released": true,
+      "kidsSafe": true,
+      "name": {
+        "en": "EduKing",
+        "ko": "교육왕"
+      },
+      "tagline": {
+        "en": "Learn math, English words and coding in one app.",
+        "ko": "수학과 영어 단어, 코딩을 한 앱에서 배워요."
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/timestables.png?v=2"
+    },
+    {
+      "appId": "darts",
+      "bundleId": "com.kongvillain.darts",
+      "appStoreId": "6853982854",
+      "playId": "com.kongvillain.darts",
       "released": false,
       "kidsSafe": false,
       "name": {
-        "en": "Chess 3D",
-        "ko": "체스 3D",
-        "ja": "チェス3D",
-        "zh_CN": "国际象棋3D",
-        "zh_TW": "西洋棋3D",
-        "es": "Ajedrez 3D",
-        "fr": "Échecs 3D",
-        "de": "Schach 3D",
-        "pt_BR": "Xadrez 3D",
-        "ru": "Шахматы 3D",
-        "it": "Scacchi 3D",
-        "tr": "Satranç 3D",
-        "id": "Catur 3D",
-        "vi": "Cờ vua 3D",
-        "th": "หมากรุกสากล 3D",
-        "ar": "شطرنج ثلاثي الأبعاد"
+        "en": "Darts King",
+        "ko": "다트왕"
       },
       "tagline": {
-        "en": "3D chess for the whole family",
-        "ko": "온 가족이 함께 두는 3D 체스"
+        "ko": "1~8명이 다트 점수를 기록하고 마무리 투구를 연습해요.",
+        "en": "Track scores for 1–8 players and practice checkouts.",
+        "ja": "1〜8人の得点を記録し、上がり方を練習できます。",
+        "zh_CN": "为1至8人计分，练习收镖。",
+        "zh_TW": "為1至8人計分，練習收鏢。",
+        "es": "Anota los puntos de 1 a 8 jugadores y practica los cierres.",
+        "fr": "Notez les scores de 1 à 8 joueurs et entraînez-vous à finir.",
+        "de": "Zähle die Punkte für 1 bis 8 Personen und übe Finishes.",
+        "pt_BR": "Marque pontos para 1 a 8 jogadores e treine fechamentos.",
+        "ru": "Ведите счёт для 1–8 игроков и тренируйте завершение игры.",
+        "it": "Segna i punti per 1–8 giocatori e allenati nelle chiusure.",
+        "tr": "1–8 oyuncunun puanını tut ve bitiriş çalış.",
+        "id": "Catat skor 1–8 pemain dan latih lemparan akhir.",
+        "vi": "Ghi điểm cho 1–8 người và luyện ném kết thúc.",
+        "th": "บันทึกคะแนนผู้เล่น 1–8 คนและฝึกปิดเกม",
+        "ar": "سجّل نقاط لاعب واحد إلى 8 لاعبين وتدرّب على إنهاء اللعب."
       },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/chess3d.png?v=3"
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/darts.png?v=1"
+    },
+    {
+      "appId": "audiocutplay",
+      "bundleId": "com.jy.audioplayer",
+      "appStoreId": "6840907747",
+      "released": true,
+      "kidsSafe": true,
+      "name": {
+        "en": "Audio Cut by KongVillain",
+        "ko": "오디오 컷 by 콩빌런"
+      },
+      "tagline": {
+        "en": "Cut long recordings into parts and play them",
+        "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생"
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=3"
+    },
+    {
+      "appId": "chess3d",
+      "bundleId": "com.kongvillain.chess3d",
+      "appStoreId": "6843582681",
+      "playId": "com.kongvillain.chess3d",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "ko": "보드게임왕",
+        "en": "Board Game King",
+        "ja": "ボードゲーム王",
+        "zh_CN": "棋盘游戏之王",
+        "zh_TW": "棋盤遊戲之王",
+        "es": "Rey de juegos de mesa",
+        "fr": "Jeux de plateau",
+        "de": "Brettspielkönig",
+        "pt_BR": "Rei dos Jogos de Mesa",
+        "ru": "Король настольных игр",
+        "it": "Re Giochi da Tavolo",
+        "tr": "Masa Oyunu Kralı",
+        "id": "Raja Permainan Papan",
+        "vi": "Vua Trò Chơi Bàn Cờ",
+        "th": "ราชาเกมกระดาน",
+        "ar": "ملك الألعاب اللوحية"
+      },
+      "tagline": {
+        "ko": "보드게임 다섯 가지를 앱 하나로.",
+        "en": "Five board games in one app.",
+        "ja": "ボードゲーム5つを1つのアプリで。",
+        "zh_CN": "五款棋盘游戏，一个应用。",
+        "zh_TW": "五款棋盤遊戲，一個App。",
+        "es": "Cinco juegos de mesa en una app.",
+        "fr": "Cinq jeux de plateau en une app.",
+        "de": "Fünf Brettspiele in einer App.",
+        "pt_BR": "Cinco jogos de mesa em um app.",
+        "ru": "Пять настольных игр в одном приложении.",
+        "it": "Cinque giochi da tavolo in un'app.",
+        "tr": "Beş masa oyunu tek uygulamada.",
+        "id": "Lima permainan papan dalam satu aplikasi.",
+        "vi": "Năm trò chơi bàn cờ trong một ứng dụng.",
+        "th": "เกมกระดานห้าเกมในแอปเดียว",
+        "ar": "خمس ألعاب لوحية في تطبيق واحد."
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/boardgames.png?v=1"
     },
     {
       "appId": "janggi",
@@ -170,73 +301,6 @@
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/reversi.png?v=3"
     },
     {
-      "appId": "kidscoding",
-      "bundleId": "com.kongvillain.kidscoding",
-      "appStoreId": "6843583282",
-      "released": false,
-      "kidsSafe": true,
-      "name": {
-        "en": "Kids Coding",
-        "ko": "키즈코딩",
-        "ja": "こどもコーディング",
-        "zh_CN": "儿童编程",
-        "zh_TW": "兒童程式設計",
-        "fr": "Codage Enfants",
-        "de": "Kinder-Coding",
-        "ru": "Кодинг для детей",
-        "it": "Coding per bambini",
-        "tr": "Çocuk Kodlama",
-        "id": "Coding Anak",
-        "vi": "Lập trình nhí",
-        "th": "โค้ดดิ้งเด็ก",
-        "ar": "برمجة للأطفال"
-      },
-      "tagline": {
-        "en": "Coding puzzles with blocks",
-        "ko": "명령 블록으로 푸는 코딩 퍼즐"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kidscoding.png?v=3"
-    },
-    {
-      "appId": "kongenglish",
-      "bundleId": "com.kongvillain.kongenglish",
-      "appStoreId": "6844622585",
-      "released": false,
-      "kidsSafe": true,
-      "name": {
-        "en": "Kids Voca",
-        "ko": "키즈보카",
-        "ja": "キッズ英単語",
-        "zh_CN": "少儿单词",
-        "zh_TW": "兒童單字",
-        "ru": "Английский для детей",
-        "id": "Kosakata Anak",
-        "vi": "Tiếng Anh cho bé",
-        "ar": "مفردات الأطفال"
-      },
-      "tagline": {
-        "en": "First English words by ear",
-        "ko": "듣고 말하며 배우는 첫 영어"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/kongenglish.png?v=4"
-    },
-    {
-      "appId": "timestables",
-      "bundleId": "com.kongvillain.timestables",
-      "appStoreId": "6844134026",
-      "released": true,
-      "kidsSafe": true,
-      "name": {
-        "en": "EduKing",
-        "ko": "교육왕"
-      },
-      "tagline": {
-        "en": "Learn math, English words and coding in one app.",
-        "ko": "수학과 영어 단어, 코딩을 한 앱에서 배워요."
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/timestables.png?v=2"
-    },
-    {
       "appId": "sudoku",
       "bundleId": "com.kongvillain.sudoku",
       "appStoreId": "",
@@ -257,22 +321,6 @@
         "ko": "매일 새 퍼즐과 난이도 5단계"
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/sudoku.png?v=3"
-    },
-    {
-      "appId": "audiocutplay",
-      "bundleId": "com.jy.audioplayer",
-      "appStoreId": "6840907747",
-      "released": true,
-      "kidsSafe": true,
-      "name": {
-        "en": "Audio Cut by KongVillain",
-        "ko": "오디오 컷 by 콩빌런"
-      },
-      "tagline": {
-        "en": "Cut long recordings into parts and play them",
-        "ko": "긴 녹음을 여러 조각으로 나누고 바로 재생"
-      },
-      "icon": "https://dragoncherry.github.io/app-config/shared/icons/audiocutplay.png?v=3"
     }
   ]
 }

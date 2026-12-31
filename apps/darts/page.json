@@ -1,0 +1,239 @@
+{
+  "appId": "darts",
+  "order": 110,
+  "listed": true,
+  "group": "productivity",
+  "status": "coming-soon",
+  "appStoreId": "6853982854",
+  "android": {
+    "status": "released",
+    "playId": "com.kongvillain.darts"
+  },
+  "kids": false,
+  "platforms": [
+    "iPhone",
+    "iPad",
+    "Android"
+  ],
+  "name": {
+    "ko": "다트왕 - 다트 점수판",
+    "en": "Darts King - Scoreboard",
+    "ja": "ダーツキング - ダーツ得点表",
+    "zh_CN": "飞镖王 - 飞镖计分板",
+    "zh_TW": "飛鏢王 - 飛鏢計分板",
+    "es": "Darts King - Puntos de dardos",
+    "fr": "Darts King - Fléchettes",
+    "de": "Darts King - Dart-Zähler",
+    "pt_BR": "Darts King - Placar de dardos",
+    "ru": "Darts King - Счёт в дартсе",
+    "it": "Darts King - Punti freccette",
+    "tr": "Darts King - Dart skor tablosu",
+    "id": "Darts King - Papan skor dart",
+    "vi": "Darts King - Điểm phi tiêu",
+    "th": "Darts King - กระดานคะแนนปาเป้า",
+    "ar": "Darts King - لوحة نقاط السهام"
+  },
+  "tagline": {
+    "ko": "1~8명이 다트 점수를 기록하고 마무리 투구를 연습해요.",
+    "en": "Track scores for 1–8 players and practice checkouts.",
+    "ja": "1〜8人の得点を記録し、上がり方を練習できます。",
+    "zh_CN": "为1至8人计分，练习收镖。",
+    "zh_TW": "為1至8人計分，練習收鏢。",
+    "es": "Anota los puntos de 1 a 8 jugadores y practica los cierres.",
+    "fr": "Notez les scores de 1 à 8 joueurs et entraînez-vous à finir.",
+    "de": "Zähle die Punkte für 1 bis 8 Personen und übe Finishes.",
+    "pt_BR": "Marque pontos para 1 a 8 jogadores e treine fechamentos.",
+    "ru": "Ведите счёт для 1–8 игроков и тренируйте завершение игры.",
+    "it": "Segna i punti per 1–8 giocatori e allenati nelle chiusure.",
+    "tr": "1–8 oyuncunun puanını tut ve bitiriş çalış.",
+    "id": "Catat skor 1–8 pemain dan latih lemparan akhir.",
+    "vi": "Ghi điểm cho 1–8 người và luyện ném kết thúc.",
+    "th": "บันทึกคะแนนผู้เล่น 1–8 คนและฝึกปิดเกม",
+    "ar": "سجّل نقاط لاعب واحد إلى 8 لاعبين وتدرّب على إنهاء اللعب."
+  },
+  "hook": {
+    "headline": {
+      "ko": "점수와 차례 확인, 무르기",
+      "en": "Scores, turns and undo",
+      "ja": "得点と順番の確認、取り消し",
+      "zh_CN": "查看得分与顺序，撤销投镖",
+      "zh_TW": "查看得分與順序，復原投鏢",
+      "es": "Puntos, turnos y deshacer",
+      "fr": "Scores, tours et annulation",
+      "de": "Punkte, Reihenfolge, Korrektur",
+      "pt_BR": "Pontos, turnos e correções",
+      "ru": "Счёт, очередь и отмена",
+      "it": "Punti, turni e correzioni",
+      "tr": "Puan, sıra ve geri alma",
+      "id": "Skor, giliran dan koreksi",
+      "vi": "Điểm, lượt và hoàn tác",
+      "th": "คะแนน ลำดับ และย้อนกลับ",
+      "ar": "النقاط والأدوار والتراجع"
+    },
+    "intro": {
+      "ko": "한 명씩 3발을 던져 점수를 빼세요. 마지막은 더블이나 정중앙으로 정확히 0점을 만들면 이겨요.",
+      "en": "Take turns throwing 3 darts. Reach exactly zero on a double or inner bull.",
+      "ja": "1人3投ずつ。ダブルかインナーブルでぴったり0にすると勝ちです。",
+      "zh_CN": "每人轮流投3镖，最后用双倍区或内红心将分数恰好减至0即可获胜。",
+      "zh_TW": "每人輪流投3鏢，最後用雙倍區或內紅心將分數剛好減至0即可獲勝。",
+      "es": "Lanza 3 dardos por turno. Gana al llegar a cero exacto con un doble o el centro de la diana.",
+      "fr": "Lancez 3 fléchettes chacun. Atteignez exactement zéro sur un double ou en plein centre pour gagner.",
+      "de": "Wirf abwechselnd je 3 Darts. Wer mit einem Doppel oder Bullseye genau null erreicht, gewinnt.",
+      "pt_BR": "Cada um lança 3 dardos por vez. Chegue exatamente a zero com um duplo ou no centro do alvo para vencer.",
+      "ru": "Бросайте по 3 дротика за ход. Для победы доведите счёт ровно до нуля удвоением или попаданием в центр.",
+      "it": "Lancia 3 freccette a turno. Per vincere, arriva esattamente a zero con un doppio o un centro pieno.",
+      "tr": "Sırayla 3 dart at. Çiftle veya tam merkezle tam sıfıra inerek kazan.",
+      "id": "Lempar 3 dart per giliran. Capai tepat nol dengan ganda atau pusat sasaran untuk menang.",
+      "vi": "Mỗi lượt ném 3 phi tiêu. Để thắng, về đúng 0 bằng ô đôi hoặc hồng tâm trong.",
+      "th": "ผลัดกันปาคนละ 3 ดอก ลดคะแนนให้เหลือศูนย์พอดีด้วยช่องสองเท่าหรือกลางเป้าเพื่อชนะ",
+      "ar": "لكل لاعب 3 رميات في دوره. للفوز، صِل إلى الصفر تمامًا برمية مضاعفة أو في قلب الهدف."
+    }
+  },
+  "features": {
+    "ko": [
+      "경기 · 301 / 501 / 701",
+      "참가자 · 1–8",
+      "다트판 · 실제 다트가 꽂힌 위치를 누르세요",
+      "숫자 입력 · 맞힌 숫자 입력 · 좁은 띠는 배수 먼저 선택",
+      "마무리 연습 · 3발 안에 끝낼 수 있는 조합을 찾아보세요.",
+      "무르기 · 기록",
+      "화면 자동 꺼짐 방지"
+    ],
+    "en": [
+      "Game · 301 / 501 / 701",
+      "Players · 1–8",
+      "Dartboard · Tap where your dart landed",
+      "Keypad · Tap a number. For rings, pick ×2 or ×3 first.",
+      "Checkout · Find a finish in up to 3 darts.",
+      "Undo · History",
+      "Keep screen awake"
+    ],
+    "ja": [
+      "対戦 · 301 / 501 / 701",
+      "プレイヤー · 1–8",
+      "ダーツ盤 · ダーツが刺さった場所をタップ",
+      "数字入力 · 数字をタップ。細い帯は先に倍率を選択。",
+      "上がり練習 · 3投以内の上がり方を探しましょう。",
+      "元に戻す · 履歴",
+      "画面を消灯しない"
+    ],
+    "zh_CN": [
+      "比赛 · 301 / 501 / 701",
+      "玩家人数 · 1–8",
+      "镖盘 · 点按飞镖命中的位置",
+      "数字键盘 · 点击数字，命中窄环时先选倍数。",
+      "收镖练习 · 找出3镖以内的收镖组合。",
+      "撤销 · 记录",
+      "保持屏幕常亮"
+    ],
+    "zh_TW": [
+      "比賽 · 301 / 501 / 701",
+      "玩家人數 · 1–8",
+      "鏢靶 · 點選飛鏢命中的位置",
+      "數字鍵盤 · 點選數字，命中窄環時先選倍數。",
+      "收鏢練習 · 找出3鏢以內的收鏢組合。",
+      "復原 · 紀錄",
+      "保持螢幕開啟"
+    ],
+    "es": [
+      "Partida · 301 / 501 / 701",
+      "Jugadores · 1–8",
+      "Diana · Toca donde cayó el dardo",
+      "Teclado · Toca el número. Para los anillos, elige antes ×2 o ×3.",
+      "Cierre · Encuentra un cierre en 3 dardos o menos.",
+      "Deshacer · Historial",
+      "Mantener la pantalla encendida"
+    ],
+    "fr": [
+      "Partie · 301 / 501 / 701",
+      "Joueurs · 1–8",
+      "Cible · Touchez le point d’impact",
+      "Clavier · Touchez le nombre. Pour les anneaux, choisissez d’abord ×2 ou ×3.",
+      "Finition · Trouvez une finition en 3 fléchettes maximum.",
+      "Annuler · Historique",
+      "Garder l’écran allumé"
+    ],
+    "de": [
+      "Spiel · 301 / 501 / 701",
+      "Spieler · 1–8",
+      "Scheibe · Tippe auf die Trefferstelle",
+      "Tasten · Zahl antippen. Bei Ringen zuerst ×2 oder ×3 wählen.",
+      "Finish · Finde ein Finish mit bis zu 3 Darts.",
+      "Zurück · Verlauf",
+      "Bildschirm anlassen"
+    ],
+    "pt_BR": [
+      "Jogo · 301 / 501 / 701",
+      "Jogadores · 1–8",
+      "Alvo · Toque onde o dardo acertou",
+      "Teclado · Toque no número. Nos anéis, escolha ×2 ou ×3 antes.",
+      "Fechamento · Ache um fechamento em até 3 dardos.",
+      "Desfazer · Histórico",
+      "Manter a tela ligada"
+    ],
+    "ru": [
+      "Игра · 301 / 501 / 701",
+      "Игроки · 1–8",
+      "Мишень · Нажмите на место попадания",
+      "Клавиши · Нажмите число. Для колец сначала выберите ×2 или ×3.",
+      "Финиш · Найдите финиш за 3 броска или меньше.",
+      "Отменить · История",
+      "Не гасить экран"
+    ],
+    "it": [
+      "Partita · 301 / 501 / 701",
+      "Giocatori · 1–8",
+      "Bersaglio · Tocca il punto colpito",
+      "Tastiera · Tocca il numero. Per gli anelli seleziona prima ×2 o ×3.",
+      "Chiusura · Trova una chiusura in 3 freccette o meno.",
+      "Annulla · Cronologia",
+      "Tieni acceso lo schermo"
+    ],
+    "tr": [
+      "Oyun · 301 / 501 / 701",
+      "Oyuncular · 1–8",
+      "Dart tahtası · Okun isabet ettiği yere dokun",
+      "Tuşlar · Sayıya dokun. Halkalar için önce ×2 veya ×3 seç.",
+      "Bitiriş · En fazla 3 atışta bitiriş yolunu bul.",
+      "Geri al · Geçmiş",
+      "Ekranı açık tut"
+    ],
+    "id": [
+      "Main · 301 / 501 / 701",
+      "Pemain · 1–8",
+      "Papan dart · Ketuk titik tempat dart menancap",
+      "Angka · Ketuk angka. Untuk cincin, pilih ×2 atau ×3 dulu.",
+      "Latihan · Temukan cara menang dalam 3 lemparan atau kurang.",
+      "Urungkan · Riwayat",
+      "Biarkan layar menyala"
+    ],
+    "vi": [
+      "Chơi · 301 / 501 / 701",
+      "Người chơi · 1–8",
+      "Bia · Chạm vào nơi phi tiêu trúng bia",
+      "Bàn phím · Chạm vào số. Với vòng hẹp, chọn ×2 hoặc ×3 trước.",
+      "Tập kết thúc · Tìm cách kết thúc trong tối đa 3 lần ném.",
+      "Hoàn tác · Lịch sử",
+      "Giữ màn hình sáng"
+    ],
+    "th": [
+      "เกม · 301 / 501 / 701",
+      "ผู้เล่น · 1–8",
+      "เป้า · แตะจุดที่ลูกดอกปัก",
+      "แป้นตัวเลข · แตะตัวเลข ถ้าโดนวงแคบให้เลือก ×2 หรือ ×3 ก่อน",
+      "ฝึกปิดเกม · หาวิธีปิดเกมในไม่เกิน 3 ดอก",
+      "ย้อนกลับ · ประวัติ",
+      "เปิดหน้าจอค้างไว้"
+    ],
+    "ar": [
+      "اللعب · 301 / 501 / 701",
+      "اللاعبون · 1–8",
+      "اللوحة · اضغط على موضع إصابة السهم",
+      "الأرقام · اضغط الرقم. للحلقات اختر ×2 أو ×3 أولًا.",
+      "التدريب · جد طريقة للفوز في 3 رميات أو أقل.",
+      "تراجع · السجل",
+      "إبقاء الشاشة مضاءة"
+    ]
+  },
+  "screenshots": []
+}

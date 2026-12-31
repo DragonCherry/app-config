@@ -1,6 +1,6 @@
 {
   "appId": "reversi",
-  "order": 70,
+  "order": 270,
   "listed": false,
   "retired": true,
   "group": "board",

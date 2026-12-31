@@ -1,6 +1,6 @@
 {
   "appId": "gomoku",
-  "order": 80,
+  "order": 280,
   "listed": false,
   "retired": true,
   "group": "board",

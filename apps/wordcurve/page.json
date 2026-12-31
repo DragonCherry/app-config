@@ -5,10 +5,15 @@
   "group": "education",
   "status": "released",
   "appStoreId": "6846121910",
+  "android": {
+    "status": "released",
+    "playId": "com.kongvillain.wordcurve"
+  },
   "kids": false,
   "platforms": [
     "iPhone",
-    "iPad"
+    "iPad",
+    "Android"
   ],
   "name": {
     "ko": "어학왕 - 영어단어·영문법",
