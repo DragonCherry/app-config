@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:31:00Z",
+  "updatedAt": "2026-12-31T15:52:00Z",
   "apps": [
     {
       "appId": "wordcurve",
@@ -197,6 +197,51 @@
         "ar": "سجّل الصفوف والغرز ووقت العمل لكل مشروع."
       },
       "icon": "https://dragoncherry.github.io/app-config/shared/icons/knitcount.png?v=1"
+    },
+    {
+      "appId": "shiftwork",
+      "bundleId": "com.kongvillain.shiftwork",
+      "appStoreId": "",
+      "playId": "com.kongvillain.shiftwork",
+      "released": false,
+      "kidsSafe": false,
+      "name": {
+        "en": "Shift Calendar",
+        "ko": "교대근무왕",
+        "ja": "シフトカレンダー",
+        "zh_CN": "轮班日历",
+        "zh_TW": "輪班行事曆",
+        "es": "Agenda de turnos",
+        "fr": "Planning posté",
+        "de": "Schichtkalender",
+        "pt_BR": "Escala de turnos",
+        "ru": "Календарь смен",
+        "it": "Calendario turni",
+        "tr": "Vardiya Takvimi",
+        "id": "Kalender Shift",
+        "vi": "Lịch ca làm",
+        "th": "ปฏิทินกะงาน",
+        "ar": "تقويم المناوبات"
+      },
+      "tagline": {
+        "ko": "반복 근무표를 달력에 표시하고 근무 알림을 예약해요.",
+        "en": "Plan a rotating shift calendar and schedule reminders.",
+        "ja": "繰り返し勤務表をカレンダーに表示し、出勤通知を予約します。",
+        "zh_CN": "在日历中显示循环排班，并安排上班提醒。",
+        "zh_TW": "在行事曆顯示循環排班，並排程上班提醒。",
+        "es": "Planifica turnos y programa avisos.",
+        "fr": "Planifiez un cycle de travail et programmez les rappels.",
+        "de": "Schichtkalender planen und Erinnerungen einstellen.",
+        "pt_BR": "Monte uma escala de turnos e agende lembretes.",
+        "ru": "Создайте график смен и настройте напоминания о работе.",
+        "it": "Pianifica il ciclo e programma gli avvisi dei turni.",
+        "tr": "Vardiya takviminizi oluşturun ve hatırlatmaları planlayın.",
+        "id": "Atur kalender rotasi shift dan jadwalkan pengingat.",
+        "vi": "Lập lịch ca luân phiên và đặt lịch nhắc vào ca.",
+        "th": "แสดงตารางกะในปฏิทินและตั้งเตือนเข้างาน",
+        "ar": "أنشئ تقويم المناوبات المتكررة وجدول التذكيرات."
+      },
+      "icon": "https://dragoncherry.github.io/app-config/shared/icons/shiftwork.png?v=1"
     },
     {
       "appId": "audiocutplay",
