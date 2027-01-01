@@ -18,7 +18,7 @@
   ],
   "name": {
     "ko": "뜨개질 카운터 - 코바늘·대바늘 단수, 코수 세기",
-    "en": "Stitch Counter: Knit & Crochet",
+    "en": "Row Counter: Knit Crochet PDF",
     "ja": "編み物カウンター",
     "zh_CN": "编织计数器",
     "zh_TW": "編織計數器",
@@ -56,7 +56,7 @@
     "headline": {
       "ko": "코바늘과 대바늘 뜨개, 한 단에 한 번만 누르세요",
       "en": "Lost track of your row again?",
-      "ja": "編み物の段数を、1段ごとのタップで数える",
+      "ja": "編み物の段数を、1段ごとにタップして数える",
       "zh_CN": "开始织第一行吧",
       "zh_TW": "開始織第一行吧",
       "es": "Todo listo para la primera vuelta",
@@ -69,12 +69,12 @@
       "id": "Mulai baris pertama",
       "vi": "Bắt đầu hàng đầu tiên",
       "th": "เริ่มถักแถวแรกเลย",
-      "ar": "عدّ صفوف التريكو والكروشيه بلمسة واحدة"
+      "ar": "حساب صفوف التريكو والكروشيه بلمسة واحدة لكل صف"
     },
     "intro": {
       "ko": "뜨개질 카운터는 코바늘과 대바늘 뜨개의 단수와 코수를 세는 단수 카운터입니다. 한 단을 뜰 때마다 화면을 한 번 누르면 숫자가 올라갑니다. 목표 단수까지 얼마나 떴는지, 정해 둔 코 줄임까지 몇 단 남았는지도 바로 보입니다. 가지고 있는 뜨개 도안을 사진이나 PDF로 넣으면 카운터와 함께 띄워 놓고 확대해서 볼 수 있습니다.",
-      "en": "Stitch Counter is a row counter with one big surface: finish a row, tap once, keep knitting.",
-      "ja": "棒針編みにもかぎ針編みにも使える段数カウンターです。1段編むごとに1回タップするだけ。目数や繰り返しも数えられ、編み図の写真やPDFを見ながら編めます。",
+      "en": "Stitch Counter is a row counter for knitting and crochet. Finish a row, tap the big counter once, and keep going. It also counts stitches, shows your progress toward your row goal, and tells you how many rows are left until your next decrease. Add your own knitting or crochet pattern as a photo or PDF, keep it open above the counter, and zoom in.",
+      "ja": "棒針編みにもかぎ針編みにも使える段数カウンターです。1段編むごとに1回タップするだけです。目数や繰り返しも数えられ、編み図の写真やPDFを見ながら編めます。",
       "zh_CN": "数完设定的针数后，行数会自动加1。",
       "zh_TW": "數完設定的針數後，行數會自動加1。",
       "es": "Al contar los puntos indicados, se añade una vuelta automáticamente.",
@@ -87,7 +87,7 @@
       "id": "Setelah jumlah tusuk tercapai, hitungan baris otomatis bertambah satu.",
       "vi": "Đếm đủ số mũi đã đặt thì số hàng tự tăng thêm 1.",
       "th": "เมื่อนับห่วงครบตามที่กำหนด จำนวนแถวจะเพิ่มขึ้น 1 แถวโดยอัตโนมัติ",
-      "ar": "عداد صفوف للتريكو والكروشيه: المس الشاشة مرة واحدة بعد كل صف. يعدّ الغرز والتكرارات أيضًا، ويعرض صورة المخطط أو ملف PDF فوق العداد."
+      "ar": "عداد صفوف للتريكو والكروشيه: لمسة واحدة على الشاشة بعد كل صف. يعدّ الغرز والتكرارات أيضًا، ويعرض صورة المخطط أو ملف PDF فوق العداد."
     }
   },
   "features": {
@@ -114,7 +114,7 @@
       "目数 · 目数で自動加算",
       "繰り返し通知 · 対象の段とその1段前にサウンドと振動でお知らせします。",
       "作品 · パーツ · パーツを複製",
-      "編み図の写真とPDF · ファイルはこの端末のみに保存され、カウンターの上に表示されます。",
+      "編み図の写真とPDF · ファイルはこの端末にのみ保存され、カウンターの上に表示されます。",
       "編み時間 · 履歴 · 元に戻す",
       "集中モード · 画面を消灯しない"
     ],
