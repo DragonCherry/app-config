@@ -40,6 +40,7 @@ h2{font-size:1.25rem;margin:1.9rem 0 .5rem}
 p{margin:.4rem 0}
 [lang=ko]{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
 .soft{color:var(--soft)}
+.nb{white-space:nowrap}
 .small{font-size:.85rem}
 .dare{display:inline-block;background:var(--ok-bg);color:var(--ink);border-radius:.6rem;padding:.35rem .7rem;margin:.2rem 0 .5rem;font-weight:600}
 .bar{height:.4rem;border-radius:1rem;background:var(--step);overflow:hidden;margin:.35rem 0 .8rem}
@@ -52,7 +53,7 @@ p{margin:.4rem 0}
 .en{color:var(--soft);margin:.45rem 0 0}
 .opts{display:grid;gap:.5rem;margin:.7rem 0}
 button,.btn{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.opt{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem .75rem;width:100%;min-height:3rem;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:.8rem;padding:.55rem .85rem;font-size:1.12rem}
+.opt{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem .75rem;width:100%;min-height:max(3rem,44px);text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:.8rem;padding:.55rem .85rem;font-size:1.12rem}
 .opt b{font-size:.85rem;color:var(--clay);min-width:1.1em}
 @media (hover:hover){.opt:not([disabled]):hover{border-color:var(--clay)}}
 .opt.right{border-color:var(--ok);background:var(--ok-bg);opacity:1}
@@ -62,12 +63,12 @@ button,.btn{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-colo
 .opt .tag{margin-left:auto;font-size:.9rem;font-weight:600;text-align:right}
 .ask{margin:0 0 .3rem;font-size:.9rem;color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;justify-content:center}
-.link{background:none;border:0;padding:.65rem .3rem;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+.link{min-height:44px;background:none;border:0;padding:.65rem .3rem;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
 .said{font-weight:700;margin:0 0 .25rem}
 .said.ok{color:var(--ok)}.said.no{color:var(--no)}
 .why{margin:.25rem 0}
 .why b{font-weight:700}
-.btn{display:block;width:100%;border:0;border-radius:.9rem;background:var(--navy);color:var(--on-navy);font-weight:700;font-size:1.1rem;padding:.85rem 1rem;text-align:center;text-decoration:none;margin:.7rem 0 0}
+.btn{display:block;width:100%;min-height:44px;border:0;border-radius:.9rem;background:var(--navy);color:var(--on-navy);font-weight:700;font-size:1.1rem;padding:.85rem 1rem;text-align:center;text-decoration:none;margin:.7rem 0 0}
 .btn.line{background:none;color:var(--ink);border:1.5px solid var(--line);font-weight:600;font-size:1rem;padding:.65rem .8rem}
 .pair{display:flex;flex-wrap:wrap;gap:.6rem}.pair .btn{flex:1 1 9rem;width:auto}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
@@ -97,7 +98,7 @@ footer{margin-top:1.8rem;border-top:1px solid var(--line);padding-top:.8rem}
   <header id="intro">
     <h1>How good is your Korean, really?</h1>
     <p id="dare" class="dare" hidden></p>
-    <p class="soft" id="promise">Up to 12 questions, about 3 minutes. No sign-up.</p>
+    <p class="soft" id="promise">Up to 12 questions, about 3 minutes. <span class="nb">No sign-up.</span></p>
   </header>
   <div id="stage"><p class="soft" id="loading">Getting your first question…</p><noscript><p>This test needs JavaScript.</p></noscript></div>
   <p id="live" class="vh" aria-live="polite"></p>

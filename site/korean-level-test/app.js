@@ -182,7 +182,7 @@
     const go = shops.map((s) => { const a = el('a', 'btn', one ? 'Keep learning free in LangKing' : s.name); a.href = s.url; a.rel = 'noopener'; a.addEventListener('click', () => count('store')); return a; });
     const offer = el('section', 'card'); offer.style.marginTop = '1.6rem';
     offer.append(el('div', 'app', icon, el('div', '', el('h2', '', one ? 'Go on from here' : 'Keep learning free in LangKing'), el('p', 'soft', 'Learn Korean at your own pace in a quiet village.'))), one ? go[0] : el('div', 'pair', ...go),
-      el('p', 'small soft', `Free, for ${one ? shops[0].on : 'iPhone, iPad and Android'}. No sign-up.`));
+      el('p', 'small soft', `Free, for ${one ? shops[0].on : 'iPhone, iPad and Android'}. `, el('span', 'nb', 'No sign-up.')));
     stage.append(offer, el('div', 'links', button('link', 'Take the test again', again)));
     $('live').textContent = '';
     if (focus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
