@@ -2,6 +2,7 @@
   "appId": "knitcount",
   "order": 115,
   "listed": true,
+  "languagePages": true,
   "group": "productivity",
   "status": "coming-soon",
   "appStoreId": "",

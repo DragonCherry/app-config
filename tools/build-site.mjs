@@ -4,7 +4,8 @@
 //   node tools/build-site.mjs           write
 //   node tools/build-site.mjs --check   exit 1 if any output is out of date (CI)
 //   node tools/build-site.mjs --check --final   the same, and exit 1 while an effective date is open (before going online)
-// Generated: site/index.html, site/support.html, site/apps/<appId>.html.
+// Generated: site/index.html, site/support.html, site/apps/<appId>.html, site/sitemap.xml and, for apps with "languagePages": true in
+// page.json, one page per language at its own address: site/<lang>/<appId>.html (search engines read one language per address).
 // Stamped (hand-written body, common header/footer/blocks replaced): site/privacy.html, site/terms.html,
 // site/apps/<appId>/{faq,notices}.html
 import fs from 'node:fs';
@@ -27,6 +28,10 @@ const LANG_NAMES = { ko: '한국어', en: 'English', ja: '日本語', zh_CN: '�
   de: 'Deutsch', pt_BR: 'Português (Brasil)', ru: 'Русский', it: 'Italiano', tr: 'Türkçe', id: 'Bahasa Indonesia',
   vi: 'Tiếng Việt', th: 'ไทย', ar: 'العربية' };
 const bcp = (l) => l.replace('_', '-');
+const SITE = 'https://dragoncherry.github.io/app-config/site/';
+const HREFLANG = { zh_CN: 'zh-Hans', zh_TW: 'zh-Hant' }; // readers everywhere, not one country
+const langPath = (l, appId) => `${bcp(l)}/${appId}.html`;
+const alternates = (appId) => [...LANGS.map((l) => [HREFLANG[l] || bcp(l), SITE + langPath(l, appId)]), ['x-default', `${SITE}apps/${appId}.html`]];
 const attrs = (l) => `data-lang="${l}" lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''}`;
 // every text is { ko, en, ja, ... } with all LANGS; a missing one fails the build (where says which)
 function need(v, where) {
@@ -118,13 +123,13 @@ const privacyOf = (a, fromSite) => (a.privacyUrl ? (/^https:/.test(a.privacyUrl)
 
 // header language menu: a <details> (works without scripts); site.js / kk-page.js mark the current one and close it
 const GLOBE = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.700 3.800 5.700 3.800 9s-1.300 6.300-3.800 9c-2.500-2.700-3.800-5.700-3.800-9S9.500 5.700 12 3Z"/></svg>';
-const langMenu = `<details class="kv-lang"><summary>${GLOBE}<span class="kv-lang-cur">${t(LANG_NAMES)}</span></summary>`
-  + `<ul>${LANGS.map((l) => `<li><a href="?lang=${l}" hreflang="${bcp(l)}" lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''}>${esc(LANG_NAMES[l])}</a></li>`).join('')}</ul></details>`;
+const langMenu = (appId) => `<details class="kv-lang"><summary>${GLOBE}<span class="kv-lang-cur">${t(LANG_NAMES)}</span></summary>`
+  + `<ul>${LANGS.map((l) => `<li><a href="${byId[appId]?.languagePages ? `../${langPath(l, appId)}` : `?lang=${l}`}" hreflang="${bcp(l)}" lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''}>${esc(LANG_NAMES[l])}</a></li>`).join('')}</ul></details>`;
 
 function chrome(rootRel, appId) {
   const a = byId[appId];
   const subnav = a ? `\n  <nav class="kv-sub"><a href="${rootRel}apps/${appId}.html">${t(a.name)}</a><a href="${rootRel}apps/${appId}/notices.html">${L['label.notices']}</a><a href="${rootRel}apps/${appId}/faq.html">${L['label.faq']}</a></nav>` : '';
-  const vars = { ...L, root: rootRel, company: t(company.name), email: company.email, copyright: esc(company.copyright), subnav, langMenu,
+  const vars = { ...L, root: rootRel, company: t(company.name), email: company.email, copyright: esc(company.copyright), subnav, langMenu: langMenu(rootRel === '../' ? appId : null),
     appLinks: listed.map((x) => `<li><a href="${rootRel}apps/${x.appId}.html">${t(x.name)}</a></li>`).join('') };
   return { header: fill(tpl('header'), vars), footer: fill(tpl('footer'), vars) };
 }
@@ -158,8 +163,30 @@ function page(file, rootRel, appId, title, description, main) {
   // released iOS app pages: Safari's own "Open in App Store" banner (Apple smart app banner; iPhone/iPad only)
   const a = byId[appId];
   const banner = a && a.status === 'released' && file === `site/apps/${appId}.html` ? `\n<meta name="apple-itunes-app" content="app-id=${a.appStoreId}">` : '';
-  html = block(html, 'head', fill(tpl('head'), { root: rootRel, assetv: ASSETV }) + banner, file);
-  emit(file, stamp(html, rootRel, appId, file));
+  const own = a?.languagePages;
+  const links = own ? alternates(appId).map(([l, u]) => `\n<link rel="alternate" hreflang="${l}" href="${u}">`).join('') : '';
+  const canonical = (p) => own ? `\n<link rel="canonical" href="${SITE}${p}">` : '';
+  html = block(html, 'head', fill(tpl('head'), { root: rootRel, assetv: ASSETV }) + banner + canonical(`apps/${appId}.html`) + links, file);
+  html = stamp(html, rootRel, appId, file);
+  emit(file, html);
+  if (own) for (const l of LANGS) emit('site/' + langPath(l, appId), oneLanguage(html, l, a, canonical));
+}
+
+// one language of a generated app page: the other languages are taken out, title and description are in this language only,
+// links to pages without own addresses carry ?lang= (site.js does that on the shared page)
+function oneLanguage(html, l, a, canonical) {
+  html = html.replace(/<(span|div|ul)\b[^>]*\bdata-lang="(\w+)"[^>]*>[\s\S]*?<\/\1>/g, (m, tag, x) => x === l ? m : '')
+    .replace(/<img\b[^>]*\bdata-lang="(\w+)"[^>]*>/g, (m, x) => x === l ? m : '').replace(/\n\s*\n(?=\s*(\n|<))/g, '\n');
+  html = html.replace('<html lang="en">', `<html lang="${bcp(l)}"${l === 'ar' ? ' dir="rtl"' : ''} data-lang="${l}" data-page-lang="${l}">`)
+    .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(a.name[l])} | ${esc(company.name.en)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, () => `<meta name="description" content="${esc(`${a.tagline[l]} ${a.hook?.intro[l] ?? ''}`.trim())}">`)
+    .replace(canonical(`apps/${a.appId}.html`), canonical(langPath(l, a.appId)));
+  html = html.replaceAll(`href="${a.appId}/`, `href="../apps/${a.appId}/`);
+  return html.replace(/(<a\b[^>]*href=")\.\.\/((?:apps\/)?[\w/-]+\.html)(#[\w-]+)?"/g, (m, open, p, hash = '') => {
+    const id = /^apps\/([\w-]+)\.html$/.exec(p)?.[1];
+    if (byId[id]?.languagePages) return `${open}../${langPath(l, id)}${hash}"`;
+    return LANGS.some((x) => p.startsWith(bcp(x) + '/')) ? m : `${open}../${p}?lang=${l}${hash}"`;
+  }).replace(`href="../${langPath(l, a.appId)}" hreflang=`, (m) => `aria-current="true" ${m}`);
 }
 
 // hand-written pages (privacy, FAQ, notices titles): one <section class="lang"> per language, each with the same markup
@@ -336,6 +363,12 @@ for (const dir of fs.readdirSync(path.join(root, 'site/apps'), { withFileTypes: 
     emit(file, stamp(html, '../../', dir.name, file));
   }
 }
+
+// for search engines; hand it in once in Search Console (robots.txt of this host belongs to another repository)
+const urls = [`  <url><loc>${SITE}index.html</loc></url>`, ...listed.flatMap((a) => a.languagePages
+  ? alternates(a.appId).map(([, u]) => `  <url><loc>${u}</loc>${alternates(a.appId).map(([l, v]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${v}"/>`).join('')}</url>`)
+  : [`  <url><loc>${SITE}apps/${a.appId}.html</loc></url>`])];
+emit('site/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 if (check && stale.length) { console.error(`out of date (run node tools/build-site.mjs):\n${stale.join('\n')}`); process.exit(1); }

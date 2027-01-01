@@ -24,7 +24,8 @@
   }
   var q = new URLSearchParams(location.search);
   var hash = /^#(ko|en)$/.exec(location.hash);
-  var lang = q.get('lang') ? pick(q.get('lang')) || 'en' : (hash && hash[1]) || browser();
+  // a page with its own address per language (site/<lang>/<app>.html) stays in that language
+  var lang = document.documentElement.getAttribute('data-page-lang') || (q.get('lang') ? pick(q.get('lang')) || 'en' : (hash && hash[1]) || browser());
   var root = document.documentElement;
   // visitor's device → which store line shows (owner 2026-12-08): iPhone/iPad = App Store, Android = Google Play, else both
   var ua = navigator.userAgent || '';
