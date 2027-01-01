@@ -1,14 +1,18 @@
 (() => {
-  const STORE = 'https://apps.apple.com/app/id6846121910?pt=129937701&ct=web_ko_test_1&mt=8';
+  // both links name this page (never the person), so that the stores can show totals of what came from it
+  const APPLE = { name: 'App Store', url: 'https://apps.apple.com/app/id6846121910?pt=129937701&ct=web_ko_test_1&mt=8', on: 'iPhone and iPad' };
+  const GOOGLE = { name: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.kongvillain.wordcurve&referrer=utm_source%3Dweb%26utm_medium%3Dko_test_1', on: 'Android' };
   const PAGE = document.querySelector('link[rel=canonical]').href; // the published address, set once in tools/build-page.py
-  // Totals only: the page's name and one of four event names, nothing about the person or the answers. false = nothing is sent.
+  // Totals only: the page's name, one of four event names and which of our links led here (?from=wp our blog, ?from=video a film of
+  // ours, anything else = other), nothing about the person or the answers. false = nothing is sent.
   const COUNTING = true;
   const COUNT = 'https://kongshell.kongvillain.workers.dev/web/count';
+  const FROM = /[?&]from=(wp|video)(?:&|$)/.exec(location.search)?.[1] ?? 'other';
   const counted = new Set();
   function count(event) {
     if (!COUNTING || location.origin !== new URL(PAGE).origin || counted.has(event)) return; // once per visit, only on the published page
     counted.add(event);
-    try { navigator.sendBeacon(COUNT, `ko-level-test ${event}`); } catch { /* the test never depends on it */ }
+    try { navigator.sendBeacon(COUNT, `ko-level-test ${event} ${FROM}`); } catch { /* the test never depends on it */ }
   }
   const KEY = 'langking-korean-test';
   const DAYS = 7;
@@ -138,7 +142,12 @@
   /* ---------- result ---------- */
   const pageLink = (lv) => `${PAGE}?beat=${lv}`;
   const shareText = (lv) => (lv === 0 ? 'I just started Korean. How far do you get?' : lv === 6 ? 'I got Korean level 6 of 6. Can you match me?' : `I got Korean level ${lv} of 6. Beat me?`);
-  function isApple() { return /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1); }
+  /** The store of this phone; on a computer both. */
+  function stores() {
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return [APPLE];
+    return /Android/.test(ua) ? [GOOGLE] : [APPLE, GOOGLE];
+  }
 
   function showResult(focus) {
     const lv = test.result(), L = LEVELS[lv];
@@ -169,10 +178,11 @@
       stage.append(ul);
     }
     const icon = el('img'); icon.src = 'icon.webp'; icon.width = 64; icon.height = 64; icon.alt = '';
-    const go = el('a', 'btn', isApple() ? 'Keep learning free in LangKing' : 'See LangKing in the App Store'); go.href = STORE; go.rel = 'noopener'; go.addEventListener('click', () => count('store'));
+    const shops = stores(), one = shops.length === 1;
+    const go = shops.map((s) => { const a = el('a', 'btn', one ? 'Keep learning free in LangKing' : s.name); a.href = s.url; a.rel = 'noopener'; a.addEventListener('click', () => count('store')); return a; });
     const offer = el('section', 'card'); offer.style.marginTop = '1.6rem';
-    offer.append(el('div', 'app', icon, el('div', '', el('h2', '', isApple() ? 'Go on from here' : 'Keep learning free in LangKing'), el('p', 'soft', 'Learn Korean at your own pace in a quiet village.'))), go,
-      el('p', 'small soft', isApple() ? 'Free, for iPhone and iPad. No sign-up.' : 'LangKing is on the App Store for iPhone and iPad today.'));
+    offer.append(el('div', 'app', icon, el('div', '', el('h2', '', one ? 'Go on from here' : 'Keep learning free in LangKing'), el('p', 'soft', 'Learn Korean at your own pace in a quiet village.'))), one ? go[0] : el('div', 'pair', ...go),
+      el('p', 'small soft', `Free, for ${one ? shops[0].on : 'iPhone, iPad and Android'}. No sign-up.`));
     stage.append(offer, el('div', 'links', button('link', 'Take the test again', again)));
     $('live').textContent = '';
     if (focus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
