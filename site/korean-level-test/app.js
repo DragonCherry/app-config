@@ -6,7 +6,7 @@
   // Totals only: the page's name, one of four event names and which of our links led here (?from=wp our blog, ?from=video a film of
   // ours, anything else = other), nothing about the person or the answers. false = nothing is sent.
   const COUNTING = true;
-  const COUNT = 'https://kongshell.kongvillain.workers.dev/web/count';
+  const COUNT = 'https://kong-web-count.kongvillain-apps.workers.dev/count';
   const FROM = /[?&]from=(wp|video)(?:&|$)/.exec(location.search)?.[1] ?? 'other';
   const counted = new Set();
   function count(event) {
